@@ -1,3 +1,5 @@
+xcode playground: https://github.com/molab-itp/content-2026-itp/wiki/Galty
+
 hello
 
 **what programming languages have you used? how much?**
@@ -11,3 +13,4 @@ Merlin. Learn about the natural world.
 **if you have a concept for a final project write a short description**
 
 TBD
+
