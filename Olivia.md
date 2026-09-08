@@ -3,14 +3,15 @@
 Day 1 - Day 7 
 
 Week 1 Playground: 
+
 issue 1: random 
 I referenced this code from tutorial to create random in string 
 
-<img width="646" height="347" alt="Screenshot 2026-09-08 at 15 18 13" src="https://github.com/user-attachments/assets/3b48a740-b0eb-429d-9ec6-6783921a30cb" />
+<img width="646" height="347" alt="Screenshot 2026-09-08 at 15 18 13" src="https://github.com/user-attachments/assets/3b48a740-b0eb-429d-9ec6-6783921a30cb" /> (Days 1 to 14 of 100 days of swiftui)
 
 There is an error in my code 
 
-<img width="855" height="104" alt="Screenshot 2026-09-08 at 15 27 14" src="https://github.com/user-attachments/assets/1cb2629a-70c7-4993-871a-e20655bc7f42" />
+<img width="855" height="104" alt="Screenshot 2026-09-08 at 15 27 14" src="https://github.com/user-attachments/assets/1cb2629a-70c7-4993-871a-e20655bc7f42" /> (Days 1 to 14 of 100 days of swiftui)
 
 The solution is add ! to the end of random:
 let today = weather.randomElement()!
