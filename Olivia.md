@@ -5,9 +5,11 @@ Day 1 - Day 7
 Week 1 Playground: 
 issue 1: random 
 I referenced this code from tutorial to create random in string 
+
 <img width="646" height="347" alt="Screenshot 2026-09-08 at 15 18 13" src="https://github.com/user-attachments/assets/3b48a740-b0eb-429d-9ec6-6783921a30cb" />
 
-There is error in my code 
+There is an error in my code 
+
 <img width="855" height="104" alt="Screenshot 2026-09-08 at 15 27 14" src="https://github.com/user-attachments/assets/1cb2629a-70c7-4993-871a-e20655bc7f42" />
 
 The solution is add ! to the end of random:
@@ -15,6 +17,7 @@ let today = weather.randomElement()!
 The ! indecates that the array won't be empty, so it can give an actual value. 
 
 issue 2: String label 
+
 <img width="1044" height="362" alt="Screenshot 2026-09-08 at 15 32 14" src="https://github.com/user-attachments/assets/370993e9-b833-4744-bc1b-89c2cf795968" />
 <img width="719" height="385" alt="Screenshot 2026-09-08 at 15 42 19" src="https://github.com/user-attachments/assets/34354919-0d3f-466e-8a4c-20eaecf928c5" />
 
@@ -22,10 +25,12 @@ I referenced this code to create code but it showed the error of missing label.
 
 There are two solutions: 
 solution 1: add_before weather to indicate that don't need to write the parameter name when calling the function.
+
 <img width="720" height="391" alt="Screenshot 2026-09-08 at 15 42 45" src="https://github.com/user-attachments/assets/b0f95fdb-5657-43d1-80cc-a7bce2d381c9" />
 
 solution 2: 
 write checkWeather(weather:today) instead of checkWeather(today). In this way it directly quotes the label name. 
+
 <img width="708" height="308" alt="Screenshot 2026-09-08 at 15 43 47" src="https://github.com/user-attachments/assets/0920e438-0e0e-4767-8168-1f6d738476f9" />
 
 
