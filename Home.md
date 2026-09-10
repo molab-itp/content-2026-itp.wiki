@@ -17,3 +17,4 @@ Welcome to the content-2026-itp wiki!
 - Ran -- [week 1 playground](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week1/MyPlayground.playground)
 - Alua -- [week 1](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main)
 - Jackie -- [week 1 playground](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week01/MyPlayground.playground)
+- Coco -- [week 1 playground](https://github.com/CocoDai9/molab-2026-itp-Coco/blob/main/Week1/MyPlayground.playground/Contents.swift)
