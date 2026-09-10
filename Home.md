@@ -13,3 +13,4 @@ Welcome to the content-2026-itp wiki!
 - Olivia -- [week 1 playground](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/Week%201)
 - Iris -- [week 1 playground](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week01/MyPlayground.playground)
 - Kia -- [week 1 playground](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week01)
+- Ziyi (Tiffany) -- [week 1 playground](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%201/MyPlayground.playground)
