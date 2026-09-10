@@ -18,3 +18,4 @@ Welcome to the content-2026-itp wiki!
 - Alua -- [week 1](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main)
 - Jackie -- [week 1 playground](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week01/MyPlayground.playground)
 - Coco -- [week 1 playground](https://github.com/CocoDai9/molab-2026-itp-Coco/blob/main/Week1/MyPlayground.playground/Contents.swift)
+- Valerie -- [week 1 playground](https://github.com/linjianing226/molab-2026-itp-valerie/tree/main/Week01/Week01-Playground.playground)
