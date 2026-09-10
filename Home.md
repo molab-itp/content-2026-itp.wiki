@@ -19,3 +19,4 @@ Welcome to the content-2026-itp wiki!
 - Jackie -- [week 1 playground](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week01/MyPlayground.playground)
 - Coco -- [week 1 playground](https://github.com/CocoDai9/molab-2026-itp-Coco/blob/main/Week1/MyPlayground.playground/Contents.swift)
 - Valerie -- [week 1 playground](https://github.com/linjianing226/molab-2026-itp-valerie/tree/main/Week01/Week01-Playground.playground)
+- Eshaan -- [week 1 playground](https://github.com/eshlovescode/molab-2026-itp-beachy/blob/main/Week%201/MyPlayground.playground/Contents.swift)
