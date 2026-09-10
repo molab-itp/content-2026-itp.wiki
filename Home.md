@@ -1,5 +1,7 @@
 Welcome to the content-2026-itp wiki!
 
+## Week 02 is comming
+
 ## Week 01 Homework
 
 - work on swift fundamentals
