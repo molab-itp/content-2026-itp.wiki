@@ -11,3 +11,4 @@ Welcome to the content-2026-itp wiki!
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week01)
 - jht -- [week 1 playground](xxx)
 - Olivia -- [week 1 playground](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/Week%201)
+- Iris -- [week 1 playground] (https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week01/MyPlayground.playground)
