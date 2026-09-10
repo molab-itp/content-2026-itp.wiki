@@ -1,1 +1,60 @@
-Hiiii
+## Week 01
+
+### Part 1 — Swift fundamentals
+
+**Resource:** Swift Playgrounds (Mac App Store) — "Get Started with Code".
+Completed: Commands, For Loops, Conditional Code, Logical Operators,
+Variables, Types, Initialization, Functions, Parameters.
+<img width="223" height="717" alt="Screenshot 2026-09-09 at 22 34 33" src="https://github.com/user-attachments/assets/c8843ecc-2675-4b6f-8e5c-d3a504f57a8b" />
+<img width="220" height="739" alt="Screenshot 2026-09-09 at 22 35 30" src="https://github.com/user-attachments/assets/d231bfe4-d54b-4940-8876-e707d20319e1" />
+
+
+
+**Hours:** 6
+
+**What worked:** the puzzle format made control flow click fast. Loops,
+conditionals, functions and parameters all felt natural coming from JavaScript.
+
+**What was missing:** "Get Started with Code" teaches logic through the Byte
+robot, but never covers three things this assignment needs — `print()`,
+string indexing, and random numbers. The game gives feedback by moving a
+character, so the console never appears. I filled those gaps with the course's
+own `01-Javascript-to-Swift` playground.
+
+### Part 2 — Text art playground
+
+[Week01 playground](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week01)
+— generates a 19×19 random block pattern.
+
+**Issue 1 — unused loop variable**
+
+    for i in 1...5 { print("🟥🟩🟨") }
+    // warning: immutable value 'i' was never used
+
+Fixed with `for _ in`. Swift wants you to say explicitly that you don't need
+the counter.
+
+**Issue 2 — cannot index a String with an integer**
+
+    print(str[2])   // does not compile
+
+Swift strings are accessed through `String.Index`:
+
+    let idx = str.index(str.startIndex, offsetBy: 2)
+    let char = str[idx]
+
+**Issue 3 — cannot append a Character to a String**
+
+    line += char
+    // error: cannot convert value of type 'Character' to expected
+    // argument type 'String'
+
+`str[idx]` returns a `Character`, but `+=` on String only takes a `String`.
+Two fixes: `line += String(char)`, or `line.append(char)` which takes a
+Character directly. I used the first — same as the course's `charAt` example.
+
+## AI use
+
+Used Claude to explain Swift language mechanics (String.Index, type
+conversion) and to break the assignment into smaller steps. All assignment
+code was typed by hand; the AI was not asked to produce it.
