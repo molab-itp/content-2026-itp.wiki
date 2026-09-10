@@ -3,8 +3,8 @@
 ### Part 1 — Swift fundamentals
 
 **Resource:** Swift Playgrounds (Mac App Store) — "Get Started with Code".
-Completed: Commands, For Loops, Conditional Code, Logical Operators,
-Variables, Types, Initialization, Functions, Parameters.
+Completed: Commands, For Loops, Conditional Code, Logical Operators, Variables, Types, Initialization, Functions, Parameters.
+
 <img width="223" height="717" alt="Screenshot 2026-09-09 at 22 34 33" src="https://github.com/user-attachments/assets/c8843ecc-2675-4b6f-8e5c-d3a504f57a8b" />
 <img width="220" height="739" alt="Screenshot 2026-09-09 at 22 35 30" src="https://github.com/user-attachments/assets/d231bfe4-d54b-4940-8876-e707d20319e1" />
 
