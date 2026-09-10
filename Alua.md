@@ -1,1 +1,1 @@
-[[link for my blog](https://aluablogitp.cargo.site/main-overview-8)
+[link for my blog](https://aluablogitp.cargo.site/main-overview-8)
