@@ -1,6 +1,7 @@
 Welcome to the content-2026-itp wiki!
 
 ## Week 02 is comming
+- Olivia -- [week 2 playground](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/blob/main/Week2/01-UIRender-playground-main/UIRender.playground/Pages/Kandinsky.xcplaygroundpage/Contents.swift)
 
 ## Week 01 Homework
 
