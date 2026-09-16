@@ -1,6 +1,11 @@
 Welcome to the content-2026-itp wiki!
 
 ## Week 02 Homework
+
+- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/02_swift.md#homework-week02)
+
+**Week 02 Homework Links**
+
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week02)
 - Olivia -- [week 2 playground](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/blob/main/Week2/01-UIRender-playground-main/UIRender.playground/Pages/Kandinsky.xcplaygroundpage/Contents.swift)
 
