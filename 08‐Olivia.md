@@ -1,4 +1,5 @@
 **Week 2**
+
 [Days 1 to 14 of 100 days of swiftui](https://www.hackingwithswift.com/100/swiftui) 
 Day 8 - Day 14
 
@@ -9,6 +10,7 @@ mostly using geometric shapes
 
 
 **Week 1**
+
 [Days 1 to 14 of 100 days of swiftui](https://www.hackingwithswift.com/100/swiftui) 
 Day 1 - Day 7 
 
