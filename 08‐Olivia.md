@@ -4,7 +4,8 @@ Day 8 - Day 14
 
 Week 2 Playground: 
 Try to create a abstract painting references to Kandinsky sytle 
-<img width="1740" height="1799" alt="image" src="https://github.com/user-attachments/assets/266c311d-74f1-465f-99a4-94ba5c064f3e" />
+<img width="1740" height="1799" alt="247" src="https://github.com/user-attachments/assets/4d260d14-071f-4e47-a3c2-c81f14a344f6" />
+
 <img width="306" height="301" alt="Screenshot 2026-09-17 at 15 37 23" src="https://github.com/user-attachments/assets/e3d669b6-1fd4-4b38-b41b-2535687b6ef1" />
 
 mostly using geometric shapes 
