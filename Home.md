@@ -14,7 +14,7 @@ Welcome to the content-2026-itp wiki!
 - Zhaoquan -- [week 2 playground](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/blob/main/week2/MyPlayground.playground)
 - Coco -- [Week2 Playground](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/7e347ee778138d81d0fc4d37dad218b8580b9679/Week2)
 - Christy Liu -- [Week02: playground](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week02)
-- Ziyi (Tiffany) -- [week 2 playground](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%202/MyPlayground.playground)
+- Tiffany -- [week 2 playground](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%202/MyPlayground.playground)
 
 ## Week 01 Homework
 
