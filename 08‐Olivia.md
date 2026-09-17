@@ -1,3 +1,11 @@
+**Week 2**
+[Days 1 to 14 of 100 days of swiftui](https://www.hackingwithswift.com/100/swiftui) 
+Day 8 - Day 14
+
+Week 2 Playground: 
+Try to create a abstract painting references to Kandisky sytle 
+<img width="306" height="301" alt="Screenshot 2026-09-17 at 15 37 23" src="https://github.com/user-attachments/assets/e3d669b6-1fd4-4b38-b41b-2535687b6ef1" />
+mostly using geometric shapes 
 **Week 1**
 [Days 1 to 14 of 100 days of swiftui](https://www.hackingwithswift.com/100/swiftui) 
 Day 1 - Day 7 
