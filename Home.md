@@ -10,6 +10,10 @@ Welcome to the content-2026-itp wiki!
 - Olivia -- [week 2 playground](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/blob/main/Week2/01-UIRender-playground-main/UIRender.playground/Pages/Kandinsky.xcplaygroundpage/Contents.swift)
 - Ran -- [week 2 playground](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week2/MyPlayground.playground)
 - Iris -- [week 2 playground](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week02/AsciiCity.playground)
+- Eshaan -- [week 2 code](https://github.com/eshlovescode/molab-2026-itp-beachy/blob/main/Week%202)
+- Zhaoquan -- [week 2 playground](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/blob/main/week2/MyPlayground.playground)
+- Coco -- [Week2 Playground](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/7e347ee778138d81d0fc4d37dad218b8580b9679/Week2)
+- Christy Liu -- [Week02: playground](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week02)
 
 ## Week 01 Homework
 
