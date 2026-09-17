@@ -68,9 +68,8 @@ code was typed by hand; the AI was not asked to produce it.
 (Learn the Basics of Apps, Swift 5.8 Edition). Completed.
 
 **Hours:** 6 hours
-![alt](ur
+
 <img width="351" height="138" alt="Screenshot 2026-09-17 at 14 36 37" src="https://github.com/user-attachments/assets/20c4b80d-357f-4e0f-836d-581648a791db" />
-l)
 
 ### Part 2 — ASCII playground
 
