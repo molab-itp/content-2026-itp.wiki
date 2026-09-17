@@ -58,3 +58,28 @@ Character directly. I used the first — same as the course's `charAt` example.
 Used Claude to explain Swift language mechanics (String.Index, type
 conversion) and to break the assignment into smaller steps. All assignment
 code was typed by hand; the AI was not asked to produce it.
+
+
+## Week 02
+
+### Part 1 — Swift fundamentals
+
+**Resource:** Swift Playgrounds (Mac App Store) — "Get Started with Apps"
+(Learn the Basics of Apps, Swift 5.8 Edition). Completed.
+
+**Hours:** 6 hours
+![alt](ur
+<img width="351" height="138" alt="Screenshot 2026-09-17 at 14 36 37" src="https://github.com/user-attachments/assets/20c4b80d-357f-4e0f-836d-581648a791db" />
+l)
+
+### Part 2 — ASCII playground
+
+[Week02 playground](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week02)
+— prints my personal logo as ASCII art.
+
+The logo comes from my portfolio site, kiabai.me. 
+
+The playground follows `animals ascii` from 02-Ascii-Play: `load()` pulls the
+text out of the playground bundle, `split(separator: "\n")` turns it into an
+array of lines, and a `for` loop prints them.
+
