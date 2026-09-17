@@ -10,3 +10,16 @@ Week 01 – Swift Fundamentals
 - Used `Int.random()` to randomly choose symbols in my text art Playground.
 
 Still getting used to Swift syntax and Xcode Playground, especially ranges and function syntax.
+
+## Week 02 – Swift Fundamentals
+
+### Notes
+- Learned how multiline strings `""" """` can store ASCII art across multiple lines.
+- Practiced nested `for` loops to generate rows and columns of text.
+- Learned how `randomElement()` can randomly select values from an array.
+- Practiced using function parameters, such as `width` and `lines`, to control the output.
+- Used functions to separate different parts of the program, such as generating the sky and showing the city.
+
+### Issues
+- Still getting used to nested loops and understanding how the inner and outer loops work together.
+- Function parameters are becoming clearer, but I still need more practice writing them from scratch.
