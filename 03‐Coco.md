@@ -1,2 +1,2 @@
 - [Week1 Playground](https://github.com/CocoDai9/molab-2026-itp-Coco/blob/main/Week1/MyPlayground.playground/Contents.swift)
-- [Week2 Playground](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/7e347ee778138d81d0fc4d37dad218b8580b9679/Week2)
+- [Week2 Playground](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/9fce626fecc82dee8f3a564a48840c356c0a5b42/Week2)
