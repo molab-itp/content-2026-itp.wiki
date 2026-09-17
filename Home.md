@@ -12,7 +12,7 @@ Welcome to the content-2026-itp wiki!
 - Iris -- [week 2 playground](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week02/AsciiCity.playground)
 - Eshaan -- [week 2 code](https://github.com/eshlovescode/molab-2026-itp-beachy/blob/main/Week%202)
 - Zhaoquan -- [week 2 playground](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/blob/main/week2/MyPlayground.playground)
-- Coco -- [Week2 Playground](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/7e347ee778138d81d0fc4d37dad218b8580b9679/Week2)
+- Coco -- [Week2 Playground](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/9fce626fecc82dee8f3a564a48840c356c0a5b42/Week2)
 - Christy Liu -- [Week02: playground](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week02)
 - Tiffany -- [week 2 playground](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%202/MyPlayground.playground)
 - Alua -- [week 2](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-2/Week-2-hw.playground)
