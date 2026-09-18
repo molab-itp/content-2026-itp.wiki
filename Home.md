@@ -1,5 +1,13 @@
 Welcome to the content-2026-itp wiki!
 
+## Week 03 Homework
+
+- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/03_swiftui.md#homework-week03)
+
+**Week 03 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week02)
+
 ## Week 02 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/02_swift.md#homework-week02)
