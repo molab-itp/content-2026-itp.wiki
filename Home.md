@@ -51,3 +51,4 @@ Welcome to the content-2026-itp wiki!
 - Zhaoquan -- [week 1 assignment](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/blob/main/Week1/MyPlayground.playground/Contents.swift)
 - Cathy -- [week 1 playground](https://github.com/cvd9683-gif/molab-2026-itp-cathy)
 - Christy -- [Week 1 playground](https://github.com/ChristyLiu557/molab-2026-itp-Christy/blob/main/week01/TextArt.playground/Contents.swift)
+- Luoming -- [week 1 playground](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/blob/main/Week%201/Leaf-Week1.swift)
