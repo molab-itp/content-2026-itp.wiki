@@ -8,6 +8,7 @@ Welcome to the content-2026-itp wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week02)
 - Olivia -- [week 3](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/blob/main/week3-Aquarium/week3-Aquarium/ContentView.swift)
+- Iris -- [week 3](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week03/RandomAnimal)
 
 ## Week 02 Homework
 
