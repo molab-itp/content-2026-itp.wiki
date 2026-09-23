@@ -25,3 +25,11 @@ Still getting used to Swift syntax and Xcode Playground, especially ranges and f
 - Still getting used to nested loops and understanding how the inner and outer loops work together.
 - Function parameters are becoming clearer, but I still need more practice writing them from scratch.
 
+## Week 03 – SwiftUI
+
+### Notes
+- Started learning the basic structure of a SwiftUI app and how View works.
+- Practiced using VStack, ZStack, Text, Image, and Button to build a simple interface.
+- Learned how @State can update the UI when a value changes.
+- Used NavigationStack and NavigationLink to create a simple multi-view app.
+- Built a Random Animal app using arrays and random numbers to generate different animals, decorations, and colors.
