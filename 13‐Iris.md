@@ -1,5 +1,6 @@
-Week 01 – Swift Fundamentals
+## Week 01 – Swift Fundamentals
 
+### Notes
 - Learned that `let` is used for constants, while `var` is used for values that can change.
 - Practiced basic data types: `String`, `Int`, `Double`, and `Bool`.
 - Learned that arrays store multiple values and use indexes starting from 0.
@@ -23,3 +24,4 @@ Still getting used to Swift syntax and Xcode Playground, especially ranges and f
 ### Issues
 - Still getting used to nested loops and understanding how the inner and outer loops work together.
 - Function parameters are becoming clearer, but I still need more practice writing them from scratch.
+
