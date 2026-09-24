@@ -38,6 +38,7 @@ Welcome to the content-2026-itp wiki!
 - Kia -- [week 2 playground](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week02)
 - Jackie -- [week 2 playground](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week02)
 - Luoming Ye -- [week 2 playground](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%202)
+-Cathy -- [week 2 playground] (https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week02)
 
 
 ## Week 01 Homework
