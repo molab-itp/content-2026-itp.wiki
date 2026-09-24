@@ -1,9 +1,9 @@
 **Week 3**
 
 [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui) 
+
 Aquarium - sea animals generations (random emoji, size, and location)
-<img width="457" height="911" alt="Screenshot 2026-09-24 at 14 26 13" src="https://github.com/user-attachments/assets/684c434e-7748-4db7-a2a5-2c692b8b5f80" />
-<img width="475" height="919" alt="Screenshot 2026-09-24 at 14 25 52" src="https://github.com/user-attachments/assets/a97bfe85-4764-479c-9bbb-89f7cba28c18" />
+<img width="457" height="911" alt="Screenshot 2026-09-24 at 14 26 13" src="https://github.com/user-attachments/assets/684c434e-7748-4db7-a2a5-2c692b8b5f80" /><img width="475" height="919" alt="Screenshot 2026-09-24 at 14 25 52" src="https://github.com/user-attachments/assets/a97bfe85-4764-479c-9bbb-89f7cba28c18" />
 
 
 **Week 2**
