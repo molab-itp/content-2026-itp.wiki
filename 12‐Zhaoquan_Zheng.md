@@ -27,7 +27,7 @@ One concept that became clearer to me was how values can accumulate inside a loo
 
 ```swift
 line += symbols[randomInt]
-````markdown
+```
 
 
 ## Week 2
@@ -88,6 +88,8 @@ In `PatternView`, I created an array of visual elements:
 
 ```swift
 let symbols = ["🐰", "🌸", "✨", "🥕"]
+```
+
 I then used a random number to choose an element from the array:
 
 let randomIndex = Int.random(in: 0..<symbols.count)
