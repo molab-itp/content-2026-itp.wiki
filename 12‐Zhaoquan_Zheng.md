@@ -27,7 +27,7 @@ One concept that became clearer to me was how values can accumulate inside a loo
 
 ```swift
 line += symbols[randomInt]
-
+```text
 
 
 ## Week 2
