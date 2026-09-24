@@ -82,3 +82,19 @@ The playground follows `animals ascii` from 02-Ascii-Play: `load()` pulls the
 text out of the playground bundle, `split(separator: "\n")` turns it into an
 array of lines, and a `for` loop prints them.
 
+## Week 03
+
+### Part 1 — Swift fundamentals + SwiftUI
+
+<img width="333" height="131" alt="Screenshot 2026-09-24 at 14 11 06" src="https://github.com/user-attachments/assets/43f1e46f-8fd6-4388-994a-8b127cf38449" />
+
+**Hours:** 6 hours
+
+### Part 2 — Random SwiftUI app
+
+[Week03 project](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week03/RandomCanvas)
+— two tabs, each a Canvas grid of random emoji:
+
+- **Hearts:** random-colour heart emoji
+- **Mahjong:** random mahjong tiles
+
