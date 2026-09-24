@@ -27,3 +27,30 @@ One concept that became clearer to me was how values can accumulate inside a loo
 
 ```swift
 line += symbols[randomInt]
+
+## Week 2
+
+For Week 2, I continued learning Swift fundamentals through the next section of *100 Days of SwiftUI*.
+
+I focused on:
+
+- Default parameter values
+- Throwing functions
+- Error handling with `do`, `try`, and `catch`
+- Closures
+- Passing functions into functions
+- Structs
+- Stored and computed properties
+- Property observers
+- Access control
+- Static properties and methods
+- Classes
+- Inheritance
+- Protocols
+- Extensions
+- Optionals
+- Nil coalescing
+
+This week was more challenging because many of the concepts were more abstract than the topics from Week 1.
+
+I spent more time understanding closures, computed properties, and optionals. I also started to understand how Swift handles errors and why functions can use `throw` instead of returning a normal value.
