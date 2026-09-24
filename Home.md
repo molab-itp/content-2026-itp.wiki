@@ -10,7 +10,7 @@ Welcome to the content-2026-itp wiki!
 - Olivia -- [week 3](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/blob/main/week3-Aquarium/week3-Aquarium/ContentView.swift)
 - Iris -- [week 3](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week03/RandomAnimal)
 - Christy -- [week 3](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/week03/week3%20homework) 
-- Queena -- [week 3](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week3/RandomBunnyApp)
+- Zhaoquan -- [week 3](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week3/RandomBunnyApp)
 - Ran -- [week 3](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week3_assignment%20)
 - Alua -- [week 3](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-3/Homework)
 - Kia -- [week 3](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week03/RandomCanvas)
