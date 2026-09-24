@@ -15,6 +15,7 @@ Welcome to the content-2026-itp wiki!
 - Alua -- [week 3](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-3/Homework)
 - Kia -- [week 3](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week03/RandomCanvas)
 - Jackie -- [week 3 TenPrintTiles](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week03/TenPrintTiles)
+- Tiffany -- [week 3 Pattern Try](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%203/Pattern%20Try)
 
 
 ## Week 02 Homework
