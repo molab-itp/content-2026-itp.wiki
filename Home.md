@@ -13,6 +13,7 @@ Welcome to the content-2026-itp wiki!
 - Queena -- [week 3](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week3/RandomBunnyApp)
 - Ran -- [week 3](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week3_assignment%20)
 - Alua -- [week 3](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-3/Homework)
+- Kia -- [week 3](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week03/RandomCanvas)
 
 
 ## Week 02 Homework
