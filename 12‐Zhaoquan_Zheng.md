@@ -28,6 +28,8 @@ One concept that became clearer to me was how values can accumulate inside a loo
 ```swift
 line += symbols[randomInt]
 
+
+
 ## Week 2
 
 For Week 2, I continued learning Swift fundamentals through the next section of *100 Days of SwiftUI*.
