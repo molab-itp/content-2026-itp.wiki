@@ -60,6 +60,6 @@ Welcome to the content-2026-itp wiki!
 - Valerie -- [week 1 playground](https://github.com/linjianing226/molab-2026-itp-valerie/tree/main/Week01/Week01-Playground.playground)
 - Eshaan -- [week 1 playground](https://github.com/eshlovescode/molab-2026-itp-beachy/blob/main/Week%201/MyPlayground.playground/Contents.swift)
 - Zhaoquan -- [week 1 assignment](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/blob/main/Week1/MyPlayground.playground/Contents.swift)
-- Cathy -- [week 1 playground](https://github.com/cvd9683-gif/molab-2026-itp-cathy)
+- Cathy -- [week 1 playground](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week01/Garden.playground)
 - Christy -- [Week 1 playground](https://github.com/ChristyLiu557/molab-2026-itp-Christy/blob/main/week01/TextArt.playground/Contents.swift)
 - Luoming -- [week 1 playground](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/blob/main/Week%201/Leaf-Week1.swift)
