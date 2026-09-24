@@ -17,3 +17,11 @@ Week 2
 * Study 100 Days of SwiftUI Day1-7
 * Playground: Pattern Making  
 <img width="298" height="296" alt="Screenshot 2026-09-24 at 00 30 48" src="https://github.com/user-attachments/assets/0d746a2f-cb90-46ab-979d-c54c4be41443" />
+
+
+Week 3 
+* [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui)
+* <img width="450" height="697" alt="Screenshot 2026-09-24 at 15 29 55" src="https://github.com/user-attachments/assets/02d44949-0f8b-403a-ad1b-fc49a20a61e7" />
+<img width="448" height="702" alt="Screenshot 2026-09-24 at 15 35 18" src="https://github.com/user-attachments/assets/91799abf-ccc6-4ef0-aed1-b3a148cef1cc" />
+
+
