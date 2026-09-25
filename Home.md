@@ -1,15 +1,23 @@
 Welcome to the content-2026-itp wiki!
 
+## Week 04 Homework
+
+- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/04_swiftui.md#homework-week04)
+
+**Week 04 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week04)
+
 ## Week 03 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/03_swiftui.md#homework-week03)
 
 **Week 03 Homework Links**
 
-- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week02)
+- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week03)
 - Olivia -- [week 3](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/blob/main/week3-Aquarium/week3-Aquarium/ContentView.swift)
 - Iris -- [week 3](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week03/RandomAnimal)
-- Christy -- [week 3](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/week03/week3%20homework) 
+- Christy -- [week 3](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/week03/week3%20homework)
 - Zhaoquan -- [week 3](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week3/RandomBunnyApp)
 - Ran -- [week 3](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week3_assignment%20)
 - Alua -- [week 3](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-3/Homework)
@@ -17,7 +25,6 @@ Welcome to the content-2026-itp wiki!
 - Jackie -- [week 3 TenPrintTiles](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week03/TenPrintTiles)
 - Tiffany -- [week 3 Pattern Try](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%203/Pattern%20Try)
 - Coco -- [Week3](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/cb8a9614b8d147d67b4b34cab0cb8079e89c09c1/Week3)
-
 
 ## Week 02 Homework
 
@@ -39,7 +46,6 @@ Welcome to the content-2026-itp wiki!
 - Jackie -- [week 2 playground](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week02)
 - Luoming Ye -- [week 2 playground](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%202)
 - Cathy -- [week 2 playground](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week02)
-
 
 ## Week 01 Homework
 
