@@ -3,6 +3,7 @@ Welcome to the content-2026-itp wiki!
 ## Week 04 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/04_swiftui.md#homework-week04)
+- Olivia -- [week 4](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/blob/main/week4-audio/week4-audio/ContentView.swift)
 
 **Week 04 Homework Links**
 
