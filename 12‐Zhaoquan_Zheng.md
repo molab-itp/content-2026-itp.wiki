@@ -128,6 +128,8 @@ The biggest new thing for me this week was learning how SwiftUI can respond to t
 
 For my Week 4 homework, I created a two-page SwiftUI app called **Focus Bunny**.
 
+<img width="230" height="432" alt="截屏2026-09-30 晚上9 54 27" src="https://github.com/user-attachments/assets/12992a09-bf8d-477c-8f88-4233e8453f79" />
+
 The first page is a simple focus timer. It starts at 30 seconds and has three buttons: **Start**, **Pause**, and **Reset**.
 
 I used `@State` to store the remaining time and whether the timer is playing:
@@ -177,6 +179,8 @@ Button("Reset") {
 ```
 
 The app also has a second page called **Focus Sounds**.
+<img width="233" height="431" alt="截屏2026-09-30 晚上9 54 35" src="https://github.com/user-attachments/assets/11c73469-fb54-4db7-a78f-92784e85bbac" />
+
 
 I used `NavigationLink` to move from the timer page to the sound page:
 
