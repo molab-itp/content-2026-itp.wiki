@@ -10,6 +10,7 @@ Welcome to the content-2026-itp wiki!
 - Ran -- [week 4](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week4/week4)
 - Kia -- [week 4](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week04/PGONE)
 - Luoming -- [week 4](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%204)
+- Alua -- [week 4](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-4/Week-4-HW)
 
 
 **Week 04 Homework Links**
