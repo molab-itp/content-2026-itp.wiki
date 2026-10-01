@@ -106,3 +106,123 @@ For example:
 I also added a Generate Again button so the user can create a new random pattern.
 
 This project helped me connect the Swift fundamentals I practiced in the first two weeks, especially arrays, loops, functions, and random numbers, with SwiftUI.
+
+## Week 04
+
+This week I continued working with SwiftUI and learned more about state, timers, navigation, and audio playback.
+
+Some of the main things I practiced were:
+
+- `@State`
+- `NavigationView`
+- `NavigationLink`
+- Creating multiple views
+- `Timer.publish()`
+- `.onReceive()`
+- `@Environment`
+- `@Observable`
+- `AVAudioPlayer`
+- Playing and stopping audio
+
+The biggest new thing for me this week was learning how SwiftUI can respond to time and audio.
+
+For my Week 4 homework, I created a two-page SwiftUI app called **Focus Bunny**.
+
+The first page is a simple focus timer. It starts at 30 seconds and has three buttons: **Start**, **Pause**, and **Reset**.
+
+I used `@State` to store the remaining time and whether the timer is playing:
+
+```swift
+@State var secondsRemaining = 30
+@State var isPlaying = false
+```
+
+I used a timer that updates every second:
+
+```swift
+let timer = Timer.publish(
+    every: 1,
+    on: .main,
+    in: .common
+).autoconnect()
+```
+
+Then I used `.onReceive()` to decrease the remaining time while the timer is running:
+
+```swift
+.onReceive(timer) { _ in
+    if isPlaying {
+        if secondsRemaining > 0 {
+            secondsRemaining -= 1
+        }
+    }
+}
+```
+
+The Start, Pause, and Reset buttons change the state of the timer:
+
+```swift
+Button("Start") {
+    isPlaying = true
+}
+
+Button("Pause") {
+    isPlaying = false
+}
+
+Button("Reset") {
+    secondsRemaining = 30
+    isPlaying = false
+}
+```
+
+The app also has a second page called **Focus Sounds**.
+
+I used `NavigationLink` to move from the timer page to the sound page:
+
+```swift
+NavigationLink(destination: SoundView()) {
+    Text("Focus Sounds")
+}
+```
+
+On the second page, the user can play or stop a rain sound.
+
+I used `AVAudioPlayer` to load and play a local `.mp3` file:
+
+```swift
+func play() {
+    player = loadBundleAudio("rain.mp3")
+    player?.numberOfLoops = -1
+    player?.play()
+}
+
+func stop() {
+    player?.stop()
+}
+```
+
+I also practiced sharing data between views using `@Environment`:
+
+```swift
+@Environment(AudioDJ.self) var audioDJ
+```
+
+The Play and Stop buttons call the audio functions:
+
+```swift
+Button("Play") {
+    audioDJ.play()
+}
+
+Button("Stop") {
+    audioDJ.stop()
+}
+```
+
+This project helped me understand how SwiftUI state can control things that change over time instead of only displaying static content.
+
+It also helped me understand how multiple views can share the same data and functions through the environment.
+
+Compared with my Week 3 project, this app feels more interactive because it responds to both **time** and **audio**.
+
