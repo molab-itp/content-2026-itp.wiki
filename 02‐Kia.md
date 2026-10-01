@@ -98,3 +98,15 @@ array of lines, and a `for` loop prints them.
 - **Hearts:** random-colour heart emoji
 - **Mahjong:** random mahjong tiles
 
+## Week 04
+
+### PGONE (audio app)
+
+[Week04 project](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week04/PGONE)
+— a SwiftUI version of my p5.js sketch.
+Five stems of one song (bass, drums, guitar, violin, vocal) loop together.
+
+- **Stage:** drag the 🎶 circle around; each track gets louder and its circle
+  grows the closer you are to it
+- **Mixer:** one slider per track
+
