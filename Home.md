@@ -7,6 +7,7 @@ Welcome to the content-2026-itp wiki!
 - Iris -- [week 4](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week04/MoodSound)
 - Coco -- [week 4](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/c4230b1b5207b0e41bc2faf622fddf51d45e53ef/Week4)
 - Zhaoquan -- [week 4](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week4/Untitled%20Project)
+- Ran -- [week 4](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week4/week4)
 
 **Week 04 Homework Links**
 
