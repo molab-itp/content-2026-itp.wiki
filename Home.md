@@ -1,8 +1,20 @@
 Welcome to the content-2026-itp wiki!
 
+## Week 05 Homework
+
+- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/05_data.md#homework-week05)
+
+**Week 05 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week05)
+
 ## Week 04 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/04_swiftui.md#homework-week04)
+
+**Week 04 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week04)
 - Olivia -- [week 4](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/blob/main/week4-audio/week4-audio/ContentView.swift)
 - Iris -- [week 4](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week04/MoodSound)
 - Coco -- [week 4](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/c4230b1b5207b0e41bc2faf622fddf51d45e53ef/Week4)
@@ -11,11 +23,6 @@ Welcome to the content-2026-itp wiki!
 - Kia -- [week 4](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week04/PGONE)
 - Luoming -- [week 4](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%204)
 - Alua -- [week 4](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-4/Week-4-HW)
-
-
-**Week 04 Homework Links**
-
-- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week04)
 
 ## Week 03 Homework
 
@@ -35,7 +42,6 @@ Welcome to the content-2026-itp wiki!
 - Tiffany -- [week 3 Pattern Try](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%203/Pattern%20Try)
 - Coco -- [Week3](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/cb8a9614b8d147d67b4b34cab0cb8079e89c09c1/Week3)
 - Luoming -- [Week3](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%203)
-
 
 ## Week 02 Homework
 
