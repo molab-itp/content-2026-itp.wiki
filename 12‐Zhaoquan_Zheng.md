@@ -179,8 +179,8 @@ Button("Reset") {
 ```
 
 The app also has a second page called **Focus Sounds**.
-<img width="233" height="431" alt="截屏2026-09-30 晚上9 54 35" src="https://github.com/user-attachments/assets/11c73469-fb54-4db7-a78f-92784e85bbac" />
 
+<img width="233" height="431" alt="截屏2026-09-30 晚上9 54 35" src="https://github.com/user-attachments/assets/11c73469-fb54-4db7-a78f-92784e85bbac" />
 
 I used `NavigationLink` to move from the timer page to the sound page:
 
