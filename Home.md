@@ -29,6 +29,8 @@ Welcome to the content-2026-itp wiki!
 - Jackie -- [week 3 TenPrintTiles](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week03/TenPrintTiles)
 - Tiffany -- [week 3 Pattern Try](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%203/Pattern%20Try)
 - Coco -- [Week3](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/cb8a9614b8d147d67b4b34cab0cb8079e89c09c1/Week3)
+- Luoming -- [Week3](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%203)
+
 
 ## Week 02 Homework
 
