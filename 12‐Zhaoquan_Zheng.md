@@ -230,3 +230,176 @@ It also helped me understand how multiple views can share the same data and func
 
 Compared with my Week 3 project, this app feels more interactive because it responds to both **time** and **audio**.
 
+## Week 05
+
+This week I continued developing my **Focus Bunny** navigation app from Week 04.
+
+For this week's homework, I incorporated ideas from the class demos into my existing app instead of creating a completely new project.
+
+The main class demos I used were:
+
+- `05-AppStorageDemo`
+- `05-TimerDemo`
+
+### AppStorage
+
+The biggest new thing I learned this week was `@AppStorage`.
+
+I used `@AppStorage` to save the number of focus sessions:
+
+```swift
+@AppStorage("focusSessions") var focusSessions: Int = 0
+```
+
+I display the saved number on the main page:
+
+```swift
+Text("Focus Sessions: \(focusSessions)")
+    .font(.title2)
+```
+
+I also added two buttons so the user can increase or decrease the number of sessions:
+
+```swift
+HStack {
+    Button("+ Session") {
+        focusSessions += 1
+    }
+    .frame(width: 100, height: 40)
+    .background(Color.gray)
+    .foregroundColor(Color.white)
+    .cornerRadius(20)
+
+    Button("- Session") {
+        focusSessions -= 1
+    }
+    .frame(width: 100, height: 40)
+    .background(Color.gray)
+    .foregroundColor(Color.white)
+    .cornerRadius(20)
+}
+```
+
+The important difference I noticed between `@State` and `@AppStorage` is that the value stored with `@AppStorage` remains after I stop and reopen the app.
+
+For example, if the user changes:
+
+```text
+Focus Sessions: 0
+```
+
+to:
+
+```text
+Focus Sessions: 3
+```
+
+the app still shows `3` after it is closed and opened again.
+
+### Timer Interaction
+
+I also incorporated an interaction from the `05-TimerDemo`.
+
+In the class example, tapping the timer increases the time. I added the same idea to my Focus Bunny timer.
+
+```swift
+Text("\(secondsRemaining)")
+    .font(.system(size: 80))
+    .onTapGesture {
+        secondsRemaining += 10
+    }
+
+Text("Tap on time to increase")
+    .foregroundColor(.gray)
+```
+
+Now the user can tap the displayed time to add 10 seconds.
+
+For example:
+
+```text
+30 → 40 → 50 → 60
+```
+
+### Timer Buttons
+
+I also adjusted the visual style of the existing Start, Pause, and Reset buttons using properties shown in the Timer demo.
+
+```swift
+HStack {
+    Button("Start") {
+        isPlaying = true
+    }
+    .frame(width: 80, height: 40)
+    .background(Color.black)
+    .foregroundColor(Color.white)
+    .cornerRadius(20)
+
+    Button("Pause") {
+        isPlaying = false
+    }
+    .frame(width: 80, height: 40)
+    .background(Color.black)
+    .foregroundColor(Color.white)
+    .cornerRadius(20)
+
+    Button("Reset") {
+        secondsRemaining = 30
+        isPlaying = false
+    }
+    .frame(width: 80, height: 40)
+    .background(Color.black)
+    .foregroundColor(Color.white)
+    .cornerRadius(20)
+}
+```
+
+This helped make the timer controls more visually consistent while keeping the code simple.
+
+### Current App Structure
+
+The app now includes:
+
+- A focus timer
+- Start, Pause, and Reset controls
+- Tap the timer to add 10 seconds
+- Focus session tracking with `@AppStorage`
+- Saved session data after reopening the app
+- Navigation to a second page
+- Rain sound playback
+- Play and Stop audio controls
+
+The basic navigation structure from Week 04 is still the same:
+
+```text
+Focus Bunny
+    ↓
+Focus Timer
+    ↓
+Focus Sessions
+    ↓
+Focus Sounds
+```
+
+### What I Learned
+
+This week I practiced:
+
+- `@AppStorage`
+- Saving simple user data
+- The difference between `@State` and `@AppStorage`
+- `.onTapGesture`
+- Updating a timer through user interaction
+- Reusing ideas from class demos in an existing SwiftUI project
+- Continuing to improve a navigation app instead of starting over
+- Using `.frame()`
+- Using `.background()`
+- Using `.foregroundColor()`
+- Using `.cornerRadius()`
+
+The most useful thing I learned was that `@AppStorage` can save small pieces of user data very easily.
+
+Before this week, most of the values in my app reset when the app restarted. Now the Focus Sessions value can persist between app launches.
+
+I also learned that I can take a small interaction from a class demo, such as tapping the timer to add time, and adapt it to my own project without changing the overall app structure.
+
