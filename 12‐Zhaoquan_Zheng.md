@@ -235,11 +235,13 @@ Compared with my Week 3 project, this app feels more interactive because it resp
 This week I continued developing my **Focus Bunny** navigation app from Week 04.
 
 For this week's homework, I incorporated ideas from the class demos into my existing app instead of creating a completely new project.
+<img width="255" height="425" alt="截屏2026-10-06 晚上7 11 02" src="https://github.com/user-attachments/assets/313a4fea-f6db-4e00-ab30-380cf54738e5" />
+
+
 
 The main class demos I used were:
 
-- 
-`05-AppStorageDemo`
+- `05-AppStorageDemo`
 - `05-TimerDemo`
 
 ### AppStorage
