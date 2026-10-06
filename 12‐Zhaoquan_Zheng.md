@@ -239,7 +239,6 @@ For this week's homework, I incorporated ideas from the class demos into my exis
 The main class demos I used were:
 
 - 
-<img width="255" height="425" alt="截屏2026-10-06 晚上7 11 02" src="https://github.com/user-attachments/assets/d24b206e-75b4-4f75-abfc-261aec4a4aeb" />
 `05-AppStorageDemo`
 - `05-TimerDemo`
 
