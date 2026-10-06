@@ -1,3 +1,12 @@
+**Week 5**
+
+Reference the in class TimeDemo to add an time countdown feature for the audio playing (use the timer.publish and timeRemaining)
+
+<img width="345" height="667" alt="Screenshot 2026-10-06 at 12 12 01" src="https://github.com/user-attachments/assets/d2a9f03e-bc7d-43d0-a110-1c723ae68abb" />
+<img width="351" height="670" alt="Screenshot 2026-10-06 at 12 12 08" src="https://github.com/user-attachments/assets/770b3031-c100-4deb-811e-b6c1175a735b" />
+
+
+
 **Week 4**
 
 [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui) 
