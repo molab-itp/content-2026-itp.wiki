@@ -33,3 +33,23 @@ Still getting used to Swift syntax and Xcode Playground, especially ranges and f
 - Learned how @State can update the UI when a value changes.
 - Used NavigationStack and NavigationLink to create a simple multi-view app.
 - Built a Random Animal app using arrays and random numbers to generate different animals, decorations, and colors.
+
+## Week 04 – SwiftUI Audio
+
+### Notes
+- Built a two-page SwiftUI app called MoodSound.
+- Used @State to store the selected mood and pass it to another view.
+- Learned how to add local audio files to an Xcode project.
+- Used AVFoundation and AVAudioPlayer to play and stop audio.
+- Connected different moods with different sound files.
+- Got more familiar with NavigationStack, NavigationLink, and passing data between views.
+
+## Week 05 – Local Data and Sensors
+
+### Notes
+- Learned that @Binding allows two views to share and update the same value.
+- Learned how @AppStorage can save simple data locally so it remains after restarting the app.
+- Explored how iPhone sensors can detect device motion, orientation, and vibration.
+- Looked at the Bubble Level and Seismometer examples to understand how sensor data can control a SwiftUI interface.
+- Learned that some app data only exists in memory, while other data can be stored locally.
+- Explored simple SwiftUI shapes and animations.
