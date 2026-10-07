@@ -5,6 +5,7 @@ Welcome to the content-2026-itp wiki!
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/05_data.md#homework-week05)
 
 - Olivia Qiu - [Week 5](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week5-time)
+- Iris Zhu -- [Week 5](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week05/MoodSound)
 
 **Week 05 Homework Links**
 
