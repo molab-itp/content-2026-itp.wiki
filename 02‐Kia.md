@@ -110,3 +110,27 @@ Five stems of one song (bass, drums, guitar, violin, vocal) loop together.
   grows the closer you are to it
 - **Mixer:** one slider per track
 
+## Week 05
+
+### PGONE + Album tab
+
+[Week05 project](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week05/PGONE)
+— builds on Week 04's PGONE, now with a new song (bass, drums, metronome,
+other, vocals) and a third tab.
+
+- **Album:** paste an image url and tap **Show**; `AsyncImage` loads the cover.
+  The shown url is saved with `@AppStorage` (from 05-AppStorageDemo), so the
+  cover is still there after the app is closed.
+
+### Final project idea — menu photo lookup
+
+When a menu is in a language you can't read, a translation alone still
+doesn't show what the dish looks like. The idea: take a photo of a menu
+in another language, and the app
+
+1. reads the text on the menu (camera + text recognition)
+2. translates each dish name
+3. finds pictures of each dish and shows them next to the translation
+
+Why a phone: the camera is already in your hand at the table, and it has
+to work in the moment, while ordering.
