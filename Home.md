@@ -12,6 +12,7 @@ Welcome to the content-2026-itp wiki!
 - Ran -- [Week 5](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week5)
 - Coco -- [Week5](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/71cb9cc1f4d79159c70899d9fb9af78a35ef38fe/Week5)
 - Jackie -- [week 5 TurnBack](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week05/TurnBack)
+- Alua -- [week 5](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-5/homework)
 
 
 ## Week 04 Homework
