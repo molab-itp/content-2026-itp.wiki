@@ -1,5 +1,13 @@
 Welcome to the content-2026-itp wiki!
 
+## Week 06 Homework
+
+- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/06_data.md#homework-week06)
+
+**Week 06 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week06)
+
 ## Week 05 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/05_data.md#homework-week05)
@@ -17,7 +25,6 @@ Welcome to the content-2026-itp wiki!
 - Tiffany -- [week 5 Study Timer Storage](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%205)
 - Zhaoquan -- [week 5](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week5/Bunny)
 - Luoming -- [week 5](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%205)
-
 
 ## Week 04 Homework
 
