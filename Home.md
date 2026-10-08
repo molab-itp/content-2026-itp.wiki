@@ -11,6 +11,7 @@ Welcome to the content-2026-itp wiki!
 - Iris Zhu -- [Week 5](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week05/MoodSound)
 - Ran -- [Week 5](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week5)
 - Coco -- [Week5](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/71cb9cc1f4d79159c70899d9fb9af78a35ef38fe/Week5)
+- Jackie -- [week 5 TurnBack](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week05/TurnBack)
 
 
 ## Week 04 Homework
@@ -28,6 +29,7 @@ Welcome to the content-2026-itp wiki!
 - Kia -- [week 4](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week04/PGONE)
 - Luoming -- [week 4](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%204)
 - Alua -- [week 4](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-4/Week-4-HW)
+- Jackie -- [week 4 MinuteGarden](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week04/MinuteGarden)
 
 ## Week 03 Homework
 
