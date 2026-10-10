@@ -3,6 +3,7 @@ Welcome to the content-2026-itp wiki!
 ## Week 06 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/06_data.md#homework-week06)
+- Olivia -- [Week 6](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week6-recorder)
 
 **Week 06 Homework Links**
 
