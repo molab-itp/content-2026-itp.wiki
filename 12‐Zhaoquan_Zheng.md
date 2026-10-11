@@ -412,6 +412,10 @@ This week I continued developing my **Focus Bunny** app from previous weeks.
 
 For Week 06, I focused on saving and restoring data using JSON. I also continued practicing Swift fundamentals and reused techniques from the class demos.
 
+<img width="237" height="461" alt="截屏2026-10-11 下午2 21 53" src="https://github.com/user-attachments/assets/fe603335-a1a2-47ab-a5f9-dbf274551fc6" />
+
+
+
 ### Progress
 
 I added a new feature called **Bunny Focus Log**.
