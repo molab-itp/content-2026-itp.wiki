@@ -45,8 +45,7 @@ Welcome to the content-2026-itp wiki!
 - Jackie -- [week 4 MinuteGarden](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week04/MinuteGarden)
 - Tiffany -- [week 4 Study Timer](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%204)
 - Cathy -- [Breathe](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week04)
-- Christy -- [week 4] (https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week04) 
-
+- Christy -- [week 4](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week04)
 ## Week 03 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/03_swiftui.md#homework-week03)
