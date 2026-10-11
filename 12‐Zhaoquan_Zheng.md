@@ -406,3 +406,170 @@ Before this week, most of the values in my app reset when the app restarted. Now
 
 I also learned that I can take a small interaction from a class demo, such as tapping the timer to add time, and adapt it to my own project without changing the overall app structure.
 
+## Week 06
+
+This week I continued developing my **Focus Bunny** app from previous weeks.
+
+For Week 06, I focused on saving and restoring data using JSON. I also continued practicing Swift fundamentals and reused techniques from the class demos.
+
+### Progress
+
+I added a new feature called **Bunny Focus Log**.
+
+Each time the user adds a focus session to the log, the app creates a `FocusRecord`:
+
+```swift
+struct FocusRecord: Identifiable, Codable {
+    var id = UUID()
+    var seconds: Int
+}
+```
+
+For example:
+
+```text
+🥕 30 seconds
+🥕 40 seconds
+🥕 50 seconds
+```
+
+I used an array to store the focus records:
+
+```swift
+@State var focusRecords: [FocusRecord] = []
+```
+
+The user can add the current timer value to the log:
+
+```swift
+Button("Add to Focus Log") {
+    focusRecords.append(
+        FocusRecord(seconds: secondsRemaining)
+    )
+}
+```
+
+I used `ForEach` to display the saved focus records on the screen:
+
+```swift
+ForEach(focusRecords) { record in
+    HStack {
+        Text("🥕")
+        Text("\(record.seconds) seconds")
+    }
+}
+```
+
+### JSON Saving and Loading
+
+I used the JSON saving and loading approach from the Week 06 class demos.
+
+The app can now:
+
+- Save the Bunny Focus Log as JSON
+- Clear the current log
+- Restore the saved log from the JSON file
+
+The saved file is:
+
+```text
+focusRecords.json
+```
+
+I used:
+
+```swift
+JSONEncoder()
+```
+
+to convert the Swift data into JSON.
+
+I used:
+
+```swift
+JSONDecoder()
+```
+
+to convert the JSON file back into Swift data.
+
+The app has three data controls:
+
+```text
+Save
+Clear
+Restore
+```
+
+This made it easy to test whether the saved data was actually being restored.
+
+For example:
+
+```text
+1. Add several focus records
+2. Save the log
+3. Clear the log
+4. Restore the log
+5. The previous records appear again
+```
+
+### Current App
+
+The app now includes:
+
+- Focus timer
+- Start, Pause, and Reset controls
+- Tap the timer to add 10 seconds
+- Focus Sessions using `@AppStorage`
+- Bunny Focus Log
+- JSON Save and Restore
+- Rain sound playback
+- Navigation between the timer and sound page
+
+### Problems
+
+One issue I encountered was a warning in Xcode when reading the JSON file:
+
+```text
+'init(contentsOfFile:)' was deprecated in iOS 18
+```
+
+The code still works, but Xcode recommends a newer version of this API.
+
+For this assignment, I kept the same approach used in the class JSON demo so I could better understand the class example before changing it.
+
+Another challenge was deciding what data would be meaningful to save.
+
+Instead of only saving one number, I decided to save individual focus records so the saved data became part of the actual app experience.
+
+### Plans
+
+Next, I would like to continue improving Focus Bunny without making the project too complicated.
+
+Possible next steps are:
+
+- Improve the Focus Log
+- Explore saving more information about each focus session
+- Continue improving navigation
+- Continue practicing Swift fundamentals
+- Explore more SwiftUI examples from class
+
+
+### What I Learned
+
+This week I learned more about persistent data.
+
+In Week 05, I used `@AppStorage` to save a simple value.
+
+In Week 06, I learned how to save a collection of custom data using:
+
+```text
+Codable
+JSONEncoder
+JSONDecoder
+FileManager
+```
+
+I also learned how `Identifiable` and `ForEach` can be used together to display a collection of saved records.
+
+The Bunny Focus Log helped me understand how saved data can become part of an app feature instead of only being used as a technical exercise.
+
