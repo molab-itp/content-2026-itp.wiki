@@ -1,3 +1,10 @@
+**Week 6**
+
+Reference the recorder demo to add a recording your own audio feature to the sleep sound app
+
+<img width="394" height="765" alt="Screenshot 2026-10-12 at 10 21 35" src="https://github.com/user-attachments/assets/c7648bc7-8f77-4774-b28d-f485910568ba" />
+<img width="404" height="771" alt="Screenshot 2026-10-12 at 10 21 23" src="https://github.com/user-attachments/assets/4887280d-76ed-4445-9b72-3cea544ff337" />
+
 **Week 5**
 
 Reference the in class TimeDemo to add an time countdown feature for the audio playing (use the timer.publish and timeRemaining)
