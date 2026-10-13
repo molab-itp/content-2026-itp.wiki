@@ -5,6 +5,7 @@ Welcome to the content-2026-itp wiki!
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/06_data.md#homework-week06)
 - Olivia -- [Week 6](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week6-recorder)
 - Iris --[Week 6](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week06/MoodSound)
+- Zhaoquan --[Week 6](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week6/Bunny_06)
 
 **Week 06 Homework Links**
 
