@@ -53,3 +53,14 @@ Still getting used to Swift syntax and Xcode Playground, especially ranges and f
 - Looked at the Bubble Level and Seismometer examples to understand how sensor data can control a SwiftUI interface.
 - Learned that some app data only exists in memory, while other data can be stored locally.
 - Explored simple SwiftUI shapes and animations.
+
+## Week 06 – Local Data and JSON
+
+### Notes
+- Learned how JSON can be used to save and restore data locally in an app.
+- Used JSONEncoder to convert Swift data into JSON.
+- Used JSONDecoder to load JSON data back into Swift.
+- Learned the difference between temporary @State data and data saved to a local file.
+- Added a mood history to MoodSound and saved the history as a JSON file.
+- Practiced using arrays to store multiple mood values.
+- Looked at how the class demo separates the View from the data model using Document and @Environment.
