@@ -14,6 +14,7 @@ Welcome to the content-2026-itp wiki!
 - Tiffany -- [week 6 Study Timer Records](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%206)
 - Kia -- [week 6](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week06/DishPeek)
 - Christy -- [week 6](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week06)
+- Coco -- [Week 6](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/f507f20950bf0aefc04502ca099120f537f0b623/Photo%20APP)
 ## Week 05 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/05_data.md#homework-week05)
