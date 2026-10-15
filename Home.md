@@ -11,7 +11,7 @@ Welcome to the content-2026-itp wiki!
 - Iris --[Week 6](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week06/MoodSound)
 - Zhaoquan --[Week 6](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week6/Bunny_06)
 - Jackie -- [week 6 TurnBack: My Walks](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week06/TurnBack)
-
+- Tiffany -- [week 6 Study Timer Records](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%206)
 
 ## Week 05 Homework
 
