@@ -264,3 +264,93 @@ sample files, and write the Heading page. It is also what pushed back on my orig
 whole concept. Every file names the sample its technique came from, and the sensor
 reasoning is something I still need to confirm by walking around with the phone rather
 than taking on faith.
+
+---
+
+# Week 06 — Local Data 2, Files
+
+**Homework:** [Week06/TurnBack](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week06/TurnBack)
+
+`[screenshots - Way Back and My Walks after a few real walks on my phone]`
+
+## Week 06 progress
+
+**What I built:** TurnBack again, plus **My Walks**, a drift log saved as a **JSON file**
+in the app's Documents folder. The saving option I picked is Codable + JSON, from
+[06-ImageEditDemoJSON](https://github.com/molab-itp/06-ImageEditDemoJSON).
+
+Last week I worked out that the marked direction is not worth saving, because the sensor
+picks a new zero every launch. This week's answer to "so what *is* worth saving?" is
+**how wrong the arrow gets**. Mark a direction, walk a loop, come back to the same spot,
+face the way I marked, and tap **I'm back**. Whatever the arrow reads at that moment is
+the gyroscope's drift. Each walk is saved with the place, the date, the minutes I was
+gone and the degrees off.
+
+The saving follows the sample's three pieces:
+
+- `DriftEntry` — one walk, an `Identifiable, Codable` struct (the sample's `ItemModel`)
+- `Model` — the list of entries; loads itself from the file and saves itself back
+  (the sample's `Model` + `ModelJSON`, merged into one file)
+- `Document` — an `@Observable` class shared with `.environment`, which saves after
+  **every** change, so there is no Save button to forget
+
+`SaveLoadJSON.swift` is copied from the sample unchanged. I use its generic
+`saveJSON` / `loadJSON` without having written the `<T: Encodable>` part myself.
+
+```swift
+struct DriftEntry: Identifiable, Codable {
+  var id = UUID()
+  var emoji = ""
+  var name = ""
+  var date = Date()
+  var minutes = 0.0
+  var driftDegrees = 0.0
+}
+```
+
+**UX pass.** I also redesigned both screens with a designer's eye:
+
+- Renamed **Heading → Way Back** and **Drift Log → My Walks**: say what it's for, not
+  which sensor it uses
+- **One main action per step.** Before marking: pick the place, then one big *Mark this
+  direction* button. While walking: the arrow and one big *I'm back - save walk*
+  button. The place picker hides mid-walk
+- **Touch targets:** every button is at least 44 pt tall (Apple's minimum), and the
+  main buttons are 56 pt and full width in the thumb zone
+- **Words, not raw numbers:** "12° to your right" instead of "+012°"
+- **The answer first:** My Walks opens with the average drift in big type
+- **Destructive actions are small and far away.** *Start over* sits well below
+  *I'm back*, and *Clear all walks* needs two taps (done with just `@State`)
+
+## Issues and errors
+
+- **Every `#Preview` now needs `.environment(Document())`** as well as the
+  detector — same crash-with-no-explanation as Weeks 04 and 05.
+- The first launch prints `loadJSON NO file at filePath`. That's expected, not a bug:
+  there is no file until the first save.
+- **The simulator can test saving but not drift.** Every walk reads 0° because there's
+  no gyroscope. The saving test is: save a walk, stop the app, run it again, and the walk
+  should still be in the list. `[confirm I did this]`
+- `[fill in anything else I hit]`
+
+**Hours:** `[fill in]`
+
+## Plans and questions
+
+- **Run it on my phone and log real walks**, a short one and a long one. Does drift grow
+  with **time** or with **how much I turn**? Results: `[fill in]`
+- If I add a property to `DriftEntry` later, what happens to walks already saved in the
+  old file? (I think they stop loading and the list comes up empty.)
+- Why save after every change instead of when the app closes?
+- **Final project direction:** turn TurnBack into a "find my car" app for underground
+  garages, where GPS drops out. Save a photo of the level sign (Week 07 Photo), the level
+  and a note, and later share the spot with someone (Weeks 09–10). Real GPS and compass
+  would need Core Location, which we haven't covered.
+
+## AI use
+
+Per the course AI policy: I used Claude Code to brainstorm options for saving data, pick
+the drift log idea (it came from my own Week 05 questions), scaffold the new files from
+06-ImageEditDemoJSON, and do the UX review of both screens. Every file names the sample
+its technique came from, and `Week06/CLAUDE.md` in my repo lists exactly what's new this
+week so I can walk through it in class.
