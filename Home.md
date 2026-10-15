@@ -15,6 +15,8 @@ Welcome to the content-2026-itp wiki!
 - Kia -- [week 6](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week06/DishPeek)
 - Christy -- [week 6](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week06)
 - Coco -- [Week 6](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/f507f20950bf0aefc04502ca099120f537f0b623/Photo%20APP)
+- Cathy -- [Week 6 MoodJournal](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week06/MoodJournal)
+
 ## Week 05 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/05_data.md#homework-week05)
@@ -33,6 +35,7 @@ Welcome to the content-2026-itp wiki!
 - Zhaoquan -- [week 5](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week5/Bunny)
 - Luoming -- [week 5](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%205)
 - Christy -- [week 5](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week05)
+- Cathy -- [Week 5 BasicNav](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week05/BasicNav)
 
 ## Week 04 Homework
 
