@@ -1,5 +1,23 @@
 :))))
 
+## Week 01
+
+- Homework: [Generative Text Art Playground](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%201/MyPlayground.playground)
+- Learning record: [Week 01 Learning Record](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/week%201/Part1_Learning_Record.md)
+
+The Playground generates a TIFFANY text pattern using variables, arrays, loops, conditions, and functions. The learning record covers Swift basics, including types, collections, control flow, functions, and closures, with comparisons to p5.js and JavaScript.
+
+Code notes: Swift checks types more strictly than JavaScript. Parameter labels, range syntax, and trailing closures need attention. The record includes the study hours and questions for each topic.
+
+## Week 02
+
+- Homework: [ASCII Pumpkin Playground](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%202/MyPlayground.playground)
+- Learning record: [Week 02 Learning Record](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/week%202/Learning_Record.md)
+
+The Playground combines multi-line strings into an ASCII pumpkin. It uses ***split***, ***map***, ***max***, and loops to measure the body width, center the stem, and print the completed image. The learning record also covers structs, computed properties, access control, and value types.
+
+Code notes: multi-line strings preserve the layout of the text art. The record documents an invalid escape sequence and explains how escaping backslashes fixes it. It also compares Swift structs with JavaScript objects.
+
 ## Week 03
 
 - Homework: [Pattern Try](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%203/Pattern%20Try)
