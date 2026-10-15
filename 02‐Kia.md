@@ -134,3 +134,24 @@ in another language, and the app
 
 Why a phone: the camera is already in your hand at the table, and it has
 to work in the moment, while ordering.
+
+## Week 06
+
+### DishPeek AI — first version of my final project
+
+[Week06 project](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week06/DishPeek)
+
+
+- **Progress:** a menu list: Korean name, English translation, and a picture
+  loaded from a url. Add, edit and delete a dish. Remixed from
+  06-ImageEditDemoJSON, so every change is saved to `dishes.json` and the list
+  is still there after the app is closed.
+
+- **Problems:** the demo's `String(contentsOfFile:)` gave a deprecation
+  warning in Xcode 27; adding `encoding: .utf8` fixed it. If every dish is
+  deleted, the sample menu comes back on the next launch.
+- **Plans:** Week 07: take or pick a photo of a real menu. Later: read the
+  menu text (VisionKit Live Text), translate it (Translation framework), and
+  find dish pictures automatically — the AI part.
+- **Questions:** what's a good source for dish pictures in the final app?
+  Wikipedia works for well-known dishes but misses many.
