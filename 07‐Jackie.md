@@ -271,7 +271,7 @@ than taking on faith.
 
 **Homework:** [Week06/TurnBack](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week06/TurnBack)
 
-`[screenshots - Way Back and My Walks after a few real walks on my phone]`
+<img src="https://raw.githubusercontent.com/jackienamdesign/molab-2026-itp-jackie/main/Week06/mywalks-screenshot.png" width="260">
 
 ## Week 06 progress
 
@@ -338,7 +338,10 @@ struct DriftEntry: Identifiable, Codable {
 ## Plans and questions
 
 - **Run it on my phone and log real walks**, a short one and a long one. Does drift grow
-  with **time** or with **how much I turn**? Results: `[fill in]`
+  with **time** or with **how much I turn**?
+  - Walk 1 (Oct 14, on my iPhone): **3° off** after a walk of under a minute. It works
+    on the phone, saves, and shows up in My Walks.
+  - Next: a longer walk to compare. `[fill in]`
 - If I add a property to `DriftEntry` later, what happens to walks already saved in the
   old file? (I think they stop loading and the list comes up empty.)
 - Why save after every change instead of when the app closes?
