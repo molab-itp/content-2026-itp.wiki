@@ -155,3 +155,11 @@ to work in the moment, while ordering.
   find dish pictures automatically — the AI part.
 - **Questions:** what's a good source for dish pictures in the final app?
   Wikipedia works for well-known dishes but misses many.
+
+Midterm checklist
+[] weekly description of homework progress/challenges in your wiki page
+[] added jht9629-nyu as collab on your repo
+[] uploaded at least one photo in MoGallery TestFlight App
+[] able to build and run example apps own iPhone
+[] installed Xcode 26
+[] watched at least one WWDC video
