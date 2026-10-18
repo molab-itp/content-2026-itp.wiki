@@ -3,6 +3,7 @@ Welcome to the content-2026-itp wiki!
 ## Week 07 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/07_photo.md#homework-week07)
+- Olivia - [week 7](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week7)
 
 **Week 07 Homework Links**
 
