@@ -1,3 +1,14 @@
+**Week 7**
+
+Try to build the PhotosPicker feature into my final project idea -- Pebble 
+
+Pebble is an app to help long distance friends, who live in different countries, cities, and time zones, to feel closer and stay connected. 
+Friends can create private group chats and share moments from their everyday lives through photos. When one member posts a photo, it opens a one-hour window for everyone else in the group to capture and share a moment of their own. Each photo is stamped with the user’s ID, location, and capture time, adding personal context to every shared moment.Once the window closes, all submitted photos are collected into a Film Roll, which is a shared visual memory that friends can revisit anytime.
+<img width="394" height="769" alt="Screenshot 2026-10-16 at 16 35 59" src="https://github.com/user-attachments/assets/1103d39e-b595-43c4-87b5-59fe3230def0" />
+<img width="392" height="772" alt="Screenshot 2026-10-16 at 16 36 17" src="https://github.com/user-attachments/assets/deb4879b-1d47-4b7c-affe-612c8d8bc016" />
+
+
+
 **Week 6**
 
 Reference the recorder demo to add a recording your own audio feature to the sleep sound app
