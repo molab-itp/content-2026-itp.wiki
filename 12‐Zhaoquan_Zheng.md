@@ -577,3 +577,57 @@ I also learned how `Identifiable` and `ForEach` can be used together to display 
 
 The Bunny Focus Log helped me understand how saved data can become part of an app feature instead of only being used as a technical exercise.
 
+# Week 07 – Photo Media
+
+## Project: Pet Mood Studio
+
+This week I created a new SwiftUI app called **Pet Mood Studio**, based on the photo manipulation techniques from the class Instafilter example.
+
+The app allows the user to select a pet photo from their photo library and apply different visual filters based on the pet's "mood."
+
+<img width="293" height="577" alt="截屏2026-10-21 上午11 53 49" src="https://github.com/user-attachments/assets/e96ff686-2e6f-441d-99a1-ac8c1619fc10" />
+
+
+### Features
+
+- Select a photo using `PhotosPicker`
+- Display the selected image in the app
+- Apply Core Image filters to the photo
+- Choose between five different pet moods:
+  - 😇 Angel – Sepia Tone
+  - 😈 Chaos – Pixellate
+  - 😴 Sleepy – Gaussian Blur
+  - 👑 Royal – Vignette
+  - 🌀 Weird – Crystallize
+- Adjust the filter strength using an Intensity slider
+- Display the currently selected mood
+- Share the processed image using `ShareLink`
+
+## Progress
+
+I started with a new SwiftUI project instead of continuing my previous Focus Bunny app.
+
+First, I added `PhotosPicker` so the user could choose an image from the photo library.
+
+Then I used Core Image to process the selected image. I experimented with several filters from the class example and connected each filter to a different pet mood.
+
+I also added an Intensity slider so the user can change how strong the visual effect is.
+
+Finally, I added `ShareLink` so the edited image can be shared from the app.
+
+
+## What I Learned
+
+I learned how to:
+
+- Access photos using `PhotosPicker`
+- Use Core Image filters
+- Change filter parameters with a Slider
+- Check which input settings a filter supports
+- Update an image when the selected filter changes
+- Share an edited image with `ShareLink`
+
+I also learned more about the difference between `UIImage`, `CIImage`, and SwiftUI `Image`.
+
+
+
