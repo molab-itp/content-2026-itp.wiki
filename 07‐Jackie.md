@@ -357,3 +357,96 @@ the drift log idea (it came from my own Week 05 questions), scaffold the new fil
 06-ImageEditDemoJSON, and do the UX review of both screens. Every file names the sample
 its technique came from, and `Week06/CLAUDE.md` in my repo lists exactly what's new this
 week so I can walk through it in class.
+
+---
+
+# Week 07 — Photo Media
+
+**Homework:** [Week07/TurnBack](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week07/TurnBack)
+
+`[screenshots - Way Back with a photo, and My Walks]`
+
+## Week 07 progress
+
+**Part 1:** the midterm checklist is at the top of my repo README.
+
+**Part 2 - what I built:** TurnBack again, with a **photo of the spot** for each walk.
+
+In Week 06 the weak step was "face the way you marked". By the time I got back I only
+roughly remembered which way that was, so the drift number was partly my memory's fault.
+Now I take a photo of the view before pressing Mark. It stays on screen while I walk,
+and when I get back I line up with the photo before tapping *I'm back*. The photo is
+saved with the walk and shows up in My Walks.
+
+- **Choose** picks from the photo library with `PhotosPicker`, from
+  [07-Instafilter](https://github.com/molab-itp/07-Instafilter) (just the picker, not
+  the filters)
+- **Take photo** opens the camera inside the app. `CameraPicker.swift` has the same shape
+  as `PhotoPicker.swift` in [07-PhotoPickBlender](https://github.com/molab-itp/07-PhotoPickBlender)
+  (`UIViewControllerRepresentable` + a `Coordinator`), with the camera swapped in for the
+  library
+- The photo is saved as a jpg in the Documents folder next to `driftlog.json`. The JSON
+  only stores the file name
+
+```swift
+struct DriftEntry: Identifiable, Codable {
+  var id = UUID()
+  var emoji = ""
+  var name = ""
+  var date = Date()
+  var minutes = 0.0
+  var driftDegrees = 0.0
+  var photoFile: String?
+}
+```
+
+`photoFile` is **optional on purpose**. That answers my own Week 06 question: my old walks
+have no `photoFile` in their JSON. A missing optional just loads as `nil`, but a missing
+plain `String` would make the whole file fail to decode and the log would come up empty.
+
+**UX pass, in four phases:**
+
+1. **Polish:** a green accent color, an app icon, consistent corners, Level as a yes/no
+   "Flat enough" check instead of raw radians, About rewritten left-aligned
+2. **Way Back as steps:** **1 Photo · 2 Place · 3 Mark**, in the order you do them. While
+   walking the arrow comes first, and tapping the photo opens it full screen to line up
+   with. An orange "Hold the phone flat" warning shows when the phone tilts
+3. **Tabs:** the app opens straight on Way Back, with tabs for Way Back / My Walks / About,
+   instead of a menu where every page looked equally important
+4. **My Walks:** tap a walk to see the big photo and which way the arrow was off, delete
+   one walk, and compare average drift **with a photo vs without**
+
+## Issues and errors
+
+- **The camera needs a permission message** (`NSCameraUsageDescription`), or the app
+  crashes the moment the camera opens. `PhotosPicker` doesn't need one
+- `UIImagePickerController`'s delegate has to be an `NSObject`. The sample's PHPicker
+  Coordinator doesn't, so copying the sample shape wasn't quite enough
+- **Running the wrong project.** Week 06 and Week 07 are both called TurnBack with the same
+  bundle id, so Xcode's recent list showed two "TurnBack"s and I ran the Week 06 one by
+  mistake. It replaced the app on my phone with the old version. Fix: open
+  `Week07/TurnBack/TurnBack.xcodeproj` directly
+- `[fill in anything else I hit]`
+
+**Hours:** `[fill in]`
+
+## Plans and questions
+
+- **Does a photo actually make the drift smaller?** My Walks now shows the two averages
+  side by side. Results: `[fill in after a few walks with and without a photo]`
+- Why save the photo as its own file instead of inside the JSON?
+- **Part 3, final project research:** `[fill in - WWDC videos / sample code I looked at]`.
+  My Week 06 idea was a "find my car" app for underground garages, where GPS drops out.
+  Saving a photo of the level sign is now done. What's left is sharing the spot
+  (Weeks 09–10) and real location, which would need Core Location
+- Dream: what's possible only on the phone? `[fill in]`
+
+## AI use
+
+Per the course AI policy: I used Claude Code to read this week's samples, suggest using
+the photo as the line-up reference, scaffold the photo and camera code from 07-Instafilter
+and 07-PhotoPickBlender, and do a UX review that became the four-phase redesign. Every file
+names the sample its technique came from, and `Week07/CLAUDE.md` in my repo lists what's
+new this week. The one piece not from a sample is `@Environment(\.dismiss)`, which closes
+the walk page after deleting.
+
