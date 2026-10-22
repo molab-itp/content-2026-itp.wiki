@@ -4,6 +4,8 @@
 - [Week4 Project](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/c4230b1b5207b0e41bc2faf622fddf51d45e53ef/Week4)
 - [Week5+Week6+Week7 Project](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/2ea86f61beac570ddda99700e4e9d620ae184e4a/Photo%20APP)
 
+<img width="308" height="672" alt="image" src="https://github.com/user-attachments/assets/fd1a5762-a225-4aae-ac20-14a7b24c4903" />
+
 Photo App: Coding Process
 I started with the idea of organizing photos by calendar event. For this prototype, I narrowed the scope to the photo-library part first. The app has two example events, “Boston Trip” and “Birthday Dinner”; it does not connect to the calendar yet.
 
