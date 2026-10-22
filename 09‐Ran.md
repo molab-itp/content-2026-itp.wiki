@@ -25,8 +25,11 @@ Week 2
 > * Access control, static, classes and inheritance
 > * Protocols, extensions, opaque types (some)
 <img width="547" height="114" alt="Screenshot" src="https://github.com/user-attachments/assets/b90f16fd-8c16-4629-a143-24d8de43802c" />
+
 <img width="576" height="112" alt="Screenshot-" src="https://github.com/user-attachments/assets/75c95596-f677-4df8-8a8a-9893ad18d292" />
+
 Replaced $0 with named parameters (number, line) in the closure chain. Same output, but it’s now clear what each step is working with.
+
 * Playground: Pattern Making  
 <img width="298" height="296" alt="Screenshot 2026-09-24 at 00 30 48" src="https://github.com/user-attachments/assets/0d746a2f-cb90-46ab-979d-c54c4be41443" />
 
@@ -36,8 +39,59 @@ Week 3
 > * WeSplit: Form, Section, NavigationStack, @State, $ bindings, TextField, Picker, @FocusState
 > * Challenge: my own unit conversion app
 > * Guess the Flag (start): stacks, colors, gradients, buttons, images, alerts
-* <img width="450" height="697" alt="Screenshot 2026-09-24 at 15 29 55" src="https://github.com/user-attachments/assets/02d44949-0f8b-403a-ad1b-fc49a20a61e7" />
-<img width="448" height="702" alt="Screenshot 2026-09-24 at 15 35 18" src="https://github.com/user-attachments/assets/91799abf-ccc6-4ef0-aed1-b3a148cef1cc" />
+`TextField` with numbers
+
+About TextField with numbers: At first I bound the text field to a `String`:
+
+```swift
+@State private var amountText = ""
+
+TextField("Amount", text: $amountText)
+let amount = Double(amountText) ?? 0   // have to convert it myself
+```
+
+I needed a number, but `text:` only gives a `String`, so I had to convert it myself, handle invalid input, and deal with the currency symbol.
+
+**Fix:** I used `value:` with `format:`.
+
+```swift
+@State private var amount = 0.0
+
+TextField("Amount", value: $amount, format: .currency(code: "USD"))
+    .keyboardType(.decimalPad)
+```
+
+Now the text field reads and writes a `Double` directly, and the format converts between text and number, including the `$` symbol.
+
+**New problem:** the total didn't update right away while I was typing. This is because the field has to parse the typed text into a number, and it may only commit the value once the text is valid or editing ends.
+
+**Fix:** I used `@FocusState` to add a "Done" button that dismisses the keyboard.
+
+```swift
+@State private var amount = 0.0
+@FocusState private var amountIsFocused: Bool
+
+var body: some View {
+    NavigationStack {
+        Form {
+            TextField("Amount", value: $amount, format: .currency(code: "USD"))
+                .keyboardType(.decimalPad)
+                .focused($amountIsFocused)
+
+            Text("Total: \(amount * 1.2)")
+        }
+        .toolbar {
+            if amountIsFocused {
+                Button("Done") { amountIsFocused = false }
+            }
+        }
+    }
+}
+```
+
+The decimal pad has no return key, so the user had no way to finish editing. Tapping "Done" ends editing, the value gets committed, and the total updates. 
+
+* <img width="450" height="697" alt="Screenshot 2026-09-24 at 15 29 55" src="https://github.com/user-attachments/assets/02d44949-0f8b-403a-ad1b-fc49a20a61e7" /> <img width="448" height="702" alt="Screenshot 2026-09-24 at 15 35 18" src="https://github.com/user-attachments/assets/91799abf-ccc6-4ef0-aed1-b3a148cef1cc" />
 
 Week 4
 * Study 100 Days of SwiftUI Day 22-28
@@ -45,11 +99,21 @@ Week 4
 > * Views & Modifiers: modifier order, conditional/environment modifiers, view composition, custom ViewModifier
 > * Milestone: Rock, Paper, Scissors brain-training game
 > * BetterRest: Stepper, DatePicker, DateComponents, trained a Create ML model and used it with Core ML
+* Homework: Grow a Tree in the Phone
+<img height="650" alt="Screenshot 2026-10-22 at 02 17 39" src="https://github.com/user-attachments/assets/b18a76e8-56f8-4d00-bcd8-cee6508857fd" />
+<img height="650" alt="Screenshot 2026-10-22 at 02 17 47" src="https://github.com/user-attachments/assets/cc315d37-f4ee-4cca-9333-872683a39ad6" />
+<img height="650" alt="Screenshot 2026-10-22 at 02 18 03" src="https://github.com/user-attachments/assets/16c894b6-cf6a-4502-8c19-87ac1171de31" />
+
+
 
 Week 5
 * Study 100 Days of SwiftUI Day 29-35
 > * Word Scramble: List, loading a .txt from the bundle, UITextChecker, onAppear, onSubmit
 > * Animation: implicit, explicit (withAnimation), animation stack, drag gestures, transitions
+* Homework: Change into Customized Font
+<img height="653" alt="Screenshot 2026-10-08 at 15 28 19" src="https://github.com/user-attachments/assets/4360c9f2-ca49-4e0b-9978-0a6bafba7836" />
+<img height="653" alt="Screenshot 2026-10-08 at 15 28 44" src="https://github.com/user-attachments/assets/dbf03f33-37e2-45d8-b89f-5a35d6d1c055" />
+
 
 Week 6
 * Study 100 Days of SwiftUI Day 36-42
@@ -57,6 +121,10 @@ Week 6
 > * Wrap-up: currency formatting, styling by amount, separate personal/business sections
 > * Moonshot: resizable images, containerRelativeFrame, ScrollView, NavigationLink, LazyVGrid
 > * Decoding nested JSON with a generic Bundle extension; mission detail and crew views
+* Homework: Store the Planting History
+<img height="628" alt="Screenshot 2026-10-22 at 02 21 27" src="https://github.com/user-attachments/assets/f03f64e1-f7cb-4bb8-94b6-3b4989f58685" />
+<img height="628" alt="Screenshot 2026-10-22 at 02 21 34" src="https://github.com/user-attachments/assets/cba34ab7-a181-4c77-8e4e-773ee9d246f8" />
+
 
 Week 7 
 * Study 100 Days of SwiftUI Day 43-49
