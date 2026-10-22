@@ -1,5 +1,9 @@
 Week 1 
 * Study 100 Days of SwiftUI Day1-7 
+> * Variables/constants, strings, Int, Double, Bool, string interpolation
+> * Arrays, dictionaries, sets, enums, type annotations
+> * if / switch / ternary, for and while loops
+> * Functions, parameters, return values, tuples
 * Playground: rock paper scissors! 
 
 <img width="727" height="75" alt="Screenshot 2026-09-10 at 01 49 50" src="https://github.com/user-attachments/assets/3efc4527-715c-41b6-b15e-b5b2eda08441" />
@@ -14,7 +18,7 @@ The system gives me to two options to fix this problem. I test both and both of 
 
 
 Week 2 
-* Study 100 Days of SwiftUI Day1-7
+* Study 100 Days of SwiftUI Day8-14
 * Playground: Pattern Making  
 <img width="298" height="296" alt="Screenshot 2026-09-24 at 00 30 48" src="https://github.com/user-attachments/assets/0d746a2f-cb90-46ab-979d-c54c4be41443" />
 
