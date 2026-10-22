@@ -91,7 +91,7 @@ var body: some View {
 
 The decimal pad has no return key, so the user had no way to finish editing. Tapping "Done" ends editing, the value gets committed, and the total updates. 
 
-* <img width="450" height="697" alt="Screenshot 2026-09-24 at 15 29 55" src="https://github.com/user-attachments/assets/02d44949-0f8b-403a-ad1b-fc49a20a61e7" /> <img width="448" height="702" alt="Screenshot 2026-09-24 at 15 35 18" src="https://github.com/user-attachments/assets/91799abf-ccc6-4ef0-aed1-b3a148cef1cc" />
+* <img height="600" alt="Screenshot 2026-09-24 at 15 29 55" src="https://github.com/user-attachments/assets/02d44949-0f8b-403a-ad1b-fc49a20a61e7" /> <img height="600" alt="Screenshot 2026-09-24 at 15 35 18" src="https://github.com/user-attachments/assets/91799abf-ccc6-4ef0-aed1-b3a148cef1cc" />
 
 Week 4
 * Study 100 Days of SwiftUI Day 22-28
@@ -99,6 +99,30 @@ Week 4
 > * Views & Modifiers: modifier order, conditional/environment modifiers, view composition, custom ViewModifier
 > * Milestone: Rock, Paper, Scissors brain-training game
 > * BetterRest: Stepper, DatePicker, DateComponents, trained a Create ML model and used it with Core ML
+
+Returning different views from my own property
+
+I wanted a property that shows text when a toggle is on and an icon when it's off:
+<img width="703" height="204" alt="Screenshot 2026-10-22 at 02 29 05" src="https://github.com/user-attachments/assets/e181da81-b5ad-45c1-b26a-98e7066d4443" />
+
+After learning, I realize that `some View` doesn't mean "any kind of view." It means "one specific view type that the compiler knows, but I don't write out." So every path has to return the same type, and `Text` and `Image` are different types.
+
+What confused me was that the same `if/else` works fine inside `body`. That's because `body` is special: the `View` protocol already marks it with `@ViewBuilder`. `@ViewBuilder` combines both branches into one type that can hold either a `Text` or an `Image`, so `some View` is satisfied. My own properties don't get this automatically.
+
+**Fix:** I added `@ViewBuilder` to my property and removed the `return` keywords.
+
+```swift
+@ViewBuilder var statusView: some View {
+    if isOn {
+        Text("On")
+    } else {
+        Image(systemName: "xmark")
+    }
+}
+```
+
+Now the error is gone, and the property works the same way as `body`. With `@ViewBuilder`, I list the views directly without `return`, just like writing inside `body`.
+
 * Homework: Grow a Tree in the Phone
 <img height="600" alt="Screenshot 2026-10-22 at 02 17 39" src="https://github.com/user-attachments/assets/b18a76e8-56f8-4d00-bcd8-cee6508857fd" />
 <img height="600" alt="Screenshot 2026-10-22 at 02 17 47" src="https://github.com/user-attachments/assets/cc315d37-f4ee-4cca-9333-872683a39ad6" />
