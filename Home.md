@@ -14,6 +14,7 @@ Welcome to the content-2026-itp wiki!
 - Luoming -- [week 7](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%207)
 - Kia -- [week 7](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week07/DishPeek)
 - Tiffany -- [week 7 Photo Compare](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%207)
+- Coco -- [week 7](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/9aa4601ae62d4c8d7324aebeff290a91a49766db/Photo%20APP)
 
 
 
