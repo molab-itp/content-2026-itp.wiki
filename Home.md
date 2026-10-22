@@ -1,5 +1,13 @@
 Welcome to the content-2026-itp wiki!
 
+## Week 08 Homework
+
+- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/08_video.md#homework-week08)
+
+**Week 08 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week08)
+
 ## Week 07 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/07_photo.md#homework-week07)
@@ -17,7 +25,6 @@ Welcome to the content-2026-itp wiki!
 - Coco -- [week 7](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/9aa4601ae62d4c8d7324aebeff290a91a49766db/Photo%20APP)
 - Jackie -- [week 7 TurnBack: photo of the spot](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week07/TurnBack)
 - Christy -- [week 7](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week07)
-
 
 ## Week 06 Homework
 
@@ -37,7 +44,6 @@ Welcome to the content-2026-itp wiki!
 - Cathy -- [Week 6 MoodJournal](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week06/MoodJournal)
 - Ran -- [Week 6](https://github.com/Ran2116/molab-2026-itp-ran)
 - Luoming -- [Week 6](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%206)
-
 
 ## Week 05 Homework
 
