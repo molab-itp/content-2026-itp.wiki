@@ -6,7 +6,7 @@
 - [Week5+Week6+Week7 Project](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/2ea86f61beac570ddda99700e4e9d620ae184e4a/Photo%20APP)
 - A SwiftUI prototype for organizing photos into event-based collections.
 
-** App Screenshots
+**App Screenshots
 
 |  |  |
 |:---:|:---:|
@@ -14,26 +14,26 @@
 | <img src="https://github.com/user-attachments/assets/c14ba29c-2afc-4075-8fb8-25d4e36077d9" width="280" /> | <img src="https://github.com/user-attachments/assets/e8eae4cb-1338-44d8-a587-a2a0c9c3cc88" width="280" /> |
 | <img src="https://github.com/user-attachments/assets/0408b0db-4a61-43e9-94bf-51077a20a571" width="280" /> | <img src="https://github.com/user-attachments/assets/07148de8-3a06-4f67-b793-00fdbc20c90b" width="280" /> |
 
-** Coding Process
+**Coding Process
 
-*** 1. Starting with a smaller prototype
+***1. Starting with a smaller prototype
 
 I started with the idea of organizing photos by calendar event. For this prototype, I focused on the photo-library part first. The app has two example events, “Boston Trip” and “Birthday Dinner.” It does not connect to the calendar yet.
 
-*** 2. Building the photo interface
+***2. Building the photo interface
 
 I built the interface in SwiftUI. Each event card shows a preview of up to three photos. Tapping a card opens the event page, where users can select photos from the device’s library. Tapping a photo opens a full-screen view.
 
-*** 3. Adding captions and saving photos
+***3. Adding captions and saving photos
 
 I added a caption field to the full-screen photo view. When the user taps **Save to Photos**, the app draws the caption onto a new copy of the image and saves that copy to the device’s Photos library. The original photo is not changed.
 
-*** 4. Handling permissions and debugging
+***4. Handling permissions and debugging
 
 The app checks its Photos access status, requests permission when needed, and provides a link to Settings if access is denied.
 
 During testing, I found that adding more photos after saving a captioned photo did not work as expected. The photo picker kept its previous selection, while the loading code replaced the event’s existing photos. I fixed this by appending newly selected photos and clearing the picker’s temporary selection after loading.
 
-** Current Limitations and Next Steps
+**Current Limitations and Next Steps
 
 This is still a prototype. The two events are hard-coded, selected photos are kept in memory rather than saved between launches, and calendar-based organization remains future work.
