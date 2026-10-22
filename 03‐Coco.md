@@ -2,9 +2,8 @@
 - [Week2 Playground](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/9fce626fecc82dee8f3a564a48840c356c0a5b42/Week2)
 - [Week3 Project](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/cb8a9614b8d147d67b4b34cab0cb8079e89c09c1/Week3)
 - [Week4 Project](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/c4230b1b5207b0e41bc2faf622fddf51d45e53ef/Week4)
-- [Week5+Week6+Week7 Project](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/2ea86f61beac570ddda99700e4e9d620ae184e4a/Photo%20APP)
 # Photo App
-
+- [Week5+Week6+Week7 Project](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/2ea86f61beac570ddda99700e4e9d620ae184e4a/Photo%20APP)
 A SwiftUI prototype for organizing photos into event-based collections.
 
 ## App Screenshots
