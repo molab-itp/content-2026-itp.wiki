@@ -26,6 +26,7 @@ Welcome to the content-2026-itp wiki!
 - Christy -- [week 6](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week06)
 - Coco -- [Week 6](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/f507f20950bf0aefc04502ca099120f537f0b623/Photo%20APP)
 - Cathy -- [Week 6 MoodJournal](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week06/MoodJournal)
+- Ran -- [Week 6](https://github.com/Ran2116/molab-2026-itp-ran)
 
 ## Week 05 Homework
 
