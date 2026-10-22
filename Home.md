@@ -16,6 +16,7 @@ Welcome to the content-2026-itp wiki!
 - Tiffany -- [week 7 Photo Compare](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%207)
 - Coco -- [week 7](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/9aa4601ae62d4c8d7324aebeff290a91a49766db/Photo%20APP)
 - Jackie -- [week 7 TurnBack: photo of the spot](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week07/TurnBack)
+- Christy -- [week 7] (https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week07)
 
 
 
