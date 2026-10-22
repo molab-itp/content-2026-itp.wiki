@@ -161,6 +161,8 @@ Week 7
 > * Customizing the navigation bar, toolbar placements, editable navigation titles
 > * Expanding horizons day: reviewed key concepts in more depth
 > * Cupcake Corner (start): Codable with @Observable, URLSession with async/await, AsyncImage, disabling forms
+
+Homework: Color Mosaic
 <img height="621" alt="Screenshot 2026-10-22 at 15 32 42" src="https://github.com/user-attachments/assets/200455bb-5855-4e6a-9cfa-1361fc73cea8" />
 
 
