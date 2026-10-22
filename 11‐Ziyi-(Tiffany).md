@@ -23,6 +23,10 @@ Code notes: multi-line strings preserve the layout of the text art. The record d
 - Homework: [Pattern Try](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%203/Pattern%20Try)
 - Learning record: [Week 03 Learning Record](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/week%203/Learning_Record.md)
 
+The app draws a random arc pattern that grows from the center. ***Canvas*** and ***TimelineView*** draw and animate the pattern, while a ***@State*** value and a button switch between two views.
+
+Code notes: a mismatched view name caused a build error because the app entry point still called ***ContentView()***. The learning record explains the fix and the difficulty of reading nested closures. The next step is to get more comfortable with SwiftUI syntax and navigation.
+
 ## Week 04
 
 - Homework: [Study Timer](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%204)
@@ -61,3 +65,20 @@ A missing file on the first launch means an empty history. An unreadable existin
 ### Next Steps
 
 Continue connecting Swift fundamentals to app data models and explore which local records would be useful for a sensor-based everyday assistant. The main distinction is between temporary timer state, a simple name setting stored with ***@AppStorage***, and a saved array of sessions stored in JSON.
+
+## Week 07
+
+- Homework: [Photo Compare](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%207)
+- Learning record: [Week 07 Learning Record](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/week%207/Learning_Record.md)
+
+### Progress
+
+The app follows [07-Instafilter](https://github.com/molab-itp/07-Instafilter): ***PhotosPicker*** selects an image, ***loadTransferable*** loads its data, and Core Image applies a filter. My variation keeps one sepia effect and adds a Show Original toggle, an intensity percentage, and a reset button. ***ShareLink*** shares the edited photo.
+
+### Problems and Code Notes
+
+The original and edited images need separate state so comparison does not overwrite either version. Every slider update processes the original input. Orientation metadata is applied before filtering, and an older photo download is ignored if a different selection is already active. The iOS target compiled successfully. Interactive selection, filtering, and sharing still need a device or Simulator check.
+
+### Plans and Questions
+
+Continue exploring the everyday-assistant idea. Apple's [device-motion guide](https://developer.apple.com/documentation/coremotion/getting-processed-device-motion-data) provides orientation and gravity data for a possible level tool. The [Photos picker sample](https://developer.apple.com/documentation/photokit/bringing-photos-picker-to-your-swiftui-app) suggests attaching a reference photo to a saved measurement. The next question is whether that photo would make the tool more useful.
