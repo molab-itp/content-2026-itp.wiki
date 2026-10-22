@@ -10,9 +10,8 @@
 
 |  |  |  |
 |:---:|:---:|:---:|
-| <img src="https://github.com/user-attachments/assets/fd1a5762-a225-4aae-ac20-14a7b24c4903" width="280" /> | <img src="https://github.com/user-attachments/assets/b926201c-8389-4b99-9c96-8a4314e804b4" width="280" /> |
-| <img src="https://github.com/user-attachments/assets/c14ba29c-2afc-4075-8fb8-25d4e36077d9" width="280" /> | <img src="https://github.com/user-attachments/assets/e8eae4cb-1338-44d8-a587-a2a0c9c3cc88" width="280" /> |
-| <img src="https://github.com/user-attachments/assets/0408b0db-4a61-43e9-94bf-51077a20a571" width="280" /> | <img src="https://github.com/user-attachments/assets/07148de8-3a06-4f67-b793-00fdbc20c90b" width="280" /> |
+| <img src="https://github.com/user-attachments/assets/fd1a5762-a225-4aae-ac20-14a7b24c4903" width="220" /> | <img src="https://github.com/user-attachments/assets/b926201c-8389-4b99-9c96-8a4314e804b4" width="220" /> | <img src="https://github.com/user-attachments/assets/c14ba29c-2afc-4075-8fb8-25d4e36077d9" width="220" /> |
+| <img src="https://github.com/user-attachments/assets/e8eae4cb-1338-44d8-a587-a2a0c9c3cc88" width="220" /> | <img src="https://github.com/user-attachments/assets/0408b0db-4a61-43e9-94bf-51077a20a571" width="220" /> | <img src="https://github.com/user-attachments/assets/07148de8-3a06-4f67-b793-00fdbc20c90b" width="220" /> |
 
 **Coding Process**
 
