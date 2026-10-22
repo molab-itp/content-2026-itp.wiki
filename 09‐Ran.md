@@ -138,6 +138,11 @@ Week 5
 <img height="600" alt="Screenshot 2026-10-08 at 15 28 19" src="https://github.com/user-attachments/assets/4360c9f2-ca49-4e0b-9978-0a6bafba7836" />
 <img height="600" alt="Screenshot 2026-10-08 at 15 28 44" src="https://github.com/user-attachments/assets/dbf03f33-37e2-45d8-b89f-5a35d6d1c055" />
 
+Afterwards, I realize that American Vintage is the font in the system. I fix that later with using my own fonts. 
+
+<img width="898" height="343" alt="Screenshot 2026-10-22 at 02 49 01" src="https://github.com/user-attachments/assets/7dcb0954-6449-4d70-a650-51550bd99f6c" />
+
+It is necessary to add "Fonts provided by application" in the info section and update the new font 
 
 Week 6
 * Study 100 Days of SwiftUI Day 36-42
