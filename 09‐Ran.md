@@ -100,9 +100,9 @@ Week 4
 > * Milestone: Rock, Paper, Scissors brain-training game
 > * BetterRest: Stepper, DatePicker, DateComponents, trained a Create ML model and used it with Core ML
 * Homework: Grow a Tree in the Phone
-<img height="650" alt="Screenshot 2026-10-22 at 02 17 39" src="https://github.com/user-attachments/assets/b18a76e8-56f8-4d00-bcd8-cee6508857fd" />
-<img height="650" alt="Screenshot 2026-10-22 at 02 17 47" src="https://github.com/user-attachments/assets/cc315d37-f4ee-4cca-9333-872683a39ad6" />
-<img height="650" alt="Screenshot 2026-10-22 at 02 18 03" src="https://github.com/user-attachments/assets/16c894b6-cf6a-4502-8c19-87ac1171de31" />
+<img height="600" alt="Screenshot 2026-10-22 at 02 17 39" src="https://github.com/user-attachments/assets/b18a76e8-56f8-4d00-bcd8-cee6508857fd" />
+<img height="600" alt="Screenshot 2026-10-22 at 02 17 47" src="https://github.com/user-attachments/assets/cc315d37-f4ee-4cca-9333-872683a39ad6" />
+<img height="600" alt="Screenshot 2026-10-22 at 02 18 03" src="https://github.com/user-attachments/assets/16c894b6-cf6a-4502-8c19-87ac1171de31" />
 
 
 
@@ -111,8 +111,8 @@ Week 5
 > * Word Scramble: List, loading a .txt from the bundle, UITextChecker, onAppear, onSubmit
 > * Animation: implicit, explicit (withAnimation), animation stack, drag gestures, transitions
 * Homework: Change into Customized Font
-<img height="653" alt="Screenshot 2026-10-08 at 15 28 19" src="https://github.com/user-attachments/assets/4360c9f2-ca49-4e0b-9978-0a6bafba7836" />
-<img height="653" alt="Screenshot 2026-10-08 at 15 28 44" src="https://github.com/user-attachments/assets/dbf03f33-37e2-45d8-b89f-5a35d6d1c055" />
+<img height="600" alt="Screenshot 2026-10-08 at 15 28 19" src="https://github.com/user-attachments/assets/4360c9f2-ca49-4e0b-9978-0a6bafba7836" />
+<img height="600" alt="Screenshot 2026-10-08 at 15 28 44" src="https://github.com/user-attachments/assets/dbf03f33-37e2-45d8-b89f-5a35d6d1c055" />
 
 
 Week 6
