@@ -33,6 +33,11 @@ The app checks its Photos access status, requests permission when needed, and pr
 
 During testing, I found that adding more photos after saving a captioned photo did not work as expected. The photo picker kept its previous selection, while the loading code replaced the event’s existing photos. I fixed this by appending newly selected photos and clearing the picker’s temporary selection after loading.
 
+```swift
+pickedImages.append(contentsOf: loaded)
+selection.removeAll()
+```
+
 **Current Limitations and Next Steps**
 
 This is still a prototype. The two events are hard-coded, selected photos are kept in memory rather than saved between launches, and calendar-based organization remains future work.
