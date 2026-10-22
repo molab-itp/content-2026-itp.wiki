@@ -64,3 +64,11 @@ Still getting used to Swift syntax and Xcode Playground, especially ranges and f
 - Added a mood history to MoodSound and saved the history as a JSON file.
 - Practiced using arrays to store multiple mood values.
 - Looked at how the class demo separates the View from the data model using Document and @Environment.
+
+## Week 07 – Photo Media
+
+### Notes
+- Learned how to use PhotosPicker to access photos from the photo library.
+- Built a Photo Blend app based on the Week 07 photo demos.
+- Used ZStack, opacity, and blend modes to combine two photos.
+- Added a slider to control the blend amount between the two images.
