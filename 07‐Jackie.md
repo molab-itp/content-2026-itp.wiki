@@ -364,7 +364,7 @@ week so I can walk through it in class.
 
 **Homework:** [Week07/TurnBack](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week07/TurnBack)
 
-`[screenshots - Way Back with a photo, and My Walks]`
+<img src="https://raw.githubusercontent.com/jackienamdesign/molab-2026-itp-jackie/main/Week07/wayback-screenshot.png" width="260"> `[My Walks screenshot]`
 
 ## Week 07 progress
 
