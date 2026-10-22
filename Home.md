@@ -10,6 +10,7 @@ Welcome to the content-2026-itp wiki!
 - Olivia - [week 7](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week7)
 - Iris -- [week 7](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week07/PhotoLab)
 - Ran -- [week 7](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week7)
+- Zhaoquan -- [week 7](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week7/PetMoodStudio)
 
 
 ## Week 06 Homework
