@@ -156,6 +156,35 @@ to work in the moment, while ordering.
 - **Questions:** what's a good source for dish pictures in the final app?
   Wikipedia works for well-known dishes but misses many.
 
+## Week 07
+
+### DishPeek AI — read a menu photo
+
+[Week07 project](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week07/DishPeek)
+
+- **Progress:** new Scan Menu screen. Pick a menu photo with `PhotosPicker`
+  (from 07-Instafilter), then read its text with Apple's Vision framework
+  (`RecognizeTextRequest`, Korean + English). Prices are trimmed off, and
+  tapping a dish name opens Add Dish with the name already filled in.
+- **Problems:**
+  - I first cleaned the photo up with Core Image (black & white, contrast,
+    sharpen) before reading it. That made it worse: 된장찌개 came back as
+    된창찌개. Reading the original photo got it right, so I removed the filters.
+  - Tested on a real photo of a Korean course menu (Wikimedia Commons,
+    소설한남에서의 점심식사 03.jpg by 밍돌, CC BY 2.0 KR): all 9 dish names
+    were right, but the small ingredient lines under them had 2 errors
+    (캐비어 read as 개비의) and 2 lines were missed. Ingredient lines also show
+    up in the same list as the dishes.
+- **Plans:** switch the reading step to an AI image-recognition API later,
+  since it should be more accurate on real menus than on-device Vision, and
+  it can tell dish names from ingredients and prices. Then translate each
+  dish and find a picture for it.
+- **Questions:** which AI vision API is a good fit for an iOS app, and how
+  should the API key be kept out of the app?
+
+**AI use:** this week's code was written by Claude; I chose the scope,
+dropped the filter step, and tested it.
+
 Midterm checklist
 [] weekly description of homework progress/challenges in your wiki page
 [] added jht9629-nyu as collab on your repo

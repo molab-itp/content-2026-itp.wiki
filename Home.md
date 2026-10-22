@@ -13,6 +13,7 @@ Welcome to the content-2026-itp wiki!
 - Ran -- [week 7](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week7)
 - Zhaoquan -- [week 7](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week7/PetMoodStudio)
 - Luoming -- [week 7](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%207)
+- Kia -- [week 7 DishPeek Scan Menu](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week07/DishPeek)
 
 
 
