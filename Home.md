@@ -11,6 +11,8 @@ Welcome to the content-2026-itp wiki!
 - Iris -- [week 7](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week07/PhotoLab)
 - Ran -- [week 7](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week7)
 - Zhaoquan -- [week 7](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week7/PetMoodStudio)
+- Luoming -- [week 7](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%207)
+
 
 
 ## Week 06 Homework
@@ -30,6 +32,8 @@ Welcome to the content-2026-itp wiki!
 - Coco -- [Week 6](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/f507f20950bf0aefc04502ca099120f537f0b623/Photo%20APP)
 - Cathy -- [Week 6 MoodJournal](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week06/MoodJournal)
 - Ran -- [Week 6](https://github.com/Ran2116/molab-2026-itp-ran)
+- Luoming -- [Week 6](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%206)
+
 
 ## Week 05 Homework
 
