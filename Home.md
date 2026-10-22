@@ -7,13 +7,13 @@ Welcome to the content-2026-itp wiki!
 **Week 07 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week07)
-- Tiffany -- [week 7 Photo Compare](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%207)
 - Olivia - [week 7](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week7)
 - Iris -- [week 7](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week07/PhotoLab)
 - Ran -- [week 7](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week7)
 - Zhaoquan -- [week 7](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week7/PetMoodStudio)
 - Luoming -- [week 7](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%207)
 - Kia -- [week 7](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week07/DishPeek)
+- Tiffany -- [week 7 Photo Compare](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%207)
 
 
 
