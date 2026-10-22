@@ -167,9 +167,6 @@ to work in the moment, while ordering.
   (`RecognizeTextRequest`, Korean + English). Prices are trimmed off, and
   tapping a dish name opens Add Dish with the name already filled in.
 - **Problems:**
-  - I first cleaned the photo up with Core Image (black & white, contrast,
-    sharpen) before reading it. That made it worse: 된장찌개 came back as
-    된창찌개. Reading the original photo got it right, so I removed the filters.
   - Tested on a real photo of a Korean course menu (Wikimedia Commons,
     소설한남에서의 점심식사 03.jpg by 밍돌, CC BY 2.0 KR): all 9 dish names
     were right, but the small ingredient lines under them had 2 errors
@@ -181,14 +178,3 @@ to work in the moment, while ordering.
   dish and find a picture for it.
 - **Questions:** which AI vision API is a good fit for an iOS app, and how
   should the API key be kept out of the app?
-
-**AI use:** this week's code was written by Claude; I chose the scope,
-dropped the filter step, and tested it.
-
-Midterm checklist
-[] weekly description of homework progress/challenges in your wiki page
-[] added jht9629-nyu as collab on your repo
-[] uploaded at least one photo in MoGallery TestFlight App
-[] able to build and run example apps own iPhone
-[] installed Xcode 26
-[] watched at least one WWDC video
