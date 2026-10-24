@@ -1,3 +1,16 @@
+**Week 8**
+Reference the ARkit useage in FaceMeshUI Demo and Core Image Filter Usage in FilterTheWorld Demo
+
+Core Image CIFilter: https://developer.apple.com/documentation/coreimage/cifilter-swift.class 
+
+Use Codex to assist the coding for BlinkBlurModel.swift 
+
+Codex Prompt: A SwiftUI iOS app that uses ARKit face blend shapes to detect a complete two-eye blink and add Core Image Gaussian blur to the front-camera preview. Each complete blink adds a layer of Gaussian blur. Blur strength fades continuously; blur fades at about 2 layers per second (one layer every 0.5 seconds), with a seven-layer cap.
+
+
+<img width="660" height="1434" alt="IMG_2635" src="https://github.com/user-attachments/assets/9707d63c-a967-49db-a969-00407f60cedc" />
+
+
 **Week 7**
 
 Try to build the PhotosPicker feature into my final project idea -- Pebble 
