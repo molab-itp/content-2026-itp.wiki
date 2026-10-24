@@ -1,8 +1,13 @@
 **Week 8**
 
-Final Project Inspiration: Live Activities
+Final Project Inspiration: 
+Live Activities
+
 https://developer.apple.com/design/human-interface-guidelines/live-activities
+
 https://onesignal.com/blog/best-examples-of-apps-using-live-activities-to-enrich-their-ux/
+
+Week 8 Assignment: 
 
 Reference the ARkit useage in FaceMeshUI Demo and Core Image Filter Usage in FilterTheWorld Demo
 
