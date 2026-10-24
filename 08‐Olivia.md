@@ -1,4 +1,9 @@
 **Week 8**
+
+Final Project Inspiration: Live Activities
+https://developer.apple.com/design/human-interface-guidelines/live-activities
+https://onesignal.com/blog/best-examples-of-apps-using-live-activities-to-enrich-their-ux/
+
 Reference the ARkit useage in FaceMeshUI Demo and Core Image Filter Usage in FilterTheWorld Demo
 
 Core Image CIFilter: https://developer.apple.com/documentation/coreimage/cifilter-swift.class 
