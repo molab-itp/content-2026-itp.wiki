@@ -7,7 +7,7 @@ Welcome to the content-2026-itp wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week08)
 
--Olivia -[Week 8](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week8-face)
+- Olivia -[Week 8](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week8-face)
 
 
 ## Week 07 Homework
