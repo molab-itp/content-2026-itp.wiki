@@ -3,10 +3,11 @@ Welcome to the content-2026-itp wiki!
 ## Week 08 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/08_video.md#homework-week08)
--Olivia -[Week 8](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week8-face)
 **Week 08 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week08)
+-Olivia -[Week 8](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week8-face)
+
 
 ## Week 07 Homework
 
