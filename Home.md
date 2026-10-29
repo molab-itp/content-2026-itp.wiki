@@ -13,6 +13,7 @@ Welcome to the content-2026-itp wiki!
 - Kia -- [week 8](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week08/DishPeekVideo)
 - Ran -- [week 8](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week8)
 - Luoming -- [week 8](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%208)
+- Alua -- [week 8](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-8)
 
 
 ## Week 07 Homework
