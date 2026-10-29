@@ -630,7 +630,7 @@ I learned how to:
 I also learned more about the difference between `UIImage`, `CIImage`, and SwiftUI `Image`.
 
 
-```markdown
+
 
 # Week08 — Video Media
 
@@ -698,9 +698,6 @@ Separating some of the visual styling into another Swift file also helped me und
 ---
 
 
-
-
-```
 
 
 
