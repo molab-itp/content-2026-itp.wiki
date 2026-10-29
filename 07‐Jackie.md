@@ -457,7 +457,9 @@ the walk page after deleting.
 
 **Homework:** [Week08/EmojiMirror](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week08/EmojiMirror)
 
-`[screenshot from my phone]`
+<img src="https://raw.githubusercontent.com/jackienamdesign/molab-2026-itp-jackie/main/Week08/emojimirror-screenshot.png" width="260">
+
+First run on my iPhone. It works: winking left gives blink L 0.92 and the 😉.
 
 ## Week 08 progress
 
@@ -523,7 +525,9 @@ return "🙂"
 
 - **Tune the thresholds on my phone.** 0.5 and 0.3 are guesses. Is 😂 easy to get, or does
   it need a huge laugh?
-- Is the 😉 the right way round? The front camera view is mirrored like a mirror. `[check]`
+- **Is the 😉 the right way round?** From my first run, no. I winked my left eye (blink L 0.92),
+  and on the mirrored camera view that eye is on the left of the screen. The emoji's closed eye
+  is on the right. Fix idea: flip the emoji picture when only the left eye is closed
 - **Record it.** 08-CameraRecorder saves filtered video to Photos, but it gets its frames
   from an `AVCaptureSession`. Here ARKit owns the front camera, so that code doesn't just
   drop in. How do you record an AR view?
