@@ -631,7 +631,8 @@ I also learned more about the difference between `UIImage`, `CIImage`, and Swift
 
 
 ```markdown
-## Week08 — Video Media
+
+# Week08 — Video Media
 
 ### Progress
 
