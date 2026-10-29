@@ -450,3 +450,101 @@ names the sample its technique came from, and `Week07/CLAUDE.md` in my repo list
 new this week. The one piece not from a sample is `@Environment(\.dismiss)`, which closes
 the walk page after deleting.
 
+
+---
+
+# Week 08 — Video Media
+
+**Homework:** [Week08/EmojiMirror](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week08/EmojiMirror)
+
+`[screenshot from my phone]`
+
+## Week 08 progress
+
+**Part 1:** all my past assignments, Week01 to Week07, already have folders in my repo. The
+midterm checklist now includes the HOS-Lobby profile photo, which is done.
+
+**Part 2: what I built.** **EmojiMirror** shows the front camera live, with an emoji stuck
+on my face that changes with my expression:
+
+🙂 neutral · 😊 smile · 😉 wink · 😌 eyes closed · 😮 mouth open · 😂 smile with mouth open · 😛 tongue out
+
+It's based on [07-FaceMeshUI](https://github.com/molab-itp/07-FaceMeshUI). That sample
+runs ARKit face tracking, draws a cyan wireframe over the face and *tells* you in text
+whether you're smiling or blinking. My twist is that the app *shows* it on the video
+instead. I kept the wireframe and the panel, and put the emoji on the front of the face.
+
+How it works:
+
+- ARKit reports about 50 **blend shapes** for every frame, each a number from 0 to 1. The
+  sample reads smile and blink. I added `jawOpen` and `tongueOut`
+- `pickEmoji` is a plain chain of ifs where the first match wins, so **the order is the
+  design**. Tongue out has to be checked before mouth open, because sticking your tongue
+  out opens your mouth too
+
+```swift
+if tongueOut > 0.5 { return "😛" }
+if smile > 0.5 && jawOpen > 0.3 { return "😂" }
+if jawOpen > 0.3 { return "😮" }
+if blinkLeft > 0.5 && blinkRight > 0.5 { return "😌" }
+if blinkLeft > 0.5 || blinkRight > 0.5 { return "😉" }
+if smile > 0.5 { return "😊" }
+return "🙂"
+```
+
+- The emoji is drawn into a see-through picture with `UIGraphicsImageRenderer` and
+  `NSAttributedString.draw(at:)`, the same as my Week02 ascii image page, minus the white
+  fill
+- The picture goes on a flat square (`SCNPlane`), which is added as a **child of the face
+  node**. ARKit already moves and turns the face node with my head, so the emoji follows
+  without any maths of my own
+- The face updates 60 times a second, so the pictures are made once at the start and only
+  swapped when the emoji actually changes
+- The row of seven emoji at the bottom lights up the one showing, like the selected filter
+  in [08-CameraRecorder](https://github.com/molab-itp/08-CameraRecorder)
+
+## Issues and errors
+
+- **It only runs on an iPhone with Face ID.** In the simulator the screen is black and
+  says "Face tracking not supported on this device"
+- The sample code runs in two places at once. The `renderer` functions run on SceneKit's
+  drawing thread (that's what `nonisolated` marks), and the screen updates on the main
+  thread, which is why the sample wraps updates in `Task { @MainActor ... }`. My emoji
+  choice is needed in both places, so `pickEmoji` is its own `nonisolated` function rather
+  than living in `FaceTracker`
+- The sample's project was made in **Xcode 27** and needs its build settings. I made my
+  project from my Week07 one (I'm on Xcode 26) and copied over the two concurrency settings
+  so the sample code compiles unchanged
+- `[fill in anything I hit running it on my phone]`
+
+**Hours:** `[fill in]`
+
+## Plans and questions
+
+- **Tune the thresholds on my phone.** 0.5 and 0.3 are guesses. Is 😂 easy to get, or does
+  it need a huge laugh?
+- Is the 😉 the right way round? The front camera view is mirrored like a mirror. `[check]`
+- **Record it.** 08-CameraRecorder saves filtered video to Photos, but it gets its frames
+  from an `AVCaptureSession`. Here ARKit owns the front camera, so that code doesn't just
+  drop in. How do you record an AR view?
+- Could the emoji be my own pictures instead of system emoji, the way dooo0t does stickers?
+
+## Final project research to date
+
+- **Direction so far (Weeks 06–07):** turn TurnBack into a "find my car" app for underground
+  garages, where GPS drops out. It would save a photo of the level sign (done in Week 07),
+  the level and a note, then share the spot with someone (Weeks 09–10). Real location and a
+  compass would need Core Location, which we haven't covered yet
+- **What I learned from TurnBack so far:** the gyroscope drifts. First real walk: 3° off
+  after under a minute. Whether a photo to line up with makes the drift smaller:
+  `[fill in from My Walks]`
+- **WWDC videos / sample code I've looked at:** `[fill in]`
+- **Other direction from this week:** face tracking was a lot more fun than I expected.
+  `[still the garage app, or something with faces?]`
+
+## AI use
+
+Per the course AI policy: I used Claude Code to read this week's samples, suggest the emoji
+mask as my twist, and scaffold `EmojiMask.swift` and the changes to the sample files. Every
+change is marked `Week08:` in the code so I can show what is the sample's and what is mine.
+`Week08/CLAUDE.md` in my repo lists what's new this week.

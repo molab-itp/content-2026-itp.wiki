@@ -8,6 +8,7 @@ Welcome to the content-2026-itp wiki!
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week08)
 - Olivia -[Week 8](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week8-face)
 - Zhaoquan -- [Week 8](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week8/PetMoodCamera)
+- Jackie -- [week 8 EmojiMirror](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week08/EmojiMirror)
 
 
 ## Week 07 Homework
