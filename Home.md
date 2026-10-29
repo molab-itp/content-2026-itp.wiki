@@ -10,6 +10,7 @@ Welcome to the content-2026-itp wiki!
 - Zhaoquan -- [Week 8](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week8/PetMoodCamera)
 - Jackie -- [week 8 EmojiMirror](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week08/EmojiMirror)
 - Tiffany -- [week 8 Grid Camera](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%208)
+- Kia -- [week 8](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week08/DishPeekVideo)
 
 
 ## Week 07 Homework
