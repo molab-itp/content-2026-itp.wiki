@@ -542,7 +542,22 @@ return "🙂"
 - **What I learned from TurnBack so far:** the gyroscope drifts. First real walk: 3° off
   after under a minute. Whether a photo to line up with makes the drift smaller:
   `[fill in from My Walks]`
-- **WWDC videos / sample code I've looked at:** `[fill in]`
+- **WWDC videos for a voice + AI direction:** record a voice note, turn it into text on the
+  phone, then have AI pull out what matters. For the garage app: say "level 3, near the blue
+  pillar by the elevator" instead of typing it
+  - Record and store: [Enhance your app's audio recording capabilities](https://developer.apple.com/videos/play/wwdc2025/251/) (WWDC25).
+    The class sample `06-Voice-Recorder` plus my Week06 Documents saving already covers the basics
+  - Voice to text: [Bring advanced speech-to-text to your app with SpeechAnalyzer](https://developer.apple.com/videos/play/wwdc2025/277/) (WWDC25).
+    What Notes and Voice Memos use. Works on saved recordings, stays on the phone. iOS 26
+  - AI: [Meet the Foundation Models framework](https://developer.apple.com/videos/play/wwdc2025/286/),
+    [Code-along: Bring on-device AI to your app](https://developer.apple.com/videos/play/wwdc2025/259/) and
+    [Deep dive into the Foundation Models framework](https://developer.apple.com/videos/play/wwdc2025/301/) (WWDC25).
+    Apple's on-device model, works offline. The deep dive shows getting an answer back as a struct
+  - This year: [What's new in the Foundation Models framework](https://developer.apple.com/videos/play/wwdc2026/241/) (WWDC26).
+    Better model and image input, but **no audio input**, so it has to be record → SpeechAnalyzer → Foundation Models
+  - Overview: [Discover machine learning & AI frameworks on Apple platforms](https://developer.apple.com/videos/play/wwdc2025/360/) (WWDC25)
+  - To check: Foundation Models needs an Apple Intelligence phone (iPhone 15 Pro or newer). `[is mine?]`
+  - Watched so far: `[fill in]`
 - **Other direction from this week:** face tracking was a lot more fun than I expected.
   `[still the garage app, or something with faces?]`
 
