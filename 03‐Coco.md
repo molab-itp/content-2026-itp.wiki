@@ -41,3 +41,6 @@ selection.removeAll()
 **Current Limitations and Next Steps**
 
 This is still a prototype. The two events are hard-coded, selected photos are kept in memory rather than saved between launches, and calendar-based organization remains future work.
+
+
+-[Week 8](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/aa5345b079ab60f64e4b7ef8215f55488a8aa698/Video%20APP)
