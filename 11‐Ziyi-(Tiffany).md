@@ -82,3 +82,22 @@ The original and edited images need separate state so comparison does not overwr
 ### Plans and Questions
 
 Continue exploring the everyday-assistant idea. Apple's [device-motion guide](https://developer.apple.com/documentation/coremotion/getting-processed-device-motion-data) provides orientation and gravity data for a possible level tool. The [Photos picker sample](https://developer.apple.com/documentation/photokit/bringing-photos-picker-to-your-swiftui-app) suggests attaching a reference photo to a saved measurement. The next question is whether that photo would make the tool more useful.
+
+## Week 08
+
+- Homework: [Grid Camera](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%208)
+- Learning record: [Week 08 Learning Record](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/week%208/Learning_Record.md)
+
+### Progress
+
+The project adapts [08-CameraRecorder](https://github.com/molab-itp/08-CameraRecorder) into a nine-region camera. One continuous scene uses nine shuffled effect choices, including Normal. The arrangement stays fixed until Shuffle Filters is pressed. The preview and silent MP4 recording use the same composed image. Finished recordings can be saved to Photos or shared.
+
+### Problems and Code Notes
+
+A nested loop calculates the regions. ***cropped(to:)*** and ***composited(over:)*** combine the filtered regions at their original positions. Integer boundaries avoid gaps when frame dimensions are not divisible by three. Camera and writer work run on one serial queue, while the visible properties update on the main queue. Running on an iPhone requires selecting a development team under Signing & Capabilities.
+
+The iOS target compiled successfully. Checks cover random arrangements, region coverage without overlaps, and composed image dimensions. Visual camera behavior, recording performance, and saving to Photos still need device verification.
+
+### Plans and Questions
+
+Continue researching a portable everyday assistant using phone sensors. A simple level tool could use orientation and gravity data from [Core Motion](https://developer.apple.com/documentation/coremotion/getting-processed-device-motion-data). A camera reference could accompany a saved measurement. The next question is which everyday task would benefit from combining these features.
