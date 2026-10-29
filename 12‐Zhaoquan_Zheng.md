@@ -630,4 +630,76 @@ I learned how to:
 I also learned more about the difference between `UIImage`, `CIImage`, and SwiftUI `Image`.
 
 
+```markdown
+## Week08 — Video Media
+
+### Progress
+
+This week, I explored video media by building on the class `CameraRecorder` example.
+
+I created **Pet Trailer Studio**, a small app that turns a pet video into a three-act mini movie trailer.
+
+The app uses the live camera preview, Core Image filters, video recording, and saving to the Photo Library from the class example. I changed the interaction so that the user follows a guided story instead of manually choosing filters.
+
+The trailer has three scenes:
+
+- **Act 1 — Innocent**  
+  “Everything seemed normal...”
+
+- **Act 2 — Chaos**  
+  “Then everything went wrong.”
+
+- **Act 3 — The Escape**  
+  “And somehow... they got away.”
+
+When the user presses **Start Trailer**, the app starts recording and automatically applies the first visual effect.
+
+The user can press **Next Scene** to continue the story while the same video is still recording. Each scene automatically changes to a different filter.
+
+At the end, **Finish Trailer** stops the recording and saves the finished video to the Photo Library.
+
+I also worked on the visual design of the app. I used **AI as a visual design assistant** to help me improve the layout, visual hierarchy, spacing, colors, and overall style.
+
+I also created a separate `TrailerStyles.swift` file for some of the visual styling, so I could adjust the appearance without changing too much of the original camera and recording code.
+
+---
+
+### Problems / Challenges
+
+One challenge was understanding which parts of the original `CameraRecorder` example were responsible for the camera, filters, and video recording.
+
+The AVFoundation code is more complicated than the SwiftUI code I have worked with before, so I tried not to change the lower-level camera and recording code.
+
+Instead, I focused more on changing the interaction and interface while keeping the original recording system working.
+
+I also saw an Xcode warning related to the older `videoOrientation` API. Since the original class example still works correctly on my iPhone, I kept the existing code instead of changing the AVFoundation implementation.
+
+Another challenge was making the project feel different from the original filter camera example.
+
+At first, I only changed the filter names into different pet moods, but it still felt too similar to the original example. I then changed the interaction into a three-act storytelling experience, which made the project feel more like its own app.
+
+---
+
+### What I Learned
+
+This week I learned more about how a live camera app can combine:
+
+- live camera input
+- real-time Core Image filters
+- video recording
+- saving videos to the Photo Library
+- different SwiftUI interface states
+
+I also learned that changing the **interaction structure** can make an app feel very different even when the underlying technical system stays mostly the same.
+
+Separating some of the visual styling into another Swift file also helped me understand how UI design and app functionality can be organized separately.
+
+---
+
+
+
+
+```
+
+
 
