@@ -1,8 +1,17 @@
 Welcome to the content-2026-itp wiki!
 
+## Week 09 Homework
+
+- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/09_multi.md#homework-week09)
+
+**Week 09 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week09)
+
 ## Week 08 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/08_video.md#homework-week08)
+
 **Week 08 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week08)
@@ -14,7 +23,6 @@ Welcome to the content-2026-itp wiki!
 - Ran -- [week 8](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week8)
 - Luoming -- [week 8](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%208)
 - Alua -- [week 8](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-8). It's the FaceMesh.xcodeproj!
-
 
 ## Week 07 Homework
 
