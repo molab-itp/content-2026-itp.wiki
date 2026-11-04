@@ -700,6 +700,9 @@ Separating some of the visual styling into another Swift file also helped me und
 
 # Week09 
 
+
+<img width="343" height="680" alt="截屏2026-11-03 晚上7 50 06" src="https://github.com/user-attachments/assets/4dfa6fb4-6dc6-45e5-a140-feeff881bfa2" />
+
 ### Progress
 
 This week, I worked on **Option 1** and built the class `MakeItSo` Firebase tutorial app.
@@ -765,17 +768,6 @@ For example, my Quick Add buttons still use the original:
 
 function from the MakeItSo tutorial.
 
----
-
-### Plans
-
-Next, I want to continue learning how multi-user and cloud-based apps work.
-
-I am interested in exploring how multiple users could interact with or update shared data in the same app.
-
-I also want to continue developing my final project proposal and think more about which phone-specific features would be most useful for the final project.
-
----
 
 ```
 
