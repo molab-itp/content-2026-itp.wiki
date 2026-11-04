@@ -698,6 +698,86 @@ Separating some of the visual styling into another Swift file also helped me und
 ---
 
 
+# Week09 
+
+### Progress
+
+This week, I worked on **Option 1** and built the class `MakeItSo` Firebase tutorial app.
+
+I created my own Firebase project and connected the MakeItSo app to my own Cloud Firestore database.
+
+I replaced the original `GoogleService-Info.plist` with the configuration file from my own Firebase project.
+
+After setting up Firestore, I tested the app by adding a reminder and confirmed that the data appeared in my Firestore database.
+
+I then customized the tutorial into a small app called **Pet Care Tasks**.
+
+I kept the original Firebase and reminder logic from the class example, but changed the content and added a few small features.
+
+My changes include:
+
+- Changed the title from **Reminders** to **Pet Care Tasks**
+- Changed **New Reminder** to **New Pet Task**
+- Added quick-add buttons for:
+  - 🍚 Feed
+  - 💧 Water
+  - 🐾 Walk
+- Added a task counter
+- Added a pet name using `@AppStorage`
+- Added an empty state message when there are no tasks
+
+The quick-add buttons use the existing `addReminder()` function from the tutorial, so I did not change the Firestore structure.
+
+---
+
+### Problems / Challenges
+
+One challenge was setting up my own Firebase project and connecting it to the existing MakeItSo project.
+
+The original project already included Firebase packages and Firebase initialization code, so I had to understand which setup steps were already completed and which parts I needed to replace.
+
+I also had to replace the original `GoogleService-Info.plist` with the one from my own Firebase project.
+
+Another issue was that Xcode Preview crashed because Xcode could not write to the DerivedData folder. The actual app still ran correctly in the simulator, so I continued testing with the simulator instead of relying on Preview.
+
+I also tried to avoid changing the more complicated Firebase code. Most of my changes were made in the SwiftUI interface and reused the functions already provided by the tutorial.
+
+---
+
+### What I Learned
+
+This week I learned more about the difference between saving data locally and saving data remotely in the cloud.
+
+I learned that Firestore can store reminder data outside of the device, and the app can read and update that data through Firebase.
+
+I also learned more about the role of:
+
+- `GoogleService-Info.plist`
+- `FirebaseApp.configure()`
+- Cloud Firestore
+- Firebase project configuration
+
+I also learned that I can reuse existing app functions to create new interactions without changing the underlying database structure.
+
+For example, my Quick Add buttons still use the original:
+
+`viewModel.addReminder()`
+
+function from the MakeItSo tutorial.
+
+---
+
+### Plans
+
+Next, I want to continue learning how multi-user and cloud-based apps work.
+
+I am interested in exploring how multiple users could interact with or update shared data in the same app.
+
+I also want to continue developing my final project proposal and think more about which phone-specific features would be most useful for the final project.
+
+---
+
+```
 
 
 
