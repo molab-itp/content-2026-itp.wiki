@@ -150,6 +150,46 @@ Week 6
 > * Wrap-up: currency formatting, styling by amount, separate personal/business sections
 > * Moonshot: resizable images, containerRelativeFrame, ScrollView, NavigationLink, LazyVGrid
 > * Decoding nested JSON with a generic Bundle extension; mission detail and crew views
+
+About saving expenses in iExpense: At first my expenses were stored only in memory:
+
+swift
+@Observable
+class Expenses {
+    var items = [ExpenseItem]()
+}
+
+Every time I restarted the app, the list was empty again.
+
+Fix: I saved the items to UserDefaults whenever they changed, using didSet:
+
+swift
+var items = [ExpenseItem]() {
+    didSet {
+        if let encoded = try? JSONEncoder().encode(items) {
+            UserDefaults.standard.set(encoded, forKey: "Items")
+        }
+    }
+}
+
+New problem: the list was still empty after restarting. The data was being saved, but nothing ever loaded it back.
+
+Fix: I added an initializer that reads the saved data when the class is created:
+
+swift
+init() {
+    if let savedItems = UserDefaults.standard.data(forKey: "Items"),
+       let decodedItems = try? JSONDecoder().decode([ExpenseItem].self, from: savedItems) {
+        items = decodedItems
+        return
+    }
+    items = []
+}
+
+Another problem: Xcode warned “Immutable property will not be decoded because it is declared with an initial value” on let id = UUID().
+
+Fix: I changed it to var id = UUID(), so the saved ID can be restored instead of a new one being created every time.
+
 * Homework: Store the Planting History
 <img height="628" alt="Screenshot 2026-10-22 at 02 21 27" src="https://github.com/user-attachments/assets/f03f64e1-f7cb-4bb8-94b6-3b4989f58685" />
 <img height="628" alt="Screenshot 2026-10-22 at 02 21 34" src="https://github.com/user-attachments/assets/cba34ab7-a181-4c77-8e4e-773ee9d246f8" />
@@ -162,11 +202,75 @@ Week 7
 > * Expanding horizons day: reviewed key concepts in more depth
 > * Cupcake Corner (start): Codable with @Observable, URLSession with async/await, AsyncImage, disabling forms
 
+I wanted a “Home” button deep inside the stack that goes straight back to the first screen, but the detail view had no access to the navigation stack.
+
+Fix: I stored the path in the parent and passed it down as a binding. Resetting it returns to the root:
+
+swift
+// Parent
+@State private var path = NavigationPath()
+
+NavigationStack(path: $path) {
+    DetailView(number: 0, path: $path)
+        .navigationDestination(for: Int.self) { i in
+            DetailView(number: i, path: $path)
+        }
+}
+
+// Child
+struct DetailView: View {
+    var number: Int
+    @Binding var path: NavigationPath
+
+    var body: some View {
+        NavigationLink("Go deeper", value: Int.random(in: 1...1000))
+            .toolbar {
+                Button("Home") { path = NavigationPath() }
+            }
+    }
+}
+
 Homework: Color Mosaic
 
 <img height="621" alt="Screenshot 2026-10-22 at 15 32 42" src="https://github.com/user-attachments/assets/200455bb-5855-4e6a-9cfa-1361fc73cea8" />
 
 Week 8
+* Study 100 Days of SwiftUI Day 50-56
+> * Cupcake Corner (finish): multi-screen order form, address validation, encoding an @Observable class, sending an order with a POST request, reading the server response
+> * Wrap-up: stricter validation, error alerts, saving the address with UserDefaults
+> * Bookworm: @Binding for custom components, multi-line TextField / TextEditor, intro to SwiftData (@Model, .modelContainer(), @Query, modelContext)
+> * Built a custom star RatingView, a book detail view, sorting with SortDescriptor, and deleting books
+
+When checkout failed, nothing happened on screen. The error only went to the Xcode console, so a real user wouldn’t know anything was wrong.
+
+Fix: I added state for an error alert and set it in the catch block:
+
+swift
+@State private var errorMessage = ""
+@State private var showingError = false
+
+// in catch:
+errorMessage = "Checkout failed: \(error.localizedDescription)"
+showingError = true
+
+// in body:
+.alert("Oops!", isPresented: $showingError) {
+    Button("OK") { }
+} message: {
+    Text(errorMessage)
+}
+
 Homework: 
 
 <img height="628" alt="IMG_0397" src="https://github.com/user-attachments/assets/01a5b3e7-b3e4-4337-a0cb-ccbe5f46e1b1" />
+
+Week 9
+* Study 100 Days of SwiftUI Day 57-63
+> *SwiftData project: editing objects with @Bindable, filtering with #Predicate, dynamic sorting/filtering, relationships, iCloud sync
+> *Milestone (Projects 10–12): FriendFace, downloading user and friend data from a JSON URL and showing it in a list + detail view
+> *Time for SwiftData: converted FriendFace to store data with SwiftData
+> *Instafilter (start): onChange(), confirmationDialog(), Core Image basics, ContentUnavailableView, PhotosPicker, ShareLink, asking for App Store reviews
+
+Homework:
+
+<img height="628" alt="Screenshot" src="https://github.com/user-attachments/assets/73e4bd2c-68ac-45d6-b5f3-4206abf2c9a9" />
