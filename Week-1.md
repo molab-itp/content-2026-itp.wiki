@@ -1,6 +1,6 @@
 Week 1 homework:
 * This week I was learning the swift fundamentals(days 1-6) with Hacking with swift. I made a sketch that generates different patterns with the "*" symbol.
-* [link to my blog](click on week 1)](https://aluablogitp.cargo.site/molab-1)
+* [link to my blog(click on week 1)](https://aluablogitp.cargo.site/molab-1)
 * [link to week 1 github repo](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-1)
 
 Week 2 homework:
