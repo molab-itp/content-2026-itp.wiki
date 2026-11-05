@@ -11,6 +11,7 @@ Welcome to the content-2026-itp wiki!
 - Zhaoquan -- [week 9](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week9/09-MakeItSo)
 - Ran -- [week 9](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week9)
 - Olivia -- [week 9](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week9-MoodLobby)
+- Kia -- [week 9](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week09)
 
 ## Week 08 Homework
 
