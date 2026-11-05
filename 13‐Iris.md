@@ -72,3 +72,22 @@ Still getting used to Swift syntax and Xcode Playground, especially ranges and f
 - Built a Photo Blend app based on the Week 07 photo demos.
 - Used ZStack, opacity, and blend modes to combine two photos.
 - Added a slider to control the blend amount between the two images.
+
+## Week 08 – Video Media
+
+### Notes
+- Learned how to use `AVPlayer` and `VideoPlayer` to play video in SwiftUI.
+- Built a simple VideoLab app with playback speed controls.
+- Added Normal, Warm, and Dark visual styles.
+- Practiced showing the selected playback speed and visual style in the UI.
+- Used a local test video to test video playback in the Simulator.
+
+## Week 09 – Firebase and Cloud Data
+
+### Notes
+- Learned the difference between local data and cloud data.
+- Used the `09-MakeItSo` class project as a reference.
+- Created my own Firebase project and connected it to the iOS app.
+- Set up Cloud Firestore and tested adding and updating reminders.
+- Verified that reminders remained available after restarting the app.
+- Learned how `GoogleService-Info.plist` connects the iOS app to Firebase.
