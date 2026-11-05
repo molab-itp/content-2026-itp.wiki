@@ -9,6 +9,7 @@ Welcome to the content-2026-itp wiki!
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week09)
 - Iris -- [week 9](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week09)
 - Zhaoquan -- [week 9](https://github.com/zz11022-create/molab-2026-itp-QueenaZheng/tree/main/Week9/09-MakeItSo)
+- Ran -- [week 9](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week9)
 
 ## Week 08 Homework
 
