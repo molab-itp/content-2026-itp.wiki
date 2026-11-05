@@ -12,7 +12,7 @@ Welcome to the content-2026-itp wiki!
 - Ran -- [week 9](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week9)
 - Olivia -- [week 9](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week9-MoodLobby)
 - Kia -- [week 9](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week09)
-- Jackie -- [week 9 SpotLobby](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week09)
+- Jackie -- [week 9 SpotLobby](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week09/SpotLobby)
 
 ## Week 08 Homework
 

@@ -572,7 +572,7 @@ change is marked `Week08:` in the code so I can show what is the sample's and wh
 
 # Week 09 — Multi User Experience 1
 
-**Homework:** [Week09](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week09)
+**Homework:** [Week09/SpotLobby](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week09/SpotLobby)
 
 `[screenshot: Match and Floor tabs]`
 
@@ -664,8 +664,6 @@ Sign in and check in work in the simulator.
   had code signing turned off to save disk space. Building with signing on fixed it
 - `GoogleService-Info.plist` can't go in my public repo, so it's gitignored. To run this you
   need it from 98-MoGallery-Private
-- The SpotLobby code isn't in my public repo yet, because MoLobby comes from a private repo
-  `[update once the code is pushed]`
 - Xcode needs several GB to build Firebase, and my disk filled up on the first build
 - The seat numbers are guesses until I count them on the floor: Kitchen 12, Shop 10, ER 16,
   Design Lab 20 `[placeholder: count the real seats]`
