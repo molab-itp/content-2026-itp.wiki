@@ -168,4 +168,5 @@ Homework: Color Mosaic
 
 Week 8
 Homework: 
+
 <img height="628" alt="IMG_0397" src="https://github.com/user-attachments/assets/01a5b3e7-b3e4-4337-a0cb-ccbe5f46e1b1" />
