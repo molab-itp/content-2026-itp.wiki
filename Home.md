@@ -13,7 +13,7 @@ Welcome to the content-2026-itp wiki!
 - Olivia -- [week 9](https://github.com/OliviaQiu779/molab-2026-itp-Olivia/tree/main/week9-MoodLobby)
 - Kia -- [week 9](https://github.com/Kiaaa-Bai/molab-2026-itp-kia/tree/main/Week09)
 - Jackie -- [week 9 SpotLobby](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week09/SpotLobby)
-- Tiffany -- [week 9 Peer Help Lobby + Final Proposal](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%209)
+- Tiffany -- [week 9 Peer Help Lobby](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%209)
 
 ## Week 08 Homework
 
