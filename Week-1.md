@@ -37,5 +37,7 @@ Week 7 homework:
 Week 8 homework:
 * This week I adjusted the Facemesh example from week 7. First I looked through how the analysis variable string works and made a similar variable that would show emojis from an array. I looked through the ARFaceAnchor.BlendShapeLocation preset expressions and added emojis that would match those expressions. Then I added the emojis in a ZStack so that they would appear on top.
 * [link to my blog(click on week 7)](https://aluablogitp.cargo.site/molab-1)
+* [link to week 5 github repo](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-8)
+
 
 
