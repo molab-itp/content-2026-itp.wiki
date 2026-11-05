@@ -101,3 +101,61 @@ The iOS target compiled successfully. Checks cover random arrangements, region c
 ### Plans and Questions
 
 Continue researching a portable everyday assistant using phone sensors. A simple level tool could use orientation and gravity data from [Core Motion](https://developer.apple.com/documentation/coremotion/getting-processed-device-motion-data). A camera reference could accompany a saved measurement. The next question is which everyday task would benefit from combining these features.
+
+## Week 09
+
+- Homework: [Peer Help Lobby](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%209)
+- Learning record and proposal: [Week 09 Learning Record](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/week%209/Learning_Record.md)
+
+### Progress
+
+I customized the class MoLobby with Need Help, Can Help, and Share Status buttons. Each opens a text form, and categories display as 🙋, 🤝, or 💬 while names remain visible. Each submission now creates an independent post, so one person can keep several messages. Posts appear newest first with a time and date.
+
+I asked ChatGPT how to keep several messages from the same person and learned to give each post its own ID. The new ***PostModel*** and posts collection extend the class example. ***addPost*** and ***observePostsStart*** adapt the teacher's dictionary-based ***setData*** and ***addSnapshotListener*** patterns.
+
+### Problems
+
+The updated iOS target compiled successfully. An isolated cloud test confirmed separate posts from one author and reads by a second client. Temporary test documents and accounts were deleted afterward. A full two-client UI synchronization check has not been completed.
+
+The classroom repository disables forking and returned HTTP 403. The modified source remains on a local ***Tiffany*** branch; the public homework repository contains the documentation. The required personal fork submission still needs the instructor to enable forking.
+
+### Plans and Questions
+
+Test the independent-post feed on two clients and resolve the fork submission. For the final project, I plan to explore how environmental sounds, location, and personal feelings can form a sound mood map. I need to test whether AI descriptions of ambient recordings are useful and how to keep users' own feelings clear in the interface.
+
+### Final Project Proposal — First Draft
+
+**Working Title: Sound Mood Map**
+
+#### Introduction
+
+I want to create an iPhone app that combines environmental sound recordings, a map, and AI to help people record their emotional connections to different places.
+
+We often use photographs to remember a place, but sound can also bring back memories. Subway announcements, conversations on campus, or wind in a park can become connected to how we felt at a particular moment. Users will collect these sounds, add their feelings, and gradually build a personal sound and mood map.
+
+The same place can feel different at different times, and the same sound can mean different things to different people. AI will suggest descriptions of the sound's atmosphere, while users will describe or confirm their own emotions.
+
+The project uses the phone's portability, microphone, and location capabilities so people can make a record while they are experiencing a place.
+
+#### Main Features
+
+1. **Record environmental sounds:** Users can record and preview a short sound clip from a street, studio, park, or another everyday setting.
+2. **Save the place and time:** Each recording includes its location and time, connecting the sound to a particular moment.
+3. **Generate an AI description:** AI will attempt to describe the sound elements and suggest a few atmosphere words and a short sentence. For example: “Wind and distant voices create an open, relaxed atmosphere.” Users can edit the result.
+4. **Add personal feelings:** Users can choose mood tags and a color, or write a short note such as “It is noisy here, but I feel less alone.” These feelings come from the user.
+5. **Browse and listen on a map:** Each record appears as a map marker. Tapping it opens the recording, time, description, and mood. Users can save several records at the same place to revisit different moments.
+
+For example, someone could record machines and conversations in a school studio and label the moment “busy but comfortable.” Later, listening to that recording could bring back the feeling of being there.
+
+#### Implementation Plan
+
+I plan to build the interface with ***SwiftUI***. The main screens will be a map, a recording and editing screen, and a record detail screen.
+
+- **Recording and playback:** I will use the class voice-recorder example as a starting point and Apple's audio tools to save recordings as audio files on the phone. [Audio recording reference](https://developer.apple.com/documentation/avfaudio/avaudiorecorder)
+- **Location and map:** I plan to use ***Core Location*** to get the recording location and ***MapKit*** to display the map and record markers. [Map reference](https://developer.apple.com/documentation/mapkit/mapkit-for-swiftui)
+- **Local storage:** I will follow the JSON saving approach from class. Each record will store an ID, time, coordinates, mood tags, color, description, and audio filename. Audio files will be saved separately from the JSON data.
+- **AI integration:** I will explore an API that supports audio understanding. The app will send a recording and any text the user adds, then receive a description of the sounds and atmosphere. Gemini is one option I plan to test. [Audio understanding reference](https://ai.google.dev/gemini-api/docs/audio)
+
+I will first build the recording, saving, map display, and playback flow. Then I will add AI descriptions and mood editing. The main questions to test are whether the AI descriptions are useful for environmental recordings and how to present the user's own feelings clearly.
+
+The first version will focus on a personal sound map. If time allows, I would like to explore comparing earlier recordings from the same place or letting different users share their sound experiences of a location.
