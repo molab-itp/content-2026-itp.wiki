@@ -178,3 +178,87 @@ to work in the moment, while ordering.
   dish and find a picture for it.
 - **Questions:** which AI vision API is a good fit for an iOS app, and how
   should the API key be kept out of the app?
+
+## Week 09
+
+### Final project proposal (first draft) — DishPeek AI
+
+[DishPeek repo](https://github.com/Kiaaa-Bai/DishPeek)
+
+**What it is:** point your phone at a menu in a language you can't read, and
+DishPeek turns it into a menu you can order from. Each dish line on the photo
+becomes tappable. Tapping one shows the translation, what the dish is, a photo
+of it, and whether it has something you avoid.
+
+**Who it's for:** someone at a restaurant abroad (or a Korean / Chinese / Japanese
+place at home) who wants to order with confidence, not just read a translation.
+
+**Why a phone:** the camera is already in your hand at the table, the app knows
+where you are, and it has to work right there, while ordering.
+
+**What works now:**
+- Scan a menu with the camera or pick a photo (Vision reads the text)
+- The translation is written over the printed line on the photo, like Google
+  Translate's camera, or the whole menu can be redrawn by AI in your language
+- Dish page: what it is, pronunciation, spice tip, a photo from Wikipedia with credit
+- Food choices on first launch (allergens, spice level), with warnings on dishes
+  that may contain them, plus a question to ask the server
+- Order screen: big dish names in the menu's language to show the server,
+  read out loud if needed
+- Finds the restaurant from your location (Google Places) and what it's known for
+
+**Multi-user part (Week 09 Option 1):** instead of a tutorial app, I used
+Firebase in DishPeek itself.
+- Cloud Functions (`scanMenu`, `explainDishes`, `recordOrder` …) keep the
+  Gemini and Google Maps keys off the phone. This answers my Week 07 question
+  about keeping API keys out of the app
+- When someone shows their order to the server, `recordOrder` adds 1 to each
+  dish in Firestore under `places/{restaurant}/dishes/{dish}`
+- The next person who scans a menu at the same restaurant sees those counts,
+  so each dish shows how often other DishPeek users ordered it
+- Firestore rules block the app from reading or writing directly; only the
+  functions can
+
+**Work plan:**
+- Week 10: test on 5+ real menus and write down every misread
+- Week 11: dish photos beyond Wikipedia; better split of dish names vs.
+  ingredients vs. prices
+- Week 12 (Thanksgiving): show the "#1 on DishPeek" counts clearly; test with
+  classmates ordering at the same place
+- Week 13: polish, TestFlight to classmates, record a demo video
+- Week 14 (Dec 10): final presentation
+
+**Problems:** order counts have no sign-in, so one person could tap Order many
+times and inflate them.
+
+**Questions:** is anonymous counting OK for a class project, or should I add
+sign-in (like MoLobby) so each person counts once per visit?
+
+### AI use — DishPeek
+
+**Tool:** Claude Code (Anthropic), run from the terminal / Claude desktop app.
+(The app itself also calls Google Gemini through Cloud Functions; that is a feature
+of DishPeek, not how it was built.)
+
+**What was mine:** the product idea (Week 05), the Figma hi-fi screens (three
+versions for my UX Design midterm), the colors and mood board, every product and
+UX decision, testing on real menus, and setting up the Firebase / Google Cloud
+accounts and API keys myself.
+
+**What the AI did:** Claude Code built the DishPeek app in Week 06–08 from my
+prompts: the SwiftUI app and its Firebase backend (Cloud Functions in TypeScript,
+Firestore rules). After each week I asked it to explain the code to me piece by piece.
+
+**Key prompt:**
+> Build DishPeek, an iOS app that reads a menu photo in a language I can't read,
+> based on my Figma hi-fi screens. Translate each dish and write the translation over
+> the printed line so it looks like part of the menu, show a photo and a short
+> description of each dish, warn about the things I don't eat, and let me show my
+> order to the server. Use Gemini through Firebase for reading and translating, and
+> keep the API keys off the phone. After each part, explain the code to me piece by piece.
+
+**Why this was the right tool for me:** I'm a designer learning to code. Writing the
+whole app by hand would have cut it down to a much smaller prototype. With AI writing
+the code, I could test the real product idea (photo overlay, allergens, the shared
+order counts) and then learn the code by having it explained part by part. The
+part I'm still building is reading and changing this code on my own.
