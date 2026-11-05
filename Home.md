@@ -7,6 +7,7 @@ Welcome to the content-2026-itp wiki!
 **Week 09 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week09)
+- Iris -- [week 9](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week09)
 
 ## Week 08 Homework
 
