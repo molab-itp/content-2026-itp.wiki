@@ -31,6 +31,7 @@ Welcome to the content-2026-itp wiki!
 - Luoming -- [week 8](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%208)
 - Alua -- [week 8](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-8). It's the FaceMesh.xcodeproj!
 - Iris -- [week 8](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week08/VideoLab)
+- Coco --[week 8](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/aa5345b079ab60f64e4b7ef8215f55488a8aa698/Video%20APP)
 
 ## Week 07 Homework
 
