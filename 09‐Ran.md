@@ -152,18 +152,19 @@ Week 6
 > * Decoding nested JSON with a generic Bundle extension; mission detail and crew views
 
 About saving expenses in iExpense: At first my expenses were stored only in memory:
-
-swift
+```swift
 @Observable
 class Expenses {
     var items = [ExpenseItem]()
 }
 
+```
+
 Every time I restarted the app, the list was empty again.
 
 Fix: I saved the items to UserDefaults whenever they changed, using didSet:
 
-swift
+```swift
 var items = [ExpenseItem]() {
     didSet {
         if let encoded = try? JSONEncoder().encode(items) {
@@ -171,12 +172,12 @@ var items = [ExpenseItem]() {
         }
     }
 }
-
+```
 New problem: the list was still empty after restarting. The data was being saved, but nothing ever loaded it back.
 
 Fix: I added an initializer that reads the saved data when the class is created:
 
-swift
+```swift
 init() {
     if let savedItems = UserDefaults.standard.data(forKey: "Items"),
        let decodedItems = try? JSONDecoder().decode([ExpenseItem].self, from: savedItems) {
@@ -185,10 +186,10 @@ init() {
     }
     items = []
 }
+```
+Another problem: Xcode warned “Immutable property will not be decoded because it is declared with an initial value” on ```let id = UUID()```.
 
-Another problem: Xcode warned “Immutable property will not be decoded because it is declared with an initial value” on let id = UUID().
-
-Fix: I changed it to var id = UUID(), so the saved ID can be restored instead of a new one being created every time.
+Fix: I changed it to ```var id = UUID()```, so the saved ID can be restored instead of a new one being created every time.
 
 * Homework: Store the Planting History
 <img height="628" alt="Screenshot 2026-10-22 at 02 21 27" src="https://github.com/user-attachments/assets/f03f64e1-f7cb-4bb8-94b6-3b4989f58685" />
@@ -206,7 +207,7 @@ I wanted a “Home” button deep inside the stack that goes straight back to th
 
 Fix: I stored the path in the parent and passed it down as a binding. Resetting it returns to the root:
 
-swift
+```swift
 // Parent
 @State private var path = NavigationPath()
 
@@ -229,7 +230,7 @@ struct DetailView: View {
             }
     }
 }
-
+```
 Homework: Color Mosaic
 
 <img height="621" alt="Screenshot 2026-10-22 at 15 32 42" src="https://github.com/user-attachments/assets/200455bb-5855-4e6a-9cfa-1361fc73cea8" />
@@ -245,7 +246,7 @@ When checkout failed, nothing happened on screen. The error only went to the Xco
 
 Fix: I added state for an error alert and set it in the catch block:
 
-swift
+```swift
 @State private var errorMessage = ""
 @State private var showingError = false
 
@@ -259,7 +260,7 @@ showingError = true
 } message: {
     Text(errorMessage)
 }
-
+```
 Homework: 
 
 <img height="628" alt="IMG_0397" src="https://github.com/user-attachments/assets/01a5b3e7-b3e4-4337-a0cb-ccbe5f46e1b1" />
