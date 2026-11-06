@@ -1,5 +1,13 @@
 Welcome to the content-2026-itp wiki!
 
+## Week 10 Homework
+
+- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/10_multi.md#homework-week10)
+
+**Week 10 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week09)
+
 ## Week 09 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/09_multi.md#homework-week09)
