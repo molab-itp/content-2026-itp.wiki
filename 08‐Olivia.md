@@ -1,6 +1,6 @@
 ## Week 10
 
-https://github.com/OliviaQiu779/Molab-Live-Activities
+https://github.com/OliviaQiu779/molab-olivia-live-activity
 
 Plans: 
 Week 11: Start code the app + Test live activity feature on phone 
