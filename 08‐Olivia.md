@@ -14,9 +14,9 @@ Week14:Final Presentation
 
 ## Week 9
 
-# Project Proposal: Live Activity for Social Situations
+**Project Proposal: Live Activity for Social Situations**
 
-## Concept
+**Concept**
 
 While watching Apple's WWDC tutorials, I discovered Live Activities, an iOS feature that allows users to access real-time information directly from their Lock Screen or Dynamic Island without opening an app.
 
@@ -24,7 +24,7 @@ I found this feature particularly interesting because it offers a unique way to 
 
 My idea is to create an app that provides subtle conversation prompts for different social situations, helping people navigate conversations more naturally and confidently.
 
-## How It Works
+**How It Works**
 
 Before entering a social situation, users can select the type of event they are attending, such as a networking event, a party, or a first date.
 
@@ -32,13 +32,13 @@ Based on the selected situation and scheduled time, the app suggests conversatio
 
 The prompts can rotate periodically or be refreshed through a simple interaction, allowing users to access new conversation ideas throughout the event.
 
-## Problem & Opportunity
+**Problem & Opportunity**
 
 In many social situations, especially when meeting new people, it can be difficult to know what to say next. Although looking something up on your phone could help, opening an app and scrolling during a face-to-face conversation can feel distracting or even impolite.
 
 This creates an interesting opportunity for Live Activities. Instead of requiring users to open an app and shift their attention away from the conversation, the interface provides small, glanceable suggestions that are easy to access.
 
-## Design Goal
+**Design Goal**
 
 My goal is not to script conversations or tell people exactly what to say, but to provide gentle prompts that help them feel more prepared and confident in different social settings.
 
