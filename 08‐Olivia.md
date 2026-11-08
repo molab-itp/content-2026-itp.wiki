@@ -1,4 +1,4 @@
-**Week 10**
+#Week 10
 
 https://github.com/OliviaQiu779/Molab-Live-Activities
 
@@ -12,9 +12,9 @@ Week 13: Change the code based on user feedback + Prepare final presentation pla
 Week14:Final Presentation 
 
 
-**Week 9**
+#Week 9
 
-# Project Proposal: Live Activity for Social Situations
+## Project Proposal: Live Activity for Social Situations
 
 ## Concept
 
@@ -44,7 +44,7 @@ My goal is not to script conversations or tell people exactly what to say, but t
 
 Through this project, I want to explore how Live Activities can support real-world social interactions, creating a lightweight digital experience that stays in the background while encouraging people to engage more with those around them.
 
-**Week 8**
+#Week 8
 
 Final Project Inspiration: 
 Live Activities
@@ -67,7 +67,7 @@ Codex Prompt: A SwiftUI iOS app that uses ARKit face blend shapes to detect a co
 <img width="660" height="1434" alt="IMG_2635" src="https://github.com/user-attachments/assets/9707d63c-a967-49db-a969-00407f60cedc" />
 
 
-**Week 7**
+#Week 7
 
 Try to build the PhotosPicker feature into my final project idea -- Pebble 
 
@@ -79,14 +79,14 @@ Friends can create private group chats and share moments from their everyday liv
 
 
 
-**Week 6**
+#Week 6
 
 Reference the recorder demo to add a recording your own audio feature to the sleep sound app
 
 <img width="394" height="765" alt="Screenshot 2026-10-12 at 10 21 35" src="https://github.com/user-attachments/assets/c7648bc7-8f77-4774-b28d-f485910568ba" />
 <img width="404" height="771" alt="Screenshot 2026-10-12 at 10 21 23" src="https://github.com/user-attachments/assets/4887280d-76ed-4445-9b72-3cea544ff337" />
 
-**Week 5**
+#Week 5
 
 Reference the in class TimeDemo to add an time countdown feature for the audio playing (use the timer.publish and timeRemaining)
 
@@ -95,7 +95,7 @@ Reference the in class TimeDemo to add an time countdown feature for the audio p
 
 
 
-**Week 4**
+#Week 4
 
 [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui) 
 
@@ -107,7 +107,7 @@ DatePicker+ AVAudioPlayer
 <img width="412" height="776" alt="Screenshot 2026-09-28 at 14 57 34" src="https://github.com/user-attachments/assets/491264d7-cb4d-4cce-a607-e77ebae76877" />
 
 
-**Week 3**
+#Week 3
 
 
 [Introducing SwiftUI](https://developer.apple.com/tutorials/swiftui) 
@@ -116,7 +116,7 @@ Aquarium - sea animals generations (random emoji, size, and location)
 <img width="457" height="911" alt="Screenshot 2026-09-24 at 14 26 13" src="https://github.com/user-attachments/assets/684c434e-7748-4db7-a2a5-2c692b8b5f80" /><img width="475" height="919" alt="Screenshot 2026-09-24 at 14 25 52" src="https://github.com/user-attachments/assets/a97bfe85-4764-479c-9bbb-89f7cba28c18" />
 
 
-**Week 2**
+#Week 2
 
 [Days 1 to 14 of 100 days of swiftui](https://www.hackingwithswift.com/100/swiftui) 
 Day 8 - Day 14
@@ -127,7 +127,7 @@ mostly using geometric shapes
 
 
 
-**Week 1**
+#Week 1
 
 [Days 1 to 14 of 100 days of swiftui](https://www.hackingwithswift.com/100/swiftui) 
 Day 1 - Day 7 
