@@ -2,6 +2,12 @@
 
 https://github.com/OliviaQiu779/Molab-Live-Activities
 
+Plans: 
+Week 11: Start code the app + Test live activity feature on phone 
+Week 12: Complete the first draft coding + User Testing 
+Week 13: Change the code based on user feedback + Prepare final presentation plan 
+Week14:Final Presentation 
+
 **Week 9**
 
 # Project Proposal: Live Activity for Social Situations
