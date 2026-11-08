@@ -14,7 +14,7 @@ Week14:Final Presentation
 
 ## Week 9
 
-## Project Proposal: Live Activity for Social Situations
+# Project Proposal: Live Activity for Social Situations
 
 ## Concept
 
