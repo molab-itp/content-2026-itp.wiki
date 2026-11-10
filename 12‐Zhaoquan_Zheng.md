@@ -823,7 +823,6 @@ If time allows, I would also like to experiment with simple rhythm loops and vis
 
 **Week 14:** Final Presentation.
 
-```
 
 
 
