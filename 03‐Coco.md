@@ -73,14 +73,12 @@ The current code includes camera permission handling, photo import, zoom switchi
 
 These are selected prompts from my design and implementation iterations. I am keeping the original wording so the changes I requested are visible:
 
-- “是APP，做成APP的UI” — Make this an app UI.
-- “UI in english, sans serif font” — Set the interface language and type direction.
-- “use Frame 1 as the key visual element, do not use that apple” — Correct the visual reference.
-- “按道理说不是photo，就是在相机的时候就可以识别出这个object，有点像扫描文件那种感觉” — Make recognition happen in the camera view, like document scanning.
-- “加一个页面，流程最后的页面应该是就是一个没有背景的平面感的抠图” — Add a final, background-free cutout page.
-- “在scan - 3之前加一个扫描到的东西highlight，可以擦出或者添加部分，因为现在扫出来不是很准” — Add a highlighted mask and manual Add/Erase correction before the final result.
-- “实现的不只是interface，包括technical技术，就是真的可以扫描+抠图” — Implement actual scanning and cutout, not only the interface.
-- “我把figma里面Scan / 01 - Scan / 04都更新了一下，同步到xcode代码” — Sync my revised four-screen Figma flow into Xcode.
+- “Use Frame 1 as the key visual element. Don’t use the apple.”
+- “Recognize the object while the camera is open, like scanning a document, rather than taking a photo first.”
+- “Add a final screen showing a flat cutout with no background.”
+- “Before Scan / 03, highlight the detected object and let me erase or add areas, because the scan is not always accurate.”
+- “Implement the scanning and background removal, not just the interface.”
+- “I updated Scan / 01 through Scan / 04 in Figma. Sync those designs to the Xcode app.”
 
 ### AI assistance
 
