@@ -212,6 +212,13 @@ These two ideas might come together, for example as a health-focused experience 
 
 - Open `PhotoBooth/PhotoBooth.xcodeproj` on my Mac, press Cmd-R, and try a photo in the simulator and on my iPhone.
 
+## AI prompts
+
+**1. Friday, Nov 6, 2026 (morning).** Tool: **Codex** (via the Claude + Codex Connector). Brief written by the **molab assistant**.
+
+- **Prompt (summary):** Build a beginner-friendly SwiftUI photo booth in a new branch and PR: PhotosUI to choose a photo, three funny Core Image filters plus Original, plain UI, comments, a Week07 README with idea / run instructions / walkthrough / limitations / attribution. Match Weeks 03–06 style. Use the [Week 07 spec](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/07_photo.md) and [07-Instafilter](https://github.com/molab-itp/07-Instafilter) as a learning reference, not a copy. Don't invent tests or merge the PR. A short follow-up told Codex to use the local CLI (not CloudAgent). Full text is in the repo [`AI-PROMPTS.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/AI-PROMPTS.md).
+- **Produced:** [`PhotoBooth`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week07/PhotoBooth) and [`Week07/README.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week07/README.md), committed 9:57 AM ET, [PR #4](https://github.com/cvd9683-gif/molab-2026-itp-cathy/pull/4) (later merged).
+
 ## Week 08
 
 ## Links
@@ -236,6 +243,13 @@ These two ideas might come together, for example as a health-focused experience 
 ## Plans
 
 - Open `VideoBooth/VideoBooth.xcodeproj` on my Mac, press Cmd-R, and try a short clip in the simulator and on my iPhone.
+
+## AI prompts
+
+**1. Friday, Nov 6, 2026 (morning).** Tool: **Claude** (Claude Code, via the Claude + Codex Connector). Brief written by the **molab assistant**.
+
+- **Prompt (summary):** In parallel with Week 07, build a beginner-friendly video manipulation app on branch `week08-video-app-claude`: a video-booth companion (pick a short clip, funny visual effects), plain UI, comments, Week08 README with idea / honest run instructions / limitations / attribution. Learn from [08-CameraRecorder](https://github.com/molab-itp/08-CameraRecorder) and [08-FilterTheWorld](https://github.com/molab-itp/08-FilterTheWorld); don't copy them. Don't invent tests or merge. Full text is in the repo [`AI-PROMPTS.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/AI-PROMPTS.md).
+- **Produced:** [`VideoBooth`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week08/VideoBooth) and [`Week08/README.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week08/README.md), committed 9:57 AM ET, [PR #5](https://github.com/cvd9683-gif/molab-2026-itp-cathy/pull/5) (later merged).
 
 ## Week 09
 
@@ -268,6 +282,13 @@ These two ideas might come together, for example as a health-focused experience 
 - Month only, or also custom "periods" (e.g. "summer 2023", "first semester")?
 - Is a shared playlist enough as a text/link list, or should it open in Apple Music?
 
+## AI prompts
+
+**1. Wednesday, Nov 11, 2026.** Tool: **molab assistant**. Triggered by Cathy's message (quoted under [AI prompt log — course planning](#ai-prompt-log--course-planning)): "i want u to do all the missing assignments that i have and push them to github to my molab repo when its done."
+
+- **Prompt:** The assistant's plan, stated in this chat the same morning: Weeks 09–13 were still missing; Week 09 would be a proposal draft from Cathy's idea list plus a small Firebase app; Week 10 would be the final proposal and a week-by-week plan for Music Timeline; Weeks 11–13 would build the app in steps with docs; then push to her molab repo. Course spec: [Week 09 homework](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/09_multi.md#homework-week09). No separate brief file was found; the same wording is in the repo [`AI-PROMPTS.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/AI-PROMPTS.md).
+- **Produced:** [`proposal.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week09/proposal.md) (Music Timeline plus other ideas) and [`MakeItSo`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week09/MakeItSo), committed 9:54 AM ET.
+
 ## Week 10
 
 ## Links
@@ -286,3 +307,74 @@ Earlier draft with other ideas: [`Week09/proposal.md`](https://github.com/cvd968
 - Week 11: offline core (search, add/edit/delete, month + year views, preview, JSON save, sample songs).
 - Week 12: social layer (Firebase, share, Friends, likes/comments, Same era).
 - Week 13: polish and docs. Week 14: present.
+
+## AI prompts
+
+**1. Wednesday, Nov 11, 2026.** Tool: **molab assistant**. Same request and plan as Week 09.
+
+- **Prompt:** Same as Week 09 — the Week 10 part was a final project proposal and week-by-week plan for Music Timeline. Course spec: [Week 10 homework](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/10_multi.md#homework-week10). No separate brief file was found; the same wording is in the repo [`AI-PROMPTS.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/AI-PROMPTS.md).
+- **Produced:** [`Week10/README.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week10/README.md), committed 9:54 AM ET.
+
+
+## AI prompt log — course planning
+
+Cathy's own messages in this molab bot chat (verbatim). Tool for all of these: **molab assistant**. The full log, including the Week 07 and Week 08 coding briefs, is in the repo: [`AI-PROMPTS.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/AI-PROMPTS.md).
+
+**1. On or before Wed Nov 11, 2026, 9:54 AM ET.**
+
+- **Prompt:**
+> now?
+- **Produced:** Status check that [PR #5](https://github.com/cvd9683-gif/molab-2026-itp-cathy/pull/5) (VideoBooth) had been merged.
+
+**2. On or before Wed Nov 11, 2026, 9:54 AM ET.**
+
+- **Prompt:**
+> So those assignments are complete?
+- **Produced:** Status that Weeks 01–08 were on GitHub, Weeks 07–08 had not been built in Xcode yet, and Weeks 09–10 were not written yet.
+
+**3. On or before Wed Nov 11, 2026, 9:54 AM ET.**
+
+- **Prompt:**
+> Can it go into my photos and videos in the r device
+- **Produced:** Explanation that PhotoBooth and VideoBooth use the system Photos picker on a real iPhone.
+
+**4. On or before Wed Nov 11, 2026, 9:54 AM ET.**
+
+- **Prompt:**
+> i want u to do all the missing assignments that i have and push them to github to my molab repo when its done
+- **Produced:** Started Weeks 09–10 (and later week folders) in the repo; see Week 09 and Week 10 above.
+
+**5. On or before Wed Nov 11, 2026, 9:54 AM ET.**
+
+- **Prompt:**
+> Wait what week are we on rn
+- **Produced:** Answer that it was Week 10 (class met Nov 5; Week 11 was Nov 12).
+
+**6. On or before Wed Nov 11, 2026, 9:54 AM ET.**
+
+- **Prompt:**
+> So all the assignments up to this week are done? Can you check that they’ve been pushed to GitHub and then also that they work. Lastly can u check on my midterm checklist and see what’s missing
+- **Produced:** Confirmed Weeks 01–08 were on `main`; Weeks 09–10 not yet; Xcode runs still needed; midterm checklist status from the README.
+
+**7. On or before Wed Nov 11, 2026, 9:54 AM ET.**
+
+- **Prompt:**
+> Can we do these items on the checklist, I already uploaded a photo to that gallery, and dowsnloaded Xcode 27 update my read me, let’s do the weekly progress and also the video and reflection and pfp
+- **Produced:** README midterm checklist updates (MoGallery photo, Xcode 27) and drafted weekly wiki notes / WWDC reflection template.
+
+**8. Wed Nov 11, 2026, about 10:52 AM ET.**
+
+- **Prompt:**
+> so bascialyl, is the wiki should hav eall weeks not jsut week 05 the title says week 05 and hten also add each weeks wiki response to each weeks submisison if that makes sense like each weeks page if u ahvent already ask claude to figure out the ones from week 01-04 i think they should already be there, dont add random questions if theyre not needed
+- **Produced:** Added missing `wiki.md` files (Weeks 02, 07–10) to the repo and a full class-wiki page draft; existing Week 01 and 03–06 notes were left as they were. Explained that `05` in `05‐Cathy-Doss` is her student wiki number, not Week 05.
+
+**9. Wed Nov 11, 2026, about 10:57 AM ET.**
+
+- **Prompt:**
+> my professor wants me to start logging my ai prompts, is there a way to grab those and add them to a section in the wiki?
+- **Produced:** This AI prompt log.
+
+### Notes
+
+- The Week 07 and Week 08 briefs say Cathy explicitly asked to use the Claude + Codex Connector and her cloud credits. Her exact wording of that first request was not in the transcript this log could read, so it is not quoted here.
+- Earlier weeks in the repo also used AI (for example [PR #1](https://github.com/cvd9683-gif/molab-2026-itp-cathy/pull/1) and a Claude session link on [PR #3](https://github.com/cvd9683-gif/molab-2026-itp-cathy/pull/3)). Those prompts are from before this molab chat started and are not reconstructed here.
