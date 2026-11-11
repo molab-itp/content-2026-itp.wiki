@@ -1,5 +1,113 @@
 This is my wiki page for this class!!
 
+## Week 01
+
+## Links
+
+**My playground:** [`Garden.playground`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week01/Garden.playground)
+- [garden page](<https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week01/Garden.playground/Pages/garden.xcplaygroundpage/Contents.swift>): my random plant emoji garden
+- [generative random page](<https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week01/Garden.playground/Pages/generative random.xcplaygroundpage/Contents.swift>): sample code copied from the class repo
+
+**Week02:** [`NYCSkyline.playground`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week02/NYCSkyline.playground): ascii New York skyline at night
+
+**Class repos I cloned:**
+- [01-Javascript-to-Swift](https://github.com/molab-itp/01-Javascript-to-Swift)
+- [01-Playground](https://github.com/molab-itp/01-Playground)
+
+**Course:** [content-2025-09](https://github.com/molab-itp/content-2025-09)
+
+## What programming languages have you used? How much?
+
+- **JavaScript / TypeScript** — a lot. Most of what I build is in JS/TS: React + Vite prototypes, my portfolio site, and creative-coding projects (hand tracking with MediaPipe, sound with Tone.js).
+- **HTML / CSS** — a lot. Single-page interactive sites and UI prototypes.
+- **Python** — some.
+- **Swift** — brand new as of this week (see [`Garden.playground`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week01/Garden.playground)).
+
+## What is your favorite mobile app and why?
+
+My favorite app is **Apple Notes**. It's not the flashiest app on my phone, but it's the one I open most often and rely on the most, and I think that says a lot about how well it's designed.
+
+What I appreciate most is how well structured it is without feeling rigid. Opening a new note is fast and there's barely anything in the way, so it's easy to get a thought down before I lose it. At the same time, there's enough organization underneath (folders, checklists, headings) that my notes don't turn into a mess, even though I add to them constantly. It feels simple on the surface but has a lot of depth when I need it.
+
+I also love that it syncs across my laptop and my phone. I can start a note on my phone while I'm out, then open it on my laptop later and keep working. Because of that it doesn't feel tied to one device. It's always there, wherever I am.
+
+The range of things I use it for is probably the best proof that it works. I use it for to-do lists, random ideas, things I notice during the day, and a lot of half-formed thoughts I want to come back to. One tool handles all of those without making me decide ahead of time what kind of thing I'm writing. As a designer, I find that kind of flexible, low-friction experience really inspiring, and it's something I'd like to bring into the apps I make.
+
+## Final project concept
+
+I don't have a set concept yet, and I'd like to keep exploring before I commit. There are two directions I keep coming back to.
+
+**A social app.** I'm interested in how apps shape the way people connect, share, and show up for each other. A lot of social platforms today are built around feeds and constant engagement, and I'm curious what a social experience could look like if it were designed around a more specific, intentional way of being together. I don't know yet what that would center on, but I'd like to find a small, focused interaction that feels meaningful rather than endless.
+
+**Making niche health information more accessible.** I've become really interested in the smaller, more overlooked corners of health, where good information exists but is hard to find, hard to understand, or scattered across sources that aren't built for everyday people. I'd like to explore how a mobile app could make that information clearer and more approachable, so people feel more informed and in control of their own health instead of overwhelmed by it.
+
+These two ideas might come together, for example as a health-focused experience with a social or community element. They might also stay separate. Either way, I'm open to letting the class, the tools, and what I learn about building for iOS shape where the project ends up.
+
+## Week 02
+
+## Links
+
+**My playground:** [`NYCSkyline.playground`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week02/NYCSkyline.playground), an ascii New York skyline at night ([README](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week02/README.md))
+
+**Class repo:** [02-Ascii-Play](https://github.com/molab-itp/02-Ascii-Play)
+
+## Progress
+
+- Built an ascii New York skyline at night, with stars, a crescent moon, and shooting stars, using the techniques from 02-Ascii-Play.
+- Each piece of art is a text file in `Resources` (`sky`, `empire`, `chrysler`, `tall`, `short`).
+- `load()` reads a file and splits it into lines, `combine()` glues two pieces side by side, line by line, and a for-loop glues all the buildings into one skyline.
+- Open it in Xcode and press **Cmd-Shift-Y** to see the output in the console.
+
+## Week 03
+
+## Links
+
+**My project:** [`MoodPrint`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week03/MoodPrint), a multi-view SwiftUI app that draws a 10print pattern based on your mood ([README](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week03/README.md))
+
+**Class repo:** [03-Canvas-Explore](https://github.com/molab-itp/03-Canvas-Explore)
+
+## Progress
+
+- Read through `CanvasAnimView.swift` in 03-Canvas-Explore to understand how 10print works in `Canvas`: each cell gets a diagonal line going one of two ways, chosen with `Bool.random()`.
+- Wanted the randomness to *mean* something, so a mood controls the rules: color palette, line thickness, and how likely a slash is to lean forward.
+- Built 3 views: a mood list, the pattern, and an about page, connected with `NavigationStack`.
+- Stored the pattern in an array of `Tile`s inside `@State`, so it only changes when I tap **Shuffle** (not every time the view redraws).
+
+## Questions
+
+- The class example uses global variables and `TimelineView` to add one slash at a time. What's the best way to animate the drawing without globals?
+- How would I save a pattern I like (as an image, or as a seed) to look at later?
+- Could each mood also have a sound, like a soft tone for Calm and a sharp click for Anxious, as each tile is drawn?
+
+## Week 04
+
+## Links
+
+**My project:** [`Breathe`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week04/Breathe), a two-page SwiftUI breathing guide that uses a timer and audio playback ([README](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week04/README.md))
+
+**Class repo:** [04-Audio-State-Demo](https://github.com/molab-itp/04-Audio-State-Demo)
+
+## Weekly summary
+
+- **Week 01:** [`Garden.playground`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week01/Garden.playground), a random emoji garden. First Swift code.
+- **Week 02:** [`NYCSkyline.playground`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week02/NYCSkyline.playground), an ascii New York skyline built by loading text files and combining them line by line.
+- **Week 03:** [`MoodPrint`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week03/MoodPrint), a multi-view SwiftUI 10print where your mood picks the colors, line thickness and slant.
+- **Week 04:** [`Breathe`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week04/Breathe), a breathing guide where time and sound lead you through each breath.
+
+## Progress
+
+- Read through `CountDownTimerView` and `PlayAudioView` in 04-Audio-State-Demo to learn `Timer.publish` and `AVAudioPlayer`.
+- Wanted sound to *guide* the user, not decorate. Each phase has its own tone: rising for in, falling for out, and a bell for hold. You can follow it with your eyes closed.
+- Stored each pattern as an array of `Phase`s (name, seconds, sound, circle size). The timer counts down, then moves to the next phase and wraps back around.
+- Animated the circle with `.animation(.easeInOut(duration: phase.seconds))`, so it takes the whole phase to grow or shrink.
+- Generated my own `.wav` tones with a short Python script instead of downloading clips.
+
+## Questions
+
+- `Timer.publish` ticks every second. Would `TimelineView` give a smoother countdown, and when should I use one or the other?
+- How do I keep the sound playing when the phone is on silent or the screen locks (`AVAudioSession`)?
+- Could the app listen to your actual breathing with the microphone instead of only guiding it?
+
 ## Week 05
 
 ## Links
@@ -39,3 +147,142 @@ This is my wiki page for this class!!
 - `PlayAudioView` uses `Bundle.main.path(...)!`, which crashes if a file is missing. What's a safer way to load sounds?
 - `@AppStorage` keys are just strings. If two views spell the key differently, they quietly stop sharing. Is there a safer pattern?
 - What's the difference between drawing with `UIGraphicsImageRenderer` (UIKit) and with SwiftUI's `Canvas` (Week03)?
+
+## Week 06
+
+## Links
+
+**My project:** [`MoodJournal`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week06/MoodJournal), a mood log with Router navigation that saves as JSON ([README](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week06/README.md))
+
+**Class repos:**
+- [06-Router](https://github.com/molab-itp/06-Router) (`@Observable` `PageModel` instead of `NavigationView`)
+- [06-ImageEditDemoJSON](https://github.com/molab-itp/06-ImageEditDemoJSON) (`SaveLoadJSON.swift`)
+
+## Weekly summary
+
+- **Week 01:** [`Garden.playground`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week01/Garden.playground), a random emoji garden. First Swift code.
+- **Week 02:** [`NYCSkyline.playground`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week02/NYCSkyline.playground), an ascii New York skyline from text files.
+- **Week 03:** [`MoodPrint`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week03/MoodPrint), a multi-view SwiftUI 10print where your mood picks the colors, line thickness and slant.
+- **Week 04:** [`Breathe`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week04/Breathe), a breathing guide that uses a timer and sound.
+- **Week 05:** [`BasicNav`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week05/BasicNav), the class demos behind one navigation list, plus a Check-in page saved with `@AppStorage`.
+- **Week 06:** [`MoodJournal`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week06/MoodJournal), MoodPrint's moods kept over time: Router navigation, and every entry saved to a JSON file.
+
+## Progress
+
+- Built a three-page app (Today, Journal, Pattern) where a `switch` on `pageModel.pageTag` replaces `NavigationView`.
+- The router isn't just for the bottom bar. Saving on Today sets `pageTag = .journal`, so the app moves you to where your entry appears.
+- Saved a whole list (`[Entry]`) to `journal.json` with the generic `saveJSON` / `loadJSON` from class. Last week's `@AppStorage` was only good for single small values.
+- Made dates save as ISO 8601 text, so the JSON file is readable when I open it in Terminal.
+
+## Problems
+
+- MoodPrint's `Mood` struct couldn't be saved, because `Color` isn't `Codable`. I rewrote it as an enum with a `String` raw value, and the emoji and color became computed properties.
+- On first launch there's no `journal.json`, so `loadJSON` throws. `Journal.init` catches that and starts empty, instead of crashing like the class version's `fatalError`.
+
+## Plans
+
+- Use `PatternView` to draw MoodPrint's 10print from the saved entries, so the pattern is made from your real week.
+- Add a soft sound per mood (like Breathe's tones) when you save.
+
+## Questions
+
+- Saving the whole file on every change is simple. When does it get too slow, and is that when SwiftData is worth it?
+- With the router, the system back-swipe gesture is gone. How do apps that use this pattern handle going "back"?
+
+## Week 07
+
+## Links
+
+**My project:** [`PhotoBooth`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week07/PhotoBooth), a one-screen SwiftUI photo booth: choose a photo and try three funny Core Image filters ([README](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week07/README.md))
+
+**Class repo:** [07-Instafilter](https://github.com/molab-itp/07-Instafilter) was a learning reference for PhotosUI and Core Image, not copied as an app.
+
+## Progress
+
+- `PhotosPicker` asks for one image; then a menu switches between Original, Comic, Pixelated, and Bulge. Original is the unfiltered (resized) preview; Bulge balloons the middle of the photo outward.
+- Each filter starts from the same upright preview, drawn with `UIGraphicsImageRenderer` at most 1200 pixels on the longest side, so effects don't pile up. Changing photos cancels the previous load so the latest selection wins.
+- Drafted with AI help (OpenAI Codex) and merged into `main` on Nov 6 ([PR #4](https://github.com/cvd9683-gif/molab-2026-itp-cathy/pull/4)).
+
+## Problems
+
+- The app was assembled without Xcode, so it has not been compiled, run in the simulator, or tested on a device yet.
+- The simulator Photos library starts empty, so the picker has nothing to show until you drag a photo into the simulator window.
+
+## Plans
+
+- Open `PhotoBooth/PhotoBooth.xcodeproj` on my Mac, press Cmd-R, and try a photo in the simulator and on my iPhone.
+
+## Week 08
+
+## Links
+
+**My project:** [`VideoBooth`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week08/VideoBooth), pick a short video and play it on a loop with funny Core Image effects ([README](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week08/README.md))
+
+**Class repos:**
+- [08-FilterTheWorld](https://github.com/molab-itp/08-FilterTheWorld) (Core Image filters; VideoBooth uses them on frames of a chosen clip instead of the live camera)
+- [08-CameraRecorder](https://github.com/molab-itp/08-CameraRecorder) (playback with `AVPlayer` / `VideoPlayer`; recording skipped to keep it simple)
+
+## Progress
+
+- Built a one-screen video booth, the moving-picture companion to PhotoBooth. `PhotosPicker` with `matching: .videos` picks a clip (no photo-library permission).
+- The clip plays on a loop, and an effect row switches between Original, Comic, Noir, Thermal, X-Ray, and Invert. An `AVVideoComposition` runs a `CIFilter` on every frame before it's shown, which is what makes the live effect switch work. It does not save or export a new file.
+- Drafted with AI help (Claude) and merged into `main` on Nov 6 ([PR #5](https://github.com/cvd9683-gif/molab-2026-itp-cathy/pull/5)).
+
+## Problems
+
+- Assembled without Xcode, so it has not been compiled, run in the simulator, or tested on a device yet.
+- The simulator Photos library starts empty, so you have to drag a `.mov`/`.mp4` onto the simulator window before there's a clip to pick. On a real iPhone, your own videos are already there.
+
+## Plans
+
+- Open `VideoBooth/VideoBooth.xcodeproj` on my Mac, press Cmd-R, and try a short clip in the simulator and on my iPhone.
+
+## Week 09
+
+## Links
+
+**Proposal draft:** [`proposal.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week09/proposal.md) (main idea: **Music Timeline**, plus other concepts)
+
+**Firebase Option 1:** [`MakeItSo`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week09/MakeItSo), a reminders list synced with Cloud Firestore ([README](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week09/README.md))
+
+**References:** Peter Friese's [MakeItSo tutorial](https://peterfriese.github.io/MakeItSo/tutorials/makeitso/) chapters 1–4; class copy [09-MakeItSo](https://github.com/molab-itp/09-MakeItSo).
+
+## Progress
+
+- First draft of my final project proposal, assembled from my idea list. The pick for now is **Music Timeline**: log the songs that defined each month of your life, scroll your own timeline, and see friends' timelines (likes and comments). Stretch ideas on the list include a shared café / library DJ room, a BeReal-style song of the day, playlist rooms, an adlib counter, and a sample-web of connections.
+- This continues a web prototype I started in Shared Minds ([`week-4-music-map`](https://github.com/cvd9683-gif/shared-minds/tree/main/week-4-music-map)).
+- Firebase Option 1: a simplified MakeItSo reminders app. Data lives in Cloud Firestore; a snapshot listener updates the list when anything changes, which is the multi-user part. Written with AI assistance.
+
+## Problems
+
+- No `GoogleService-Info.plist` is committed (it's gitignored on purpose). I still need to add my own Firebase config before the app will show data; without it, MakeItSo only shows a "not set up" message.
+- Assembled without Xcode, so MakeItSo has not been compiled, run, or connected to a Firebase project yet.
+
+## Plans
+
+- Finish the Week 10 proposal and week-by-week plan. Build the offline timeline first, then add Firestore sharing, so the app is still useful if Firebase setup takes time.
+
+## Questions
+
+- Should "friends" be a real friend list, or (simpler for class) everyone who shares into one lobby, like MoLobby?
+- Month only, or also custom "periods" (e.g. "summer 2023", "first semester")?
+- Is a shared playlist enough as a text/link list, or should it open in Apple Music?
+
+## Week 10
+
+## Links
+
+**Proposal + week-by-week plan:** [`README.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week10/README.md)
+
+Earlier draft with other ideas: [`Week09/proposal.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week09/proposal.md).
+
+## Progress
+
+- Writing the final **Music Timeline** proposal and a week-by-week plan. The app is for logging the songs that defined each month of your life: search for a song (free iTunes Search API, or type one in by hand), pick the month, add a short note, and scroll a timeline with album art (plus a year view). Tap a song to see your note and hear a 30-second preview.
+- Multi-user: anonymous Firebase sign-in and a display name, share your timeline to Cloud Firestore, a Friends list, likes and comments, and a **Same era** screen that shows what everyone was listening to in one month. The must-have core stays on the phone as JSON, so it works with no account.
+
+## Plans
+
+- Week 11: offline core (search, add/edit/delete, month + year views, preview, JSON save, sample songs).
+- Week 12: social layer (Firebase, share, Friends, likes/comments, Same era).
+- Week 13: polish and docs. Week 14: present.
