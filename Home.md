@@ -45,6 +45,7 @@ Welcome to the content-2026-itp wiki!
 - Alua -- [week 8](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-8). It's the FaceMesh.xcodeproj!
 - Iris -- [week 8](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week08/VideoLab)
 - Coco --[week 8](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/aa5345b079ab60f64e4b7ef8215f55488a8aa698/Video%20APP)
+- Christy --[week 8](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week08)
 
 ## Week 07 Homework
 
