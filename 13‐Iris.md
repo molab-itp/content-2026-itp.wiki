@@ -212,3 +212,11 @@ Some things I still need to explore are:
 - How much information should appear directly on the map without making it visually crowded
 - How to make the sticker design feel personal while still keeping the map readable
 - Whether the final version should remain a personal memory map or include a small multi-user feature
+
+## Feedback & Possible Extensions
+
+- Add multiple memories to the same place over time.
+- Include short ambient sound recordings.
+- Unlock some memories only when returning to the location.
+- Explore an anonymous shared emotional map.
+- Change sticker styles based on different moods.
