@@ -7,6 +7,7 @@ Welcome to the content-2026-itp wiki!
 **Week 10 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week09)
+- Jackie -- [week 10 Between Visits proposal](https://github.com/molab-itp/content-2026-itp/wiki/07‐Jackie#week-10--multi-user-experience-2) · [repo (private)](https://github.com/jackienamdesign/between-visits)
 
 ## Week 09 Homework
 

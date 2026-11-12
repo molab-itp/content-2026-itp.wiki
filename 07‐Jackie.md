@@ -688,3 +688,90 @@ Per the course AI policy: the floor concept and the questionnaire are mine. I us
 to read MoLobby and scaffold the changes, which are marked `Week09:` in the code so I can show
 what is the sample's and what is mine. Claude also drafted this page from my notes and my thesis
 documentation, and I `[placeholder: say what I reviewed and changed]`.
+
+---
+
+# Week 10 — Multi User Experience 2
+
+**Homework:** [between-visits](https://github.com/jackienamdesign/between-visits) (private repo: the professor is invited, ask me for access)
+
+## Final project proposal: Between Visits
+
+**Pitch:** A voice notes app that collects the questions you think of between doctor visits and gives them back to you, in your own words, when the appointment starts.
+
+People who see several doctors often forget the questions they had at home once they're in a short appointment. Between Visits lets you tap and say a question whenever it comes up. Gemini turns each note into a short question in your own words and files it under your next visit. Before the appointment you see your top three questions. In the room you go through them one at a time. Right after, you record a quick recap and get a list of next steps. The app marks words it isn't sure about and never adds advice.
+
+This is the phone side of my thesis. The thesis device (a small object you press and talk to) comes later. For the final, the phone mic stands in for it.
+
+**Who it's for:** an adult with a chronic illness who sees several specialists.
+
+**What changed since my Week 09 draft**
+
+- **The app is organized around the visit, not the recording.** A list of recordings is what Voice Memos already does. What matters is walking in with your questions ready and walking out knowing what's next
+- **Gemini through Firebase instead of on-device AI.** My thesis uses Google tools, and Firebase is what we used in Weeks 09 to 10. For the final, everything sent is mock data. Whether real notes go to the cloud or stay on the phone is still a thesis question
+- **The app starts from the class sample `06-Voice-Recorder`**, renamed to BetweenVisits
+
+**Core screens**
+
+1. **Next visit:** upcoming appointments with their question counts, and a big record button
+2. **Capture:** tap to talk. Shows saved, sending, then which visit it was added to. You can change the visit with one tap
+3. **Prep:** top three questions for a visit, which you can reorder. Each can play the original clip
+4. **In the room:** one question at a time in large type. Tap "Asked" to move on
+5. **Walk-out recap:** a 60 second recap in your own voice, turned into next steps. Questions you didn't get to carry over to the next visit
+
+**Rules I'm keeping from the thesis**
+
+- No advice and no diagnosis, only organizing what I said
+- Medication names, doses and dates stay exactly as said and are marked "confirm"
+- Words Gemini isn't sure about show as [?]
+- The fixed safety line stays: "If this feels like an emergency, please speak to a professional or someone nearby."
+- Mock scripts and classmates only, no real patient information. No recording of doctors
+
+**Week by week**
+
+| Week | Date | Goal | Test with 3 classmates |
+| :--- | :--- | :--- | :--- |
+| 11 | 11-12 | Data model, appointments, capture with status, first Gemini call returning structured notes. Paper wireframes, mock scripts | Paper prep slip vs. a raw list of notes in a 7 minute mock visit |
+| 12 | 11-19 | Sort notes into visits, Prep, In the room, walk-out recap and next steps | Role play: one patient, one doctor, 7 minute timer. Do the [?] marks help trust? |
+| 13 | 12-03 | Fixes from testing, onboarding, delete, accessibility pass, demo and backup video | First screen only: can someone new explain where their voice goes? |
+| 14 | 12-10 | Present | |
+
+**Out of scope for the final:** the thesis device, calendar sync, sharing, grouping notes by symptom, and chat with your notes.
+
+## Feedback
+
+Partner: `[fill in after pairing]`
+
+Questions I asked:
+
+1. Walk through the loop with me. Where would you stop using it?
+2. If the app marked words it wasn't sure about with [?], would you trust it more or less?
+3. Would you look for these notes by your next appointment or by date?
+
+What I heard: `[fill in]`
+
+## Progress
+
+- Repo set up from the class sample `06-Voice-Recorder`, renamed to BetweenVisits. It builds in the simulator
+- Picked the user, the scope and the week by week plan
+- Thesis research so far: talks with a doctor, a hospital innovation team and two faculty members, plus ESP32 prototypes (not part of this final)
+
+**Hours:** `[fill in]`
+
+## Problems
+
+- I haven't used Gemini through Firebase yet
+- Speech to text may get medical words wrong. I'll test 10 mock scripts with real drug names and count the errors
+- I can't test with real patients, so all testing is mock scripts and role play
+
+## Plans and questions
+
+- First Gemini call returning structured notes by the Nov 19 workshop
+- Full loop working on one mock persona by the Dec 3 workshop
+- Saving notes: a JSON file in Documents like Week 06, or something new? I'm starting with the Week 06 way
+- Is a private repo with the professor and one classmate added OK for the final?
+- Any advice on sending audio to Gemini with Firebase in Swift?
+
+## AI use
+
+Per the course AI policy: the concept, the user and the thesis research are mine. I used Claude Code as a design thinking partner to pressure test the scope, to set up the repo from the class sample, and to draft this page from my plan. `CLAUDE.md` in the repo lists what's new beyond class material so I can explain each part. I `[placeholder: say what I reviewed and changed]`.
