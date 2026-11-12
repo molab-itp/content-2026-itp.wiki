@@ -119,6 +119,9 @@ Main features:
 - A custom sticker or postcard for each memory
 - A detail view with the full photo, mood, note, location, and date
 - Local storage first, with Firebase as a possible extension
+![alt](
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/3afdcaae-e0cf-4f47-9c87-b510f39b8b6c" />
+)
 
 ## Work Plan
 
