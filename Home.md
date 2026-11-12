@@ -12,6 +12,7 @@ Welcome to the content-2026-itp wiki!
 - Tiffany -- [week 10 AI Job Application Assistant proposal](https://github.com/molab-itp/content-2026-itp/wiki/11%E2%80%90Ziyi-(Tiffany)#week-10) · [Week 10 folder](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%2010)
 - Kia -- [week 10 DishPeek AI progress](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-10) · [repo](https://github.com/Kiaaa-Bai/DishPeek)
 - Cathy -- [week 10 Date Dice proposal](https://github.com/molab-itp/content-2026-itp/wiki/05%E2%80%90Cathy-Doss#week-10) · [Week 10 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week10)
+- Christy — [Week10: Pocket Color Walk — Final Project Proposal](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week10)
 
 ## Week 09 Homework
 
