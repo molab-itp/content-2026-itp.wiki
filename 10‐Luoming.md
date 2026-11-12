@@ -40,3 +40,11 @@ For example, I might save a photo of translucent silicone and a classmate might 
 - Test the full flow with two people on separate phones. Have them save something privately, share an entry, and return to discover the same tunnel.
 - Refine the layouts, illustrated chambers, and tunnel reveal based on where people hesitate. Check that users can find the original entries and explain why the tunnel connects them.
 - Record the demo and update my Wiki with screenshots, feedback, and what changed during testing.
+
+### Peer Feedback from Chuan
+
+- **Make saving inspiration quick.** Chuan often saves references as they come across them. They found Pinterest cluttered, but valued how easily it surfaces related ideas. Burrow could make it just as easy to save something in the moment.
+- **Focus on creative work.** Chuan saw Burrow as a tool for people collecting references for creative projects. A concrete example of when someone would use it could make the concept easier to understand.
+- **Give the moment of inspiration a visual form.** Chuan described inspiration as a sudden spark and suggested an animation of the mole pulling a saved reference into its burrow.
+- **Explore a browser extension for desktop.** Chuan questioned whether a standalone mobile app was the best fit for collecting web references. They suggested saving directly from the browser and revisiting saved items on the phone.
+- **Support offline capture on mobile.** Chuan suggested letting people record an idea on their phone even when they don’t have an internet connection.
