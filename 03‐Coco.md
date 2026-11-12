@@ -52,7 +52,7 @@ This is still a prototype. The two events are hard-coded, selected photos are ke
 
 ## Sticker App
 
-Sticker is an iPhone prototype for turning an everyday object into a background-free sticker. My early [TOTO concept notes](https://app.notion.com/p/40f10f80b19c8098a873e668f95fe3a7) outlined the basic idea: camera → object recognition → cutout → editing → export. I wanted the final object to feel like a flat cutout, while keeping the scanning steps easy to understand.
+Sticker is an iPhone prototype for turning an everyday object into a background-free sticker.(https://app.notion.com/p/40f10f80b19c8098a873e668f95fe3a7) outlined the basic idea: camera → object recognition → cutout → editing → export. I wanted the final object to feel like a flat cutout, while keeping the scanning steps easy to understand.
 
 Design process
 
@@ -62,6 +62,8 @@ The first camera mockup felt too much like taking a regular photo. I revised it 
 2. **Scan / 02 — Adjust the area.** The view freezes and the user can drag the corners of the selection box to focus on the intended object.
 3. **Scan / 03 — Refine the cutout.** An orange overlay shows what the app thinks belongs to the sticker. Add and Erase brushes, brush size, and Undo let the user fix mistakes. I added this step after seeing that the automatic cutout was not always accurate.
 4. **Scan / 04 — Review.** A checkerboard preview makes the transparent background visible. The user can edit again, retake the scan, or save a PNG.
+<img width="852" height="443" alt="image" src="https://github.com/user-attachments/assets/529acec2-a188-45c2-8589-2b5eca7c10bb" />
+
 
 How the prototype works
 
