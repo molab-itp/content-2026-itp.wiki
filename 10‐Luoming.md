@@ -3,3 +3,40 @@ review
 - [Week 01](https://app.notion.com/p/Week-1-3e535e463116800e8048fcca64cc48f4?source=copy_link)
 - [Week 02](https://app.notion.com/p/Week-2-3e535e4631168014ba74c5b876c1a336?source=copy_link)
 - [Week 03]
+# Burrow — Mobile Final Project Proposal
+
+## Project Description
+
+I'm making an iPhone app for students and makers who collect little bits of inspiration before they know what to do with them. A photo of a material, a quick note, or a link to an interesting project can all go into Burrow. I want to explore what happens when those fragments are brought back together days later.
+
+The interface is an illustrated underground burrow. Users can switch between **My Burrow**, a private collection, and **Shared Burrow**, a collection for invited friends or classmates. In either space, users can take a photo or choose one from their library, write a short note, or paste a link. Users can choose where to save a new entry and explicitly share an existing private entry with the group.
+
+Each entry appears in a small chamber. After entries are saved, a backend can use AI to look for promising connections within the same space. The next time users open the app, they might discover a new tunnel between two chambers. Tapping it reveals the original entries, a possible idea, and one small experiment to try.
+
+For example, I might save a photo of translucent silicone and a classmate might save a sketch of a clock without hands. Once both entries are in our Shared Burrow, the app might suggest using a moving patch of light behind silicone to show the time. The first experiment could be moving an LED behind a small sample to see whether the light's position is easy to follow.
+
+## Week-by-Week Work Plan
+
+### Week 09 — Build My Burrow and collect feedback
+
+- Build a simple personal collection in SwiftUI. I’ll be able to take or select a photo, write a short note, and paste a link, then save and reopen those entries on my phone.
+- Sketch how adding an entry and browsing the collection should feel. Ask friends what they already collect and what would make it easier to save something quickly.
+- Exchange proposals with one classmate and give each other feedback. Use that feedback to revise the flow.
+
+### Week 10 — Build Shared Burrow
+
+- Connect two test users to one shared space. Use Firebase Authentication to identify users and Cloud Firestore to save and sync shared notes, links, and entry details.
+- Test adding entries from two phones. Use Cloud Storage for Firebase for shared photo uploads if billing is set up. Start the two-device test with notes and links.
+- Add a basic switcher between My Burrow and Shared Burrow. Check that private entries stay private when switching spaces and that both users can see entries intentionally shared with the group.
+
+### Week 11 — Design the burrow and build the first AI connection
+
+- Design the illustrated screens in Figma, including the space switcher, the add-entry flow, and the moment a new tunnel appears. Test whether people can tell which space they’re in and who can see what they save.
+- Connect a small backend to the AI API. Start with two entries and generate a possible idea, an explanation of the connection, and a small experiment. Save the result so it can appear the next time the user opens the app.
+- Build the tunnel detail screen in SwiftUI so users can open the idea and revisit the two original entries.
+
+### Week 12 — Test, refine, and document
+
+- Test the full flow with two people on separate phones. Have them save something privately, share an entry, and return to discover the same tunnel.
+- Refine the layouts, illustrated chambers, and tunnel reveal based on where people hesitate. Check that users can find the original entries and explain why the tunnel connects them.
+- Record the demo and update my Wiki with screenshots, feedback, and what changed during testing.
