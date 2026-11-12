@@ -262,3 +262,57 @@ whole app by hand would have cut it down to a much smaller prototype. With AI wr
 the code, I could test the real product idea (photo overlay, allergens, the shared
 order counts) and then learn the code by having it explained part by part. The
 part I'm still building is reading and changing this code on my own.
+
+## Week 10
+
+### DishPeek AI — progress on the final project
+
+[DishPeek repo](https://github.com/Kiaaa-Bai/DishPeek) (public)
+
+**How I track the project:** all final project work lives in the DishPeek repo,
+not in a week folder. The proposal is in Week 09 above, and I add one section
+here each week.
+
+**Progress:**
+- Tested the app on real menus. Reading, translating and the overlay on the
+  photo all worked, and the app is usable end to end.
+- Cleanup pass on the app: fixed the Swift 6 warnings, so the build now has
+  zero warnings. Removed helper code nothing was using.
+- Backend: menu reading and the "redraw the menu" feature now share one Gemini
+  client (through Vertex AI) instead of each setting up its own.
+
+**User research behind the proposal:** before building, I interviewed two people
+about ordering abroad (one in Korea, one in Egypt, both avoid seafood or shellfish).
+- My first idea was "an AI menu app you can trust." The interviews changed it to
+  "understand the menu and choose fast."
+- A translated dish name doesn't explain the dish. Both still didn't know what
+  they were ordering.
+- With the server waiting, people decide fast. One just pointed at the only
+  photo in the shop and regretted it.
+- Both wanted to know what other people order at this restaurant. That became
+  the shared order counts in Firebase (Week 09).
+- Neither asked the server to confirm allergens, so DishPeek gives them the
+  question to show.
+- The real competitor is ChatGPT, not other menu apps. Both used it.
+- One of them trusted Google Maps diner photos more than AI, because they show
+  this restaurant's dish, not a general one. So DishPeek shows where each photo
+  comes from.
+
+**Problems:**
+- Order counts still have no sign-in, so one person could tap Order many times
+  and inflate them.
+
+**Plans:**
+- Week 11: dish photos beyond Wikipedia; better split of dish names vs.
+  ingredients vs. prices
+- Week 12 (Thanksgiving): show the "#1 on DishPeek" counts clearly; test with
+  classmates ordering at the same place
+- Week 13: polish, TestFlight to classmates, record a demo video
+- Week 14 (Dec 10): final presentation
+
+**Questions:**
+- Is anonymous counting OK for a class project, or should I add sign-in
+  (like MoLobby) so each person counts once per visit?
+
+**AI use:** same as Week 09. This week's cleanup was done by Claude Code from my
+prompt, and I read through what it changed.

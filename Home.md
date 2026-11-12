@@ -10,6 +10,7 @@ Welcome to the content-2026-itp wiki!
 - Jackie -- [week 10 Between Visits proposal](https://github.com/molab-itp/content-2026-itp/wiki/07‐Jackie#week-10--multi-user-experience-2) · [repo (private)](https://github.com/jackienamdesign/between-visits)
 - Iris -- [week 10]([Final Project Proposal – Memory Map](https://github.com/molab-itp/content-2026-itp/wiki/13%E2%80%90Iris#final-project-proposal--memory-map))
 - Tiffany -- [week 10 AI Job Application Assistant proposal](https://github.com/molab-itp/content-2026-itp/wiki/11%E2%80%90Ziyi-(Tiffany)#week-10) · [Week 10 folder](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%2010)
+- Kia -- [week 10 DishPeek AI progress](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-10) · [repo](https://github.com/Kiaaa-Bai/DishPeek)
 
 ## Week 09 Homework
 
