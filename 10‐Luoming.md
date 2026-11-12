@@ -4,6 +4,8 @@ review
 - [Week 02](https://app.notion.com/p/Week-2-3e535e4631168014ba74c5b876c1a336?source=copy_link)
 - [Week 03]
 # Burrow — Mobile Final Project Proposal
+<img width="355" height="379" alt="image" src="https://github.com/user-attachments/assets/c7018e85-c3ca-4f23-976d-c3dfd28600d9" />
+
 
 ## Project Description
 
