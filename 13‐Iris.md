@@ -91,3 +91,124 @@ Still getting used to Swift syntax and Xcode Playground, especially ranges and f
 - Set up Cloud Firestore and tested adding and updating reminders.
 - Verified that reminders remained available after restarting the app.
 - Learned how `GoogleService-Info.plist` connects the iOS app to Firebase.
+
+# Final Project Proposal – Memory Map
+
+## Concept
+
+For my final project, I want to create a **Memory Map**, an iPhone app that allows users to record personal memories connected to specific places.
+
+When the user visits a place, they can take or choose a photo, select a mood, and write a short note about how they felt or what they experienced there. The app will combine these elements into a small digital sticker or postcard and pin it to that location on a map.
+
+Over time, the map will become a visual collection of places, emotions, and memories. Instead of only showing where the user has been, I want the map to show **how those places were experienced and remembered**.
+
+My main question is:
+
+**How can a map represent not only where we have been, but also how we felt and what we remember about those places?**
+
+## Why Mobile?
+
+I think this project makes sense as a mobile app because the phone is already with us when we move through different places.
+
+The project can use several mobile-specific features:
+
+- Location to identify where a memory was created
+- Camera or photo library to add an image
+- Touch interaction to create and explore memories
+- MapKit to connect memories to physical locations
+- Local or cloud storage to save memories over time
+
+The idea is to make recording a memory feel connected to the actual moment and place where it happened.
+
+## Main Features
+
+### 1. Memory Map
+The main screen will display a map with saved memories pinned to different locations.
+
+### 2. Add a Memory
+The user can create a new memory by adding:
+
+- A photo
+- A mood emoji
+- A short written note
+- Current location
+- Date
+
+### 3. Memory Sticker
+Each memory will be displayed as a small visual sticker or postcard.
+
+The sticker could include the photo, mood, and part of the written note. I want the memories to feel more personal and visual than normal map pins.
+
+### 4. Memory Detail
+Tapping a memory on the map will open a larger view showing the full photo, mood, note, location, and date.
+
+## Technical Approach
+
+I plan to build the project using SwiftUI and reuse concepts from previous class exercises.
+
+Possible frameworks and techniques include:
+
+- **SwiftUI** for the interface and navigation
+- **MapKit** for the map and memory pins
+- **CoreLocation** for the user's current location
+- **PhotosPicker** or camera access for adding photos
+- **JSON or Firebase** for saving memory data
+- SwiftUI views and overlays for creating the sticker-style visual design
+
+I want to first make the project work with basic local data before adding more complicated cloud or multi-user features.
+
+## Possible Future Development
+
+If the basic version works well, I am interested in exploring a shared or anonymous emotional map.
+
+For example, users could see the moods that different people have associated with the same location without seeing usernames or personal profiles.
+
+A place could gradually develop a collective emotional layer, such as:
+
+- 😊 Happy
+- 😌 Calm
+- 😵 Stressed
+- 🥲 Nostalgic
+
+However, this would be an additional feature after the personal Memory Map is working.
+
+## Week-by-Week Work Plan
+
+### Week 10
+- Finalize the project concept
+- Research MapKit and CoreLocation examples
+- Sketch the main user flow and interface
+- Create the initial Xcode project
+
+### Week 11
+- Build the basic map interface
+- Get the user's current location
+- Test adding simple pins to the map
+
+### Week 12
+- Add the memory creation flow
+- Add photo selection
+- Add mood selection and short notes
+- Connect a memory to a location
+
+### Week 13
+- Design the memory sticker / postcard view
+- Save and reload memories
+- Build the memory detail page
+- Test the full interaction flow
+
+### Week 14
+- Refine the UI and visual design
+- Fix bugs and edge cases
+- Test the app with multiple memories and locations
+- Prepare the final presentation and documentation
+
+## Questions / Challenges
+
+Some things I still need to explore are:
+
+- The best way to display custom memory stickers on a MapKit map
+- Whether to save images locally or use Firebase
+- How much information should appear directly on the map without making it visually crowded
+- How to make the sticker design feel personal while still keeping the map readable
+- Whether the final version should remain a personal memory map or include a small multi-user feature
