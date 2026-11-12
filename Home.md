@@ -11,6 +11,7 @@ Welcome to the content-2026-itp wiki!
 - Iris -- [week 10]([Final Project Proposal – Memory Map](https://github.com/molab-itp/content-2026-itp/wiki/13%E2%80%90Iris#final-project-proposal--memory-map))
 - Tiffany -- [week 10 AI Job Application Assistant proposal](https://github.com/molab-itp/content-2026-itp/wiki/11%E2%80%90Ziyi-(Tiffany)#week-10) · [Week 10 folder](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%2010)
 - Kia -- [week 10 DishPeek AI progress](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-10) · [repo](https://github.com/Kiaaa-Bai/DishPeek)
+- Cathy -- [week 10 Date Dice proposal](https://github.com/molab-itp/content-2026-itp/wiki/05%E2%80%90Cathy-Doss#week-10) · [Week 10 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week10)
 
 ## Week 09 Homework
 
@@ -28,6 +29,7 @@ Welcome to the content-2026-itp wiki!
 - Tiffany -- [week 9 Peer Help Lobby](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%209)
 - Coco --[week9](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/007c955cc5ef9a4d659a89b4c61ba1d32d8aec6b/09-MakeItSo-main)
 - Christy --[week9](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week09)
+- Cathy -- [week 9 Date Dice proposal](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week09)
 
 
 ## Week 08 Homework
@@ -48,6 +50,7 @@ Welcome to the content-2026-itp wiki!
 - Iris -- [week 8](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week08/VideoLab)
 - Coco --[week 8](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/aa5345b079ab60f64e4b7ef8215f55488a8aa698/Video%20APP)
 - Christy --[week 8](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week08)
+- Cathy -- [Week 8 VideoBooth](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week08/VideoBooth)
 
 ## Week 07 Homework
 
@@ -66,6 +69,7 @@ Welcome to the content-2026-itp wiki!
 - Coco -- [week 7](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/9aa4601ae62d4c8d7324aebeff290a91a49766db/Photo%20APP)
 - Jackie -- [week 7 TurnBack: photo of the spot](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Week07/TurnBack)
 - Christy -- [week 7](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week07)
+- Cathy -- [Week 7 PhotoBooth](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week07/PhotoBooth)
 
 ## Week 06 Homework
 
