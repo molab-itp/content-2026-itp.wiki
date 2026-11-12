@@ -1,5 +1,13 @@
 Welcome to the content-2026-itp wiki!
 
+## Week 11 Homework
+
+- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/11_proposal.md#homework-week11)
+
+**Week 11 Homework Links**
+
+- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week11)
+
 ## Week 10 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/10_multi.md#homework-week10)
@@ -9,7 +17,7 @@ Welcome to the content-2026-itp wiki!
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week09)
 - Jackie -- [week 10 Between Visits proposal](https://github.com/molab-itp/content-2026-itp/wiki/07‐Jackie#week-10--multi-user-experience-2) · [repo (private)](https://github.com/jackienamdesign/between-visits)
 - Iris -- [week 10]([Final Project Proposal – Memory Map](https://github.com/molab-itp/content-2026-itp/wiki/13%E2%80%90Iris#final-project-proposal--memory-map))
-- Tiffany -- [week 10 AI Job Application Assistant proposal](https://github.com/molab-itp/content-2026-itp/wiki/11%E2%80%90Ziyi-(Tiffany)#week-10) · [Week 10 folder](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%2010)
+- Tiffany -- [week 10 AI Job Application Assistant proposal](<https://github.com/molab-itp/content-2026-itp/wiki/11%E2%80%90Ziyi-(Tiffany)#week-10>) · [Week 10 folder](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/week%2010)
 - Kia -- [week 10 DishPeek AI progress](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-10) · [repo](https://github.com/Kiaaa-Bai/DishPeek)
 - Cathy -- [week 10 Date Dice proposal](https://github.com/molab-itp/content-2026-itp/wiki/05%E2%80%90Cathy-Doss#week-10) · [Week 10 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week10)
 - Christy — [Week10: Pocket Color Walk — Final Project Proposal](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week10)
@@ -31,7 +39,6 @@ Welcome to the content-2026-itp wiki!
 - Coco --[week9](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/007c955cc5ef9a4d659a89b4c61ba1d32d8aec6b/09-MakeItSo-main)
 - Christy --[week9](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week09)
 - Cathy -- [week 9 Date Dice proposal](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week09)
-
 
 ## Week 08 Homework
 
