@@ -96,127 +96,64 @@ Still getting used to Swift syntax and Xcode Playground, especially ranges and f
 
 ## Concept
 
-For my final project, I want to create a **Memory Map**, an iPhone app that allows users to record personal memories connected to specific places.
+For my final project, I want to create a **Memory Map**, an iPhone app that connects personal memories with specific places.
 
-When the user visits a place, they can take or choose a photo, select a mood, and write a short note about how they felt or what they experienced there. The app will combine these elements into a small digital sticker or postcard and pin it to that location on a map.
+When the user visits a place, they can take or choose a photo, select a mood, and write a short note. The app will turn these elements into a small digital sticker or postcard and pin it to that location on a map.
 
-Over time, the map will become a visual collection of places, emotions, and memories. Instead of only showing where the user has been, I want the map to show **how those places were experienced and remembered**.
+Over time, the map becomes a visual collection of places, emotions, and memories — showing not only **where the user has been, but how those places were experienced and remembered**.
 
-My main question is:
+I think this works well as a mobile project because the phone is already part of the experience of moving through a place. It can use location, photos, touch interaction, and eventually cloud storage to record a memory in the moment.
 
-**How can a map represent not only where we have been, but also how we felt and what we remember about those places?**
+## Main Experience
 
-## Why Mobile?
+The basic interaction would be:
 
-I think this project makes sense as a mobile app because the phone is already with us when we move through different places.
+**Visit a place → Add a photo → Choose a mood → Write a short note → Create a memory sticker → Pin it on the map**
 
-The project can use several mobile-specific features:
+Main features:
 
-- Location to identify where a memory was created
-- Camera or photo library to add an image
-- Touch interaction to create and explore memories
-- MapKit to connect memories to physical locations
-- Local or cloud storage to save memories over time
+- A map displaying saved memories
+- Current location using MapKit / CoreLocation
+- Photo selection or camera
+- Mood emoji and short note
+- A custom sticker or postcard for each memory
+- A detail view with the full photo, mood, note, location, and date
+- Local storage first, with Firebase as a possible extension
 
-The idea is to make recording a memory feel connected to the actual moment and place where it happened.
-
-## Main Features
-
-### 1. Memory Map
-The main screen will display a map with saved memories pinned to different locations.
-
-### 2. Add a Memory
-The user can create a new memory by adding:
-
-- A photo
-- A mood emoji
-- A short written note
-- Current location
-- Date
-
-### 3. Memory Sticker
-Each memory will be displayed as a small visual sticker or postcard.
-
-The sticker could include the photo, mood, and part of the written note. I want the memories to feel more personal and visual than normal map pins.
-
-### 4. Memory Detail
-Tapping a memory on the map will open a larger view showing the full photo, mood, note, location, and date.
-
-## Technical Approach
-
-I plan to build the project using SwiftUI and reuse concepts from previous class exercises.
-
-Possible frameworks and techniques include:
-
-- **SwiftUI** for the interface and navigation
-- **MapKit** for the map and memory pins
-- **CoreLocation** for the user's current location
-- **PhotosPicker** or camera access for adding photos
-- **JSON or Firebase** for saving memory data
-- SwiftUI views and overlays for creating the sticker-style visual design
-
-I want to first make the project work with basic local data before adding more complicated cloud or multi-user features.
-
-## Possible Future Development
-
-If the basic version works well, I am interested in exploring a shared or anonymous emotional map.
-
-For example, users could see the moods that different people have associated with the same location without seeing usernames or personal profiles.
-
-A place could gradually develop a collective emotional layer, such as:
-
-- 😊 Happy
-- 😌 Calm
-- 😵 Stressed
-- 🥲 Nostalgic
-
-However, this would be an additional feature after the personal Memory Map is working.
-
-## Week-by-Week Work Plan
+## Work Plan
 
 ### Week 10
-- Finalize the project concept
-- Research MapKit and CoreLocation examples
-- Sketch the main user flow and interface
+- Finalize the concept and user flow
+- Research MapKit and CoreLocation
 - Create the initial Xcode project
 
 ### Week 11
-- Build the basic map interface
-- Get the user's current location
-- Test adding simple pins to the map
+- Build the basic map
+- Get current location
+- Add and display simple memory pins
 
 ### Week 12
-- Add the memory creation flow
-- Add photo selection
-- Add mood selection and short notes
-- Connect a memory to a location
+- Add photo, mood, and note input
+- Connect each memory to a location
 
 ### Week 13
-- Design the memory sticker / postcard view
+- Design the memory sticker
 - Save and reload memories
-- Build the memory detail page
-- Test the full interaction flow
+- Build the memory detail view
 
 ### Week 14
-- Refine the UI and visual design
-- Fix bugs and edge cases
-- Test the app with multiple memories and locations
-- Prepare the final presentation and documentation
-
-## Questions / Challenges
-
-Some things I still need to explore are:
-
-- The best way to display custom memory stickers on a MapKit map
-- Whether to save images locally or use Firebase
-- How much information should appear directly on the map without making it visually crowded
-- How to make the sticker design feel personal while still keeping the map readable
-- Whether the final version should remain a personal memory map or include a small multi-user feature
+- Refine the UI
+- Test and fix bugs
+- Prepare final documentation and presentation
 
 ## Feedback & Possible Extensions
 
-- Add multiple memories to the same place over time.
-- Include short ambient sound recordings.
-- Unlock some memories only when returning to the location.
-- Explore an anonymous shared emotional map.
-- Change sticker styles based on different moods.
+After discussing the idea, I also started thinking about several possible extensions:
+
+- Add multiple memories to the same place over time
+- Include short ambient sound recordings
+- Unlock some memories only when returning to the location
+- Explore an anonymous shared emotional map
+- Change sticker styles based on different moods
+
+For the final project, I want to focus first on making the personal Memory Map work well before adding these extra features.
