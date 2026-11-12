@@ -255,7 +255,7 @@ These two ideas might come together, for example as a health-focused experience 
 
 ## Links
 
-**Proposal draft:** [`proposal.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week09/proposal.md) (main idea: **Music Timeline**, plus other concepts)
+**Proposal draft:** [`proposal.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week09/proposal.md) (main idea: **Date Dice**, plus other concepts)
 
 **Firebase Option 1:** [`MakeItSo`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week09/MakeItSo), a reminders list synced with Cloud Firestore ([README](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week09/README.md))
 
@@ -263,8 +263,7 @@ These two ideas might come together, for example as a health-focused experience 
 
 ## Progress
 
-- First draft of my final project proposal, assembled from my idea list. The pick for now is **Music Timeline**: log the songs that defined each month of your life, scroll your own timeline, and see friends' timelines (likes and comments). Stretch ideas on the list include a shared café / library DJ room, a BeReal-style song of the day, playlist rooms, an adlib counter, and a sample-web of connections.
-- This continues a web prototype I started in Shared Minds ([`week-4-music-map`](https://github.com/cvd9683-gif/shared-minds/tree/main/week-4-music-map)).
+- First draft of my final project proposal, assembled from my idea list. The pick for now is **Date Dice**: two people each roll dice on their own phone to plan a date *and* get a "go find" prompt, then each add a photo and a song (plus a short note), and it all builds a shared timeline of their dates. Music Timeline and my other ideas stay on the list.
 - Firebase Option 1: a simplified MakeItSo reminders app. Data lives in Cloud Firestore; a snapshot listener updates the list when anything changes, which is the multi-user part. Written with AI assistance.
 
 ## Problems
@@ -274,13 +273,11 @@ These two ideas might come together, for example as a health-focused experience 
 
 ## Plans
 
-- Finish the Week 10 proposal and week-by-week plan. Build the offline timeline first, then add Firestore sharing, so the app is still useful if Firebase setup takes time.
+- The Week 10 proposal and week-by-week plan are in [`Week10/README.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week10/README.md). Week 11 starts with designs in Figma, then the offline dice and a local timeline. Week 12 adds the Firebase room and the shared photos and songs.
 
 ## Questions
 
-- Should "friends" be a real friend list, or (simpler for class) everyone who shares into one lobby, like MoLobby?
-- Month only, or also custom "periods" (e.g. "summer 2023", "first semester")?
-- Is a shared playlist enough as a text/link list, or should it open in Apple Music?
+- Is this for couples only, or for friends too?
 
 ## AI prompts
 
@@ -299,14 +296,14 @@ Earlier draft with other ideas: [`Week09/proposal.md`](https://github.com/cvd968
 
 ## Progress
 
-- Writing the final **Music Timeline** proposal and a week-by-week plan. The app is for logging the songs that defined each month of your life: search for a song (free iTunes Search API, or type one in by hand), pick the month, add a short note, and scroll a timeline with album art (plus a year view). Tap a song to see your note and hear a 30-second preview.
-- Multi-user: anonymous Firebase sign-in and a display name, share your timeline to Cloud Firestore, a Friends list, likes and comments, and a **Same era** screen that shows what everyone was listening to in one month. The must-have core stays on the phone as JSON, so it works with no account.
+- Writing the final **Date Dice** proposal and a week-by-week plan. Two people each roll dice on their own phone to plan a date *and* get a "go find" prompt (like a color walk), then each add a photo, a song, and a short note. Those collect into a shared timeline of their dates.
+- Multi-user: a shared Firebase room, rolls sync on both phones, and both people add photos and songs to the shared timeline. The must-have core stays on the phone as JSON, so it works with no account.
 
 ## Plans
 
-- Week 11: offline core (search, add/edit/delete, month + year views, preview, JSON save, sample songs).
-- Week 12: social layer (Firebase, share, Friends, likes/comments, Same era).
-- Week 13: polish and docs. Week 14: present.
+- Week 11: start in Figma (dice screen, roll result, add photo/song, timeline), then build the offline core from those designs (dice + local timeline).
+- Week 12: Firebase room sync and shared photos and songs.
+- Week 13: polish and docs. Week 14: present on Dec 10.
 
 ## AI prompts
 
@@ -315,6 +312,10 @@ Earlier draft with other ideas: [`Week09/proposal.md`](https://github.com/cvd968
 - **Prompt:** Same as Week 09 — the Week 10 part was a final project proposal and week-by-week plan for Music Timeline. Course spec: [Week 10 homework](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/10_multi.md#homework-week10). No separate brief file was found; the same wording is in the repo [`AI-PROMPTS.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/AI-PROMPTS.md).
 - **Produced:** [`Week10/README.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week10/README.md), committed 9:54 AM ET.
 
+**2. Wednesday, Nov 11, 2026, about 10:21 PM ET.** Tool: **molab assistant**.
+
+- **Prompt:** "For the project, can we just call it Date Dice? and then I think at one point he asked for a week by week plan, so obviously week 10 is like the proposal and plan. Week 11. Would be all that. I think at some point I want to say like start at Figma and like we can explain that. Basically I realize for aesthetics, vibe coding is easier when you design first and then push that to the agent to code. So that's probably like around the timeline. For all of that and stuff, but yeah, just add a Figma section and yeah. And then I guess like, because it's week 11, we can just do that assignment after. But once you make those edits, just push it and yeah, so that way it's submitted."
+- **Produced:** Date Dice proposal + plan.
 
 ## AI prompt log — course planning
 
