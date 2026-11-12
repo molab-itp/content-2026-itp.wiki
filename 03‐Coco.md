@@ -52,7 +52,8 @@ This is still a prototype. The two events are hard-coded, selected photos are ke
 
 ## Sticker App
 
-Sticker is an iPhone prototype for turning an everyday object into a background-free sticker.(https://app.notion.com/p/40f10f80b19c8098a873e668f95fe3a7) outlined the basic idea: camera → object recognition → cutout → editing → export. I wanted the final object to feel like a flat cutout, while keeping the scanning steps easy to understand.
+Sticker is an iPhone prototype for turning an everyday object into a background-free sticker.
+outlined the basic idea: camera → object recognition → cutout → editing → export. I wanted the final object to feel like a flat cutout, while keeping the scanning steps easy to understand.
 
 Design process
 
