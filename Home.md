@@ -4,9 +4,11 @@ Welcome to the content-2026-itp wiki!
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/11_proposal.md#homework-week11)
 **Week 11 Homework Links**
--Olivia-[Final Project Update](https://github.com/OliviaQiu779/molab-olivia-live-activity)
+
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week11)
+
+- Olivia-[Final Project Update](https://github.com/OliviaQiu779/molab-olivia-live-activity)
 
 ## Week 10 Homework
 
