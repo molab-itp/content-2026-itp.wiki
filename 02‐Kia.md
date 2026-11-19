@@ -316,3 +316,36 @@ about ordering abroad (one in Korea, one in Egypt, both avoid seafood or shellfi
 
 **AI use:** same as Week 09. This week's cleanup was done by Claude Code from my
 prompt, and I read through what it changed.
+
+## Week 11
+
+### DishPeek AI — final project progress
+
+[DishPeek repo](https://github.com/Kiaaa-Bai/DishPeek) (public)
+
+**How I track the project:** same as Week 10. All final project work lives in
+the DishPeek repo; I add one section here each week.
+
+**Progress:**
+- No new code this week. I went back over the problems from a full tap-through
+  of the app on the Simulator and re-planned the remaining weeks around them.
+
+**Problems:** (from a full tap-through of the app on the Simulator)
+- Dish photos: some dishes share the same photo, some have none. Wikipedia
+  doesn't cover many local dishes.
+- Shellfish flags are inconsistent: one squid dish is flagged, a clam noodle
+  soup is not. This matters most, because the app promises to warn people.
+- The order card shows the raw menu price ("떡국 7.0") instead of "₩7,000".
+- "Point at this line on their menu" only lists the first dish of the order.
+- In the photo view, prices and long names are cut off at the right edge.
+- Order counts still have no sign-in, so one person could inflate them.
+
+**Plans:**
+- Week 12: fix the shellfish flags and the price format; find a second photo
+  source beyond Wikipedia; test with classmates ordering at the same place
+- Week 13: polish, TestFlight to classmates, record a demo video
+- Week 14 (Dec 10): final presentation
+
+**Questions:**
+- Is anonymous counting OK for a class project, or should I add sign-in
+  (like MoLobby) so each person counts once per visit?

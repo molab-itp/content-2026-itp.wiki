@@ -10,6 +10,7 @@ Welcome to the content-2026-itp wiki!
 
 - Olivia-[Final Project Update](https://github.com/OliviaQiu779/molab-olivia-live-activity)
 - Iris -- [Final Project Update](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week10/MemoryMap)
+- Kia -- [week 11 DishPeek AI progress](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-11) · [repo](https://github.com/Kiaaa-Bai/DishPeek)
 
 ## Week 10 Homework
 
