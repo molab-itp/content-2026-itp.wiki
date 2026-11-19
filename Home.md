@@ -11,6 +11,7 @@ Welcome to the content-2026-itp wiki!
 - Olivia-[Final Project Update](https://github.com/OliviaQiu779/molab-olivia-live-activity)
 - Iris -- [Final Project Update](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week10/MemoryMap)
 - Kia -- [week 11 DishPeek AI progress](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-11) · [repo](https://github.com/Kiaaa-Bai/DishPeek)
+- Alua -- [week 11 update](https://github.com/molab-itp/content-2026-itp/wiki/01%E2%80%90Alua)
 
 ## Week 10 Homework
 
@@ -25,7 +26,7 @@ Welcome to the content-2026-itp wiki!
 - Kia -- [week 10 DishPeek AI progress](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-10) · [repo](https://github.com/Kiaaa-Bai/DishPeek)
 - Cathy -- [week 10 Date Dice proposal](https://github.com/molab-itp/content-2026-itp/wiki/05%E2%80%90Cathy-Doss#week-10) · [Week 10 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week10)
 - Christy — [Week10: Pocket Color Walk — Final Project Proposal](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week10)
-
+- Alua -- [week 10 update] (https://github.com/molab-itp/content-2026-itp/wiki/01%E2%80%90Alua)
 ## Week 09 Homework
 
 - [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/09_multi.md#homework-week09)
@@ -43,6 +44,7 @@ Welcome to the content-2026-itp wiki!
 - Coco --[week9](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/007c955cc5ef9a4d659a89b4c61ba1d32d8aec6b/09-MakeItSo-main)
 - Christy --[week9](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week09)
 - Cathy -- [week 9 Date Dice proposal](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week09)
+- Alua -- [week 9 update](https://github.com/molab-itp/content-2026-itp/wiki/01%E2%80%90Alua)
 
 ## Week 08 Homework
 
