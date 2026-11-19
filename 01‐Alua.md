@@ -39,4 +39,16 @@ Week 7 homework:
 Week 8 homework:
 * This week I adjusted the Facemesh example from week 7. First I looked through how the analysis variable string works and made a similar variable that would show emojis from an array. I looked through the ARFaceAnchor.BlendShapeLocation preset expressions and added emojis that would match those expressions. Then I added the emojis in a ZStack so that they would appear on top.
 * [link to my blog(click on week 7)](https://aluablogitp.cargo.site/molab-1)
-* [link to week 5 github repo](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-8)
+* [link to week 8 github repo](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/week-8)
+
+Week 9 homework:
+* This week I am following the Firebase Make it so tutorial. It's taking me longer than the expected time because I am trying to understand everything and one thing that's been helping me is even though I am following the tutorial, I change small parts like the variable names, so that I can understand the purpose of each code line better. I haven't pushed the project to github yet.
+* [link to my blog(click on week 9)](https://aluablogitp.cargo.site/molab-1)
+
+Week 10 homework:
+* For my final, I want to make a simple period tracker app. I don’t like any of the ones that are out there because they have so many additives that I don’t find useful. 
+Here is my plan: For now, I want to focus on building the home page and 2 views for it: Calendar view and list view. The calendar view will be default, and I have some UI sketches that I made in my blog.
+* [link to my blog(click on week 10)](https://aluablogitp.cargo.site/molab-1)
+
+Week 11 homework:
+* This week I am continuing following the Firebase Make it so tutorial. I find it useful to follow this tutorial as I am building the structure for my app.
