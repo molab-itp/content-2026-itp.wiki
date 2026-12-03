@@ -19,6 +19,7 @@ Welcome to the content-2026-itp wiki!
 - Iris -- [Final Project Update](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week10/MemoryMap)
 - Kia -- [week 11 DishPeek AI progress](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-11) · [repo](https://github.com/Kiaaa-Bai/DishPeek)
 - Alua -- [week 11 update](https://github.com/molab-itp/content-2026-itp/wiki/01%E2%80%90Alua)
+- Coco --[week 11](https://github.com/CocoDai9/Sticker.git)
 
 ## Week 10 Homework
 
