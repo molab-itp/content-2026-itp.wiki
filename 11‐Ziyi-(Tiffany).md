@@ -322,3 +322,37 @@ This project builds on my earlier [Job Application Automation Proposal](https://
 - **Between Weeks 12 and 13:** Connect Gmail and add task reminders.
 - **Week 13:** Add the experience library and interview answers, then test the app.
 - **Week 14:** Fix bugs and prepare the final presentation.
+
+## Weeks 11–13: Final Project Build
+
+- Project: [AI Job Application Assistant](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/Final%20Project)
+- Proposal and design: [Final Project Proposal](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/week%2010/Final_Project_Proposal.md), [Design Language Spec](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/week%2010/Design_Language_Spec.md)
+
+### Progress
+
+The SwiftUI app now covers the Week 13 scope of the proposal. ***SwiftData*** stores applications, tasks, updates, experience entries, interview questions, and mail accounts on the phone.
+
+- **Home:** urgent tasks appear above progress rings for replies, tasks, and interviews, followed by the next interview and recent updates.
+- **Applications:** a searchable list, a detail timeline, and manual add and edit forms. Tasks keep Acknowledged and Completed as separate states.
+- **Reminders:** ***UserNotifications*** schedules a reminder one day before a deadline, and tapping it opens the task.
+- **Experience library:** entries can be typed, spoken with the ***Speech*** framework, or imported from PDF, TXT, or Markdown. Each project shows how many of its four parts (background, role, actions, result) are filled in.
+- **Interview prep:** answer drafts use the most relevant library entries and the job description, and show which entries they used.
+- **Mock interview:** practice questions come from the library. Answers can be typed or spoken, then checked with feedback, compared with a suggested answer, and saved to an application's prep.
+- **163 Mail:** the app connects to ***imap.163.com*** over TLS with a client authorization code stored in the Keychain. It reads the inbox without changing it, decodes Chinese (GBK) messages, and turns job emails into application updates and tasks.
+
+### Problems
+
+163 Mail refuses mailbox access with "Unsafe Login" unless the client sends the IMAP ***ID*** command after logging in. I changed the proposal's server-based plan to read 163 Mail directly on the phone, so new mail is checked only when the app opens or refreshes.
+
+AI is not connected yet. Email analysis, practice questions, and answer drafts use rule-based offline versions behind Swift protocols, so an AI API can replace them later. Gmail still needs an OAuth client ID.
+
+The iOS target builds successfully. Tests confirmed Chinese MIME decoding and that 163 rejects an invalid authorization code. Reading a real inbox with a valid code still needs to be checked.
+
+### Plans
+
+Week 14: test 163 Mail with my own inbox, connect an AI API for email analysis and answer drafts, fix bugs, and prepare the final presentation.
+
+### Questions
+
+- How often will newsletters or job alerts be mistaken for application updates?
+- Without a server, where should the AI API key be kept safely?
