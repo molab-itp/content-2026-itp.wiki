@@ -58,7 +58,7 @@ For example, I might save a photo of translucent silicone and a classmate might 
 - Sketch three main screens: the Christmas box grid, the photo reveal screen, and the photo upload screen.
 - Connect Firebase to the SwiftUI project and set up Firebase Authentication for two test users.
 - Plan the Cloud Firestore structure for shared boxes, members, captions, and photo references. Set up Cloud Storage for photo uploads.
-<img width="425" height="489" alt="image" src="https://github.com/user-attachments/assets/af091927-3105-43b5-9aa0-041f9d2e2db5" />
+<img width="414" height="509" alt="image" src="https://github.com/user-attachments/assets/1c3b4963-dd02-439b-9284-464898a7e42b" />
 
 
 ## Week 11 — Build Photo Sharing and the Memory Reveal
