@@ -317,6 +317,84 @@ Earlier draft with other ideas: [`Week09/proposal.md`](https://github.com/cvd968
 - **Prompt:** "For the project, can we just call it Date Dice? and then I think at one point he asked for a week by week plan, so obviously week 10 is like the proposal and plan. Week 11. Would be all that. I think at some point I want to say like start at Figma and like we can explain that. Basically I realize for aesthetics, vibe coding is easier when you design first and then push that to the agent to code. So that's probably like around the timeline. For all of that and stuff, but yeah, just add a Figma section and yeah. And then I guess like, because it's week 11, we can just do that assignment after. But once you make those edits, just push it and yeah, so that way it's submitted."
 - **Produced:** Date Dice proposal + plan.
 
+## Week 11
+
+## Links
+
+**How I track the project:** all iPhone code lives in [creative-tools / ai-companion/phone](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone) on the branch `claude/vibrant-pasteur-hbap0m`. The default `main` branch does not contain `ai-companion/` yet, so links target that branch.
+
+**This week's write-up:** [`README.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week11/README.md)
+
+**Scope:** [`SCOPE.md`](https://github.com/cvd9683-gif/creative-tools/blob/claude/vibrant-pasteur-hbap0m/ai-companion/SCOPE.md)
+
+Homework: [Week 11](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/11_proposal.md#homework-week11).
+
+## Progress
+
+- I'm changing the final project. Weeks 09 and 10 stay as the **Date Dice** proposal, but the app I'm building now is **Derby for iPhone**, a view-only SwiftUI companion to Derby for Mac. I'm making Derby for two classes: Web Tools for Creative Work (Mac app, Tuesday, Dec 8) and MoLab (iPhone app, Thursday, Dec 10), so it stays one product.
+- I'll track the work in the Derby repo on the branch above, and keep thin week folders in this MoLab repo that link to it.
+- This write-up is a catch-up, written Thursday, Dec 3, 2026. Week 11 was due Nov 12 and was not turned in then.
+
+## Problems
+
+- One project for two classes, and this class wants a clear week-by-week record. The code stays in one repo so the two classes don't get two copies that drift apart.
+- The iPhone app was not started in Week 11. The first SwiftUI mockup was committed on Dec 3; that's in [Week 12](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week12).
+
+## Plans
+
+- Week 12: first SwiftUI mockup (tracks, one track, receipt) with made-up data, plus an interactive presentation demo of the flow. See [`Week12`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week12).
+- Week 13: pairing, relay, and ntfy buzz in the Swift app (planned for Dec 8–9, after the Mac final), plus docs and presentation prep for Dec 10.
+
+## AI prompts
+
+**1. Thursday, Dec 3, 2026.** Tool: **molab assistant**.
+
+- **Prompt:**
+> basically for this class were dropping date dice and doing derby as an app instead here is the link https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone but for this class specifically how shoudl we strucutre it to redo the assignemnts for each week since what weve missed (the last week we turned in shouldve been week 12) can u help me catch yp and start with week 12's repo. i find this complicated bc im working on this project for 2 classes and this class has a realyl clear way of doing assignment by week so wahts the most smooth way to do this posisbke. also do u know the context of switching to derby mobile app if not catch up with @Finals PM (agent id: 1bda3753-a2c8-47a2-91d7-0c67796c77a7) to get the context and @Claude + Codex Connector (agent id: e0f5bfb7-ad42-4bd2-b932-c7de2dcfda4a) can ask my claude agents who are working on the project to tell u about progess and things liek that and functionality and how the app on phone will work rather than desktop
+- **Produced:** A plan to keep Weeks 09–10 as Date Dice, track the iPhone app in the Derby repo (branch path above), and catch up Weeks 11 and 12 with thin folders in the MoLab repo. This Week 11 write-up is the pivot and plan; Week 12 is the mockup and presentation demo.
+
+**2. Thursday, Dec 3, 2026.** Cathy approved catching up both Week 11 and Week 12 together and pushing them.
+
+- **Produced:** [Week 11 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week11), plus [Week 12](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week12).
+
+## Week 12
+
+## Links
+
+**Interactive presentation demo:** [`demo/index.html`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week12/demo/index.html) (open the file in a browser) · [online preview](https://htmlpreview.github.io/?https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week12/demo/index.html)
+
+**Native SwiftUI mockup:** [creative-tools / ai-companion/phone](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone) on branch `claude/vibrant-pasteur-hbap0m`, commit [ce30d72](https://github.com/cvd9683-gif/creative-tools/commit/ce30d72). The default `main` branch does not contain `ai-companion/` yet.
+
+**This week's write-up:** [`README.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week12/README.md)
+
+Homework: [Week 12](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/12_workshop.md#homework-week12).
+
+## Progress
+
+- First SwiftUI mockup of **Derby for iPhone**, committed Thursday, Dec 3, 2026, 1:42 PM ET ([ce30d72](https://github.com/cvd9683-gif/creative-tools/commit/ce30d72)): three screens (Tracks, one track, receipt), made-up "gig poster" sample data, view-only. The horse drawing and fonts match the Mac app. Screenshots are in [`screenshots/`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week12/screenshots).
+- An interactive web demo for presenting this week in class: [`demo/index.html`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week12/demo/index.html) · [online preview](https://htmlpreview.github.io/?https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week12/demo/index.html). It walks through the same screens and lets me show pairing, a simulated ntfy "Your turn" buzz, track states, and hidden chat names. Those last pieces are not built in the Swift app yet.
+- This write-up is a catch-up, written Thursday, Dec 3, 2026. Week 12 was due Nov 19 and was not turned in then. The mockup itself was also committed on Dec 3, not in November.
+
+## Problems
+
+- The SwiftUI mockup still uses hardcoded sample data. It is not paired to a Mac, and there is no live relay or ntfy buzz yet.
+- This write-up was assembled without building the Xcode project here.
+- The app still needs to be testable by another person by Dec 10 (Week 13 homework).
+
+## Plans
+
+- Week 13 / Dec 8–9, after the Mac final: pairing, the relay, and the ntfy buzz in the Swift app, plus docs and presentation prep for Dec 10.
+
+## AI prompts
+
+**1. Thursday, Dec 3, 2026.** Tool: **molab assistant**. Same request as Week 11 — drop Date Dice, use Derby as the MoLab final, and catch up the missed weekly assignments (the last week turned in should have been Week 12), starting with Week 12's repo. Full text is in [Week 11](#week-11) and the repo [`AI-PROMPTS.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/AI-PROMPTS.md).
+
+- **Produced:** The [Week 12 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week12) (SwiftUI mockup write-up, screenshots, and links to the phone repo).
+
+**2. Thursday, Dec 3, 2026.** Cathy approved catching up both Week 11 and Week 12 together and pushing them. She also asked for an interactable presentation demo of how Derby for iPhone works, for presenting Week 12 in class.
+
+- **Produced:** [`demo/index.html`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week12/demo/index.html), plus the Week 11 and Week 12 catch-up folders.
+
 ## AI prompt log — course planning
 
 Cathy's own messages in this molab bot chat (verbatim). Tool for all of these: **molab assistant**. The full log, including the Week 07 and Week 08 coding briefs, is in the repo: [`AI-PROMPTS.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/AI-PROMPTS.md).
