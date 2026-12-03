@@ -21,6 +21,8 @@ Welcome to the content-2026-itp wiki!
 
 - Cathy -- [week 12 Derby for iPhone mockup](https://github.com/molab-itp/content-2026-itp/wiki/05%E2%80%90Cathy-Doss#week-12) · [Week 12 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week12) · [Derby.xcodeproj](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone/Derby.xcodeproj)
 
+- Coco --[week 12](https://github.com/CocoDai9/Sticker.git)
+
 
 ## Week 11 Homework
 
