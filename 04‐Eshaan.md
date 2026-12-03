@@ -1,6 +1,264 @@
+# Week 13
+
+Finals Workshop: Working on Recapping Swift and gaining an understanding of the Apple ecosystem. Picking which part next to study about Swift. 
+
+# Week 12
+
+
+
+
+# Week 11 
+
+
+
+
+# Week 10 
+
+
+
+
+# Week 9
+
+
+
+
+# Week 8
+
+Memory Problems!! How to manage Xcode on a laptop with limited memory along with so many other needs. 
+
+
+
+# Week 7
+
+## Camera Filters 
+import SwiftUI
+import AVFoundation
+import Combine
+
+@main struct CameraApp: App {
+    var body: some Scene {
+        WindowGroup
+        {
+            ContentView()
+        }
+    }
+}
+//NSObject ‚ Provides compatibility with Apple's Objective-C-based APIs.
+//ObservableObject ‚ Allows SwiftUI views to observe changes.
+//AVCaptureVideoDataOutputSampleBufferDelegate Receives video frames from the camera as they are captured.
+
+class Camera: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBufferDelegate {
+    @Published var image: UIImage?
+    // the latest filtered frame
+    var filterName = "Original"
+    // which filter is selected
+    let session = AVCaptureSession()
+    let context = CIContext() //converts core image data to displayable image
+    
+/*This code attempts to find the device's front-facing wide-angle camera and create an input from it.
+    - init() runs when the Camera object is created.
+    - super.init() initializes the superclass.
+    - guard let checks that the camera and input can be obtained.
+    - try? attempts to create the input but returns nil instead of throwing an error if it fails.
+    - return stops initialization if either resource is unavailable.*/
+    
+    override init() {
+        super.init()
+        guard let device = AVCaptureDevice.default(.builtInWideAngleCamera, for: .video, position: .front),
+              let input = try? AVCaptureDeviceInput(device: device) else { return }
+    /*Here's what each line does:
+     1. session.addInput(input) connects the camera to the capture session.
+     2. AVCaptureVideoDataOutput() creates an output that delivers video frames.
+     3. setSampleBufferDelegate tells the output to call this Camera object whenever a frame is available.
+     4. session.addOutput(output) connects the video output to the session.
+     The queue named "camera" processes the frame callbacks on a dedicated background queue.*/
+        session.addInput(input)
+        let output = AVCaptureVideoDataOutput()
+        output.setSampleBufferDelegate(self, queue: DispatchQueue(label: "camera"))
+        session.addOutput(output)
+        output.connection(with: .video)?.videoRotationAngle = 90   // portrait
+        DispatchQueue.global().async { self.session.startRunning() }
+    }
+
+    // Called for every camera frame
+    /*- CMSampleBuffer contains the captured video sample.
+     - CMSampleBufferGetImageBuffer extracts its pixel buffer.
+     - CIImage represents the image in Core Image format.
+     - ci.extent records the image's dimensions and coordinate bounds.*/
+    func captureOutput(_ output: AVCaptureOutput, didOutput sampleBuffer: CMSampleBuffer, from connection: AVCaptureConnection) {
+        guard let buffer = CMSampleBufferGetImageBuffer(sampleBuffer) else { return }
+        var ci = CIImage(cvPixelBuffer: buffer)
+        let size = ci.extent
+        //add selected filter
+        if filterName == "Sepia" { ci = ci.applyingFilter("CISepiaTone") }
+        if filterName == "Noir" { ci = ci.applyingFilter("CIPhotoEffectNoir") }
+        if filterName == "Pixellate" { ci = ci.applyingFilter("CIPixellate", parameters: ["inputScale": 20]) }
+        //converts processed frame
+        guard let cg = context.createCGImage(ci, from: size) else { return }
+        DispatchQueue.main.async { self.image = UIImage(cgImage: cg) }
+    }
+}
+
+struct ContentView: View {
+    @StateObject var camera = Camera()
+    var body: some View {
+        ZStack(alignment: .bottom) {
+            if let image = camera.image {
+                Image(uiImage: image).resizable().scaledToFit()
+            }
+            HStack {
+                ForEach(["Original", "Sepia", "Noir", "Pixellate"], id: \.self) { name in
+                    Button(name) { camera.filterName = name }.buttonStyle(.borderedProminent)
+                }
+            }
+        }
+    }
+}
+#Preview { ContentView() }
+
+
+
+
+
+# Week 6
+
+Setting up the biggest goal for me, to build a local app that is also a dream journal app. 
+<img width="402" height="711" alt="Screenshot 2026-12-03 at 2 18 41 PM" src="https://github.com/user-attachments/assets/578a230e-097f-465c-8697-972d839b16a1" />
+<img width="357" height="666" alt="Screenshot 2026-12-03 at 2 18 57 PM" src="https://github.com/user-attachments/assets/92390b37-bc91-4598-a4cd-e1c5636d351a" />
+<img width="363" height="612" alt="Screenshot 2026-12-03 at 2 19 13 PM" src="https://github.com/user-attachments/assets/daf9f5b7-0cae-457b-b6b8-94ec6066997b" />
+<img width="377" height="189" alt="Screenshot 2026-12-03 at 2 19 27 PM" src="https://github.com/user-attachments/assets/6738f010-a29f-4148-b57e-dbe73bb1cd6f" />
+<img width="271" height="202" alt="Screenshot 2026-12-03 at 2 19 38 PM" src="https://github.com/user-attachments/assets/e467bbc6-8f57-413a-ab84-851c3a64a904" />
+
+# Week 5
+
+
+
+
+
+
+# Week 4 
+
+##Control Flow 
+
+- Use if and switch to make conditionals, and use for-in, while, and repeat-while to make loops. Parentheses around the condition or loop variable are optional. Braces around the body are required.
+<img width="425" height="277" alt="Screenshot 2026-12-03 at 2 11 04 PM" src="https://github.com/user-attachments/assets/35bbf933-d299-4e1f-8695-161816f20f47" />
+
+- You can use if and let together to work with values that might be missing. These values are represented as optionals. An optional value either contains a value or contains nil to indicate that a value is missing. Write a question mark (?) after the type of a value to mark the value as optional.
+<img width="423" height="257" alt="Screenshot 2026-12-03 at 2 11 45 PM" src="https://github.com/user-attachments/assets/63489341-0994-48d4-8b46-2cb1c72a81e5" />
+
+- Another example
+let nickname: String? = nil
+let fullName: String = "John Appleseed"
+let informalGreeting = "Hi \(nickname ?? fullName)"
+
+###Functions and Closures 
+Use func to declare a function. Call a function by following its name with a list of arguments in parentheses. Use -> to separate the parameter names and types from the function’s return type.
+<img width="509" height="109" alt="Screenshot 2026-12-03 at 2 12 58 PM" src="https://github.com/user-attachments/assets/be946ca5-6482-446d-bbcd-c2e42b4180b0" />
+
+- Use a tuple to make a compound value — for example, to return multiple values from a function. The elements of a tuple can be referred to either by name or by number.
+<img width="705" height="522" alt="Screenshot 2026-12-03 at 2 13 30 PM" src="https://github.com/user-attachments/assets/bd56e6f9-c03e-4f3f-b9dc-13db71a2d8b4" />
+
+Functions are a first-class type. This means that a function can return another function as its value.
+func makeIncrementer() -> ((Int) -> Int) {
+    func addOne(number: Int) -> Int {
+        return 1 + number
+    }
+    return addOne
+}
+var increment = makeIncrementer()
+increment(7)
+
+A function can take another function as one of its arguments.
+
+func hasAnyMatches(list: [Int], condition: (Int) -> Bool) -> Bool {
+    for item in list {
+        if condition(item) {
+            return true
+        }
+    }
+    return false
+}
+func lessThanTen(number: Int) -> Bool {
+    return number < 10
+}
+var numbers = [20, 19, 7, 12]
+hasAnyMatches(list: numbers, condition: lessThanTen)
+
+Functions are actually a special case of closures: blocks of code that can be called later. The code in a closure has access to things like variables and functions that were available in the scope where the closure was created, even if the closure is in a different scope when it’s executed — you saw an example of this already with nested functions. You can write a closure without a name by surrounding code with braces ({}). Use in to separate the arguments and return type from the body.
+
+numbers.map({ (number: Int) -> Int in
+    let result = 3 * number
+    return result
+})
+
+let mappedNumbers = numbers.map({ number in 3 * number })
+print(mappedNumbers)
+// Prints "[60, 57, 21, 36]".
+
+###Objects and Classes 
+Use class followed by the class’s name to create a class. A property declaration in a class is written the same way as a constant or variable declaration, except that it’s in the context of a class. Likewise, method and function declarations are written the same way.
+
+class Shape {
+    var numberOfSides = 0
+    func simpleDescription() -> String {
+        return "A shape with \(numberOfSides) sides."
+    }
+}
+
+var shape = Shape()
+shape.numberOfSides = 7
+var shapeDescription = shape.simpleDescription()
+
+class NamedShape {
+    var numberOfSides: Int = 0
+    var name: String
+
+
+    init(name: String) {
+       self.name = name
+    }
+
+
+    func simpleDescription() -> String {
+       return "A shape with \(numberOfSides) sides."
+    }
+}
+
+Notice how self is used to distinguish the name property from the name argument to the initializer. The arguments to the initializer are passed like a function call when you create an instance of the class. Every property needs a value assigned — either in its declaration (as with numberOfSides) or in the initializer (as with name).
+
+Use deinit to create a deinitializer if you need to perform some cleanup before the object is deallocated.
+
+Subclasses include their superclass name after their class name, separated by a colon. There’s no requirement for classes to subclass any standard root class, so you can include or omit a superclass as needed.
+
+Methods on a subclass that override the superclass’s implementation are marked with override — overriding a method by accident, without override, is detected by the compiler as an error. The compiler also detects methods with override that don’t actually override any method in the superclass.
+
+class Square: NamedShape {
+    var sideLength: Double
+
+
+    init(sideLength: Double, name: String) {
+        self.sideLength = sideLength
+        super.init(name: name)
+        numberOfSides = 4
+    }
+
+
+    func area() -> Double {
+        return sideLength * sideLength
+    }
+
+
+    override func simpleDescription() -> String {
+        return "A square with sides of length \(sideLength)."
+    }
+}
+let test = Square(sideLength: 5.2, name: "my test square")
+test.area()
+test.simpleDescription()
+
 # Week 3
 
-Swift Fundamentals 
+##Swift Fundamentals 
 
 - Data types : Swift provides many fundamental data types, including Int for integers, Double for floating-point values, Bool for Boolean values, and String for text.
 
