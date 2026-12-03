@@ -7,6 +7,7 @@ Welcome to the content-2026-itp wiki!
 **Week 12 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week12)
+- Kia -- [week 12 DishPeek AI repo](https://github.com/Kiaaa-Bai/DishPeek)
 
 ## Week 11 Homework
 
