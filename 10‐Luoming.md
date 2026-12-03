@@ -71,3 +71,113 @@ For example, I might save a photo of translucent silicone and a classmate might 
 - Add a simple opening animation that reveals a friend’s photo and message when the user taps a box.
 - Save each user’s opened state so revealed memories remain available after restarting the app.
 - Test with two accounts: upload a memory from one account and open it from the other. Check photo loading, saved progress, and access permissions for shared box members.
+
+
+# Christmas Memory Houses — Prototype To-Do (1 week)
+
+> **Goal:** a working prototype on iOS. No Apple ID sign-in: type your name, then a room code.
+> **Test alone:** use the in-app Developer menu (switch identity) now; once Firebase is connected, run two simulators side by side.
+
+---
+
+## Scope
+
+### In
+- [ ] Enter your name on first launch (saved on the device)
+- [ ] Create a room → get a 6-character room code (e.g. `SNOW42`)
+- [ ] Join a room with a code (max 8 people)
+- [ ] House with 20 doors of different sizes, hand-drawn style
+- [ ] Upload photos — first come, first placed; extra photos wait in a queue
+- [ ] Open doors — **only photos other people added**, never your own
+- [ ] "My photos": which door each photo is behind, who opened it, queue position
+- [ ] Swipe left/right between rooms
+- [ ] Developer menu: switch identity, fill with test photos, clear room
+
+### Out (for later)
+- Sign in with Apple, security rules, Cloud Storage, Cloud Functions, push notifications, invite links
+
+---
+
+## Phase 1 — Run locally in Xcode (no Firebase)
+
+### Day 1 — Project setup
+- [ ] Create a new Xcode project: iOS → App, name `MemoryHouses`, interface SwiftUI, minimum iOS 17
+- [ ] Add the starter Swift files to the project
+- [ ] (Optional) Add Fraunces + Poppins fonts and register them under `UIAppFonts` in Info.plist
+- [ ] Run on the iPhone 17 Pro simulator — the name screen appears
+- **Done when:** you can enter a name, quit, relaunch, and land on the home screen
+
+### Day 2 — House & doors (local data)
+- [ ] Check the 6×8 door grid fits on one screen (iPhone SE → Pro Max)
+- [ ] Check all four door states: empty / mine / closed / opened
+- [ ] Check the flip animation and the polaroid photo card
+- [ ] Tweak the house drawing, colours and door patterns to taste
+- **Done when:** tapping doors feels right on the simulator
+
+### Day 3 — Rooms
+- [ ] Build a room → room code shown in the People sheet, with a Copy button
+- [ ] Join a room with a code (errors: wrong code, room full)
+- [ ] Swipe between rooms; the last page is "Build / Join"
+- [ ] Leave a room
+- **Done when:** you can make two rooms and swipe between them
+
+### Day 4 — Photos & first-come doors
+- [ ] Pick several photos with `PhotosPicker`
+- [ ] Shrink to ~800px JPEG (keeps each photo well under 1 MB)
+- [ ] Place each photo in a random empty door; if all 20 are full, it waits in the queue
+- [ ] Delete a photo → the oldest waiting photo moves into the freed door
+- **Done when:** 25 photos → 20 behind doors, 5 waiting; delete one → queue #1 moves in
+
+### Day 5 — Test as several people (Developer menu)
+- [ ] Settings → Developer → "Be Test Ana" / "Be Test Ben" / "Be me"
+- [ ] People sheet → Developer → "Fill with test photos" (adds 8 photos from Ana and Ben)
+- [ ] As yourself: open Ana's doors ✓, try your own door ✗ (shows who opened it instead)
+- [ ] As Ana: your door shows "you · 1✓" after you open it as yourself
+- **Done when:** the whole "only open other people's photos" loop works on one phone
+
+---
+
+## Phase 2 — Connect Firebase (Firestore only, free Spark plan)
+
+### Day 6 — Firebase setup
+- [ ] Create a Firebase project (Spark plan — no credit card)
+- [ ] Add an iOS app with the same Bundle ID; put `GoogleService-Info.plist` in Xcode
+- [ ] Add `firebase-ios-sdk` via Swift Package Manager → **FirebaseFirestore only**
+- [ ] Call `FirebaseApp.configure()` in `MemoryHousesApp.init()`
+- [ ] Create the Firestore database in **test mode** (extend the expiry date later if needed)
+- **Done when:** the app launches with Firebase and no errors in the console
+
+### Day 7 — Swap the local store for Firestore
+- [ ] Data model:
+  ```
+  rooms/{roomCode}                 name, roof, members[{id,name}], doors[20], createdAt
+  rooms/{roomCode}/photos/{id}     uploaderId, uploaderName, imageData (base64), takenAt, createdAt, door
+  rooms/{roomCode}/opens/{openerId_photoId}   openerId, photoId, openedAt
+  ```
+- [ ] Replace every function marked `// FIREBASE:` in `RoomStore.swift`
+- [ ] Create room: check the code isn't taken, then write it with `setData`
+- [ ] Join room: `updateData(["members": FieldValue.arrayUnion([...])])`
+- [ ] Add photo: **Firestore transaction** — read `doors`, pick an empty one, write room + photo together
+- [ ] Upload one photo at a time (don't run transactions in parallel)
+- [ ] Delete photo: query the oldest waiting photo first, then re-check it inside a transaction before moving it in
+- [ ] Live updates: `addSnapshotListener` on the room doc, `photos`, and `opens`
+- [ ] Now test with **two simulators side by side** (each one is a different person)
+- **Done when:** Lily (simulator 1) and Ben (simulator 2) can join the same room, upload, and open each other's photos live
+
+---
+
+## Later (towards the real app)
+- [ ] Firebase Anonymous Auth (invisible to users, gives real user ids)
+- [ ] Security rules: members only; you can't open your own photo
+- [ ] Move photos to Cloud Storage (needs the Blaze plan)
+- [ ] Cloud Functions for door assignment
+- [ ] Sign in with Apple, push notifications, invite links
+- [ ] Apple Developer Program ($99/yr) → TestFlight for friends
+
+---
+
+## End-of-day checklist
+- [ ] Commit to Git
+- [ ] Run once on a real device or simulator
+- [ ] Tick off finished items here
+- [ ] Write down tomorrow's first task
