@@ -9,7 +9,7 @@ Welcome to the content-2026-itp wiki!
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week12)
 - Kia -- [week 12 DishPeek AI repo](https://github.com/Kiaaa-Bai/DishPeek)
 
-- Olivia Qiu - [Final Project Repo](https://github.com/OliviaQiu779/molab-olivia-live-activity)/[Final Project Website](https://culet-web-nu.vercel.app/)
+- Olivia Qiu - [Final Project Repo](https://github.com/OliviaQiu779/molab-olivia-live-activity) / [Final Project Website](https://culet-web-nu.vercel.app/)
 
 
 ## Week 11 Homework
