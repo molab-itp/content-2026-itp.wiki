@@ -11,6 +11,8 @@ Welcome to the content-2026-itp wiki!
 
 - Olivia Qiu - [Final Project Repo](https://github.com/OliviaQiu779/molab-olivia-live-activity) / [Final Project Website](https://culet-web-nu.vercel.app/)
 
+- Ran - [final project prototype] (https://github.com/Ran2116/molab-2026-itp-ran/tree/main/final_prototype)
+
 
 ## Week 11 Homework
 
