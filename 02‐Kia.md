@@ -349,3 +349,57 @@ the DishPeek repo; I add one section here each week.
 **Questions:**
 - Is anonymous counting OK for a class project, or should I add sign-in
   (like MoLobby) so each person counts once per visit?
+
+## Week 12
+
+### DishPeek AI — sign-in, limits and delete account
+
+[DishPeek repo](https://github.com/Kiaaa-Bai/DishPeek) (public)
+
+**How I track the project:** same as Week 10 and 11, all work is in the
+DishPeek repo. On 11-22 I re-created the repo with a clean history (one commit
+with the whole app), so its log starts there.
+
+**Progress:**
+- Sign-in is now required: after onboarding, before the first scan, you sign
+  in with Apple or Google. This answers my question from Week 09–11: I chose
+  sign-in over anonymous counting.
+- Backend: every Cloud Function refuses callers who aren't signed in. Each
+  account has a daily limit (20 menu scans by default), so no one can use up
+  the AI quota. `recordOrder` counts each dish once per person, per restaurant,
+  per day, so one person can't inflate the "#1 on DishPeek" counts.
+- Delete account in Settings: removes the account and its data; the
+  restaurant totals stay.
+- 11 automated tests run against the Firebase emulator (a local copy of
+  Firebase), e.g. "a call without sign-in is refused" and "one person's
+  repeat order the same day counts each dish once". All pass.
+- Deployed it, then tested on my iPhone: signed in and scanned a real menu
+  (102 dishes in about 12 seconds).
+- Redrawn menu: it often kept the original words next to the translation.
+  I rewrote the prompt with wrong and right examples (11-22).
+- From the Week 11 list: dish photos now come from Wikipedia first, then a
+  Brave image search where Gemini picks the photo, always with its source;
+  prices show in the menu's currency (₩11,000, not "7.0"); the order card
+  shows every dish's own line cut from the photo, not only the first one;
+  allergens follow the EU's 14, which split crustaceans from molluscs (squid,
+  clams), and an unclear dish gets a "not sure" badge.
+
+**Problems:**
+- A long dish name makes the dish page wider than the screen, so it looks
+  zoomed in. Fixing it now by wrapping the name.
+- The popular dishes and the redrawn menu image arrive slowly; I'm reading the
+  timing logs.
+- Not re-tested yet: the clam noodle soup flag from Week 11, and prices cut
+  off at the right edge of the photo view.
+- Google's sign-in screen links to a privacy policy and terms that don't
+  exist yet. I need them before TestFlight.
+
+**Plans:**
+- Week 13: fix the layout and speed problems, write the privacy policy, and
+  send a TestFlight build to classmates
+- Finish the documentation here: all sources, lessons learned, next steps
+- Record a demo video; final presentation on Dec 10
+
+**AI use:** same as Week 09. Claude Code wrote the sign-in code from my
+prompts. I decided that sign-in is required and where it goes, set up the
+Apple developer keys, and tested it on my phone.
