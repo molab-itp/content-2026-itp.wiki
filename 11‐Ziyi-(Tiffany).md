@@ -326,7 +326,7 @@ This project builds on my earlier [Job Application Automation Proposal](https://
 ## Weeks 11–13: Final Project Build
 
 - Project: [AI Job Application Assistant](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/Final%20Project)
-- Proposal and design: [Final Project Proposal](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/week%2010/Final_Project_Proposal.md), [Design Language Spec](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/week%2010/Design_Language_Spec.md)
+- Proposal and design: [Final Project Proposal](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/week%2010/Final_Project_Proposal.md), [Design Language Spec](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/blob/main/Final%20Project/Design_Language_Spec.md)
 
 ### Progress
 
