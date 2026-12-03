@@ -15,7 +15,7 @@ Welcome to the content-2026-itp wiki!
 
 - Iris -[Week 12](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week10/MemoryMap)
 
-- Tiffany -- [week 12 AI Job Application Assistant progress](<https://github.com/molab-itp/content-2026-itp/wiki/11%E2%80%90Ziyi-(Tiffany)#weeks-1113-final-project-build>) · [Final Project folder](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/Final%20Project)
+- Tiffany -- [week 12](<https://github.com/molab-itp/content-2026-itp/wiki/11%E2%80%90Ziyi-(Tiffany)#weeks-1113-final-project-build>) · [Final Project folder](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/Final%20Project)
 
 
 ## Week 11 Homework
