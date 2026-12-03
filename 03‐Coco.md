@@ -51,6 +51,7 @@ This is still a prototype. The two events are hard-coded, selected photos are ke
 - [Week 8](https://github.com/CocoDai9/molab-2026-itp-Coco/tree/aa5345b079ab60f64e4b7ef8215f55488a8aa698/Video%20APP)
 
 ## Sticker App
+https://github.com/CocoDai9/Sticker.git
 
 Sticker is an iPhone prototype for turning an everyday object into a background-free sticker.
 outlined the basic idea: camera → object recognition → cutout → editing → export. I wanted the final object to feel like a flat cutout, while keeping the scanning steps easy to understand.
