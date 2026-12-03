@@ -59,6 +59,8 @@ For example, I might save a photo of translucent silicone and a classmate might 
 - Connect Firebase to the SwiftUI project and set up Firebase Authentication for two test users.
 - Plan the Cloud Firestore structure for shared boxes, members, captions, and photo references. Set up Cloud Storage for photo uploads.
 <img width="414" height="509" alt="image" src="https://github.com/user-attachments/assets/1c3b4963-dd02-439b-9284-464898a7e42b" />
+<img width="315" height="642" alt="image" src="https://github.com/user-attachments/assets/2f1cf12c-bb74-4860-bd98-e38c653d1908" />
+
 
 
 ## Week 11 — Build Photo Sharing and the Memory Reveal
