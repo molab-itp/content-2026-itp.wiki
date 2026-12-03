@@ -50,3 +50,20 @@ For example, I might save a photo of translucent silicone and a classmate might 
 - **Give the moment of inspiration a visual form.** Chuan described inspiration as a sudden spark and suggested an animation of the mole pulling a saved reference into its burrow.
 - **Explore a browser extension for desktop.** Chuan questioned whether a standalone mobile app was the best fit for collecting web references. They suggested saving directly from the browser and revisiting saved items on the phone.
 - **Support offline capture on mobile.** Chuan suggested letting people record an idea on their phone even when they don’t have an internet connection.
+
+## Week 10 — Refine the Concept and Set Up Firebase
+
+- Define the Christmas memory box concept: users open individual boxes to discover photos and short messages uploaded by their friends.
+- Map out the main user flow: join a shared box → upload a memory → open a box → revisit revealed memories.
+- Sketch three main screens: the Christmas box grid, the photo reveal screen, and the photo upload screen.
+- Connect Firebase to the SwiftUI project and set up Firebase Authentication for two test users.
+- Plan the Cloud Firestore structure for shared boxes, members, captions, and photo references. Set up Cloud Storage for photo uploads.
+
+## Week 11 — Build Photo Sharing and the Memory Reveal
+
+- Build a photo upload flow that lets users select a photo, add a short caption, and contribute it to a shared box.
+- Upload photos to Cloud Storage and save the photo reference, caption, uploader, and shared box ID in Firestore.
+- Build the box grid in SwiftUI, with different appearances for unopened and opened boxes.
+- Add a simple opening animation that reveals a friend’s photo and message when the user taps a box.
+- Save each user’s opened state so revealed memories remain available after restarting the app.
+- Test with two accounts: upload a memory from one account and open it from the other. Check photo loading, saved progress, and access permissions for shared box members.
