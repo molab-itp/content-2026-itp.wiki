@@ -17,6 +17,8 @@ Welcome to the content-2026-itp wiki!
 
 - Tiffany -- [week 12](<https://github.com/molab-itp/content-2026-itp/wiki/11%E2%80%90Ziyi-(Tiffany)#weeks-1113-final-project-build>) · [Final Project folder](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/Final%20Project)
 
+- Eshaan -- [week 12](<https://github.com/eshlovescode/journal-app-ios>)
+
 
 ## Week 11 Homework
 
