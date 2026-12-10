@@ -37,9 +37,9 @@ Let's just add one feature of Local Encryption and Security Store Manager.
 ## The added code explanation line by line:
 
 1. Class Declaration & Identifier
-final class SecureJournalStore {: Defines a reference type that cannot be subclassed (final), which improves compiler optimization and prevents subclasses from altering security behavior.
+   final class SecureJournalStore {: Defines a reference type that cannot be subclassed (final), which improves compiler optimization and prevents subclasses from altering security behavior.
 
-private let keyTag = "com.yourapp.journal.encryptionkey": Defines a unique label used to look up and store the encryption key inside the iOS Keychain. private ensures external code cannot read or modify this identifier.
+   private let keyTag = "com.yourapp.journal.encryptionkey": Defines a unique label used to look up and store the encryption key inside the iOS Keychain. private ensures external code cannot read or modify this identifier.
 
 2. Keychain Management (getOrCreateSymmetricKey)
   private func getOrCreateSymmetricKey() throws -> SymmetricKey {: Declares a helper method that retrieves an existing CryptoKit encryption key or creates a new one, throwing an error if Keychain access fails.
