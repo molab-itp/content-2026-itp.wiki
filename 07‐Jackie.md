@@ -802,10 +802,10 @@ The SwiftUI app as it runs now (simulator, Dec 10):
 ## What the app does
 
 1. **Setup:** three steps. Text size, pair the pebble, then connect family by matching a 4-digit number the family member reads aloud
-2. **Home:** what the pebble heard today comes first. "Pebble not nearby? Check in on your phone" is the backup. Then the next visit
+2. **Home:** what the pebble heard today comes first. "Pebble not nearby? Check in on your phone" is the backup. Then **Reminders today** (like a blood pressure pill at 8 AM) that you tap to check off, then the next visit
 3. **Check in:** "How are you doing today?" and up to three follow-ups, one at a time in large type. Tap to start and stop each answer. A soft light rises from the bottom while you talk, and a round dot matrix shows while it writes the note. You can edit every answer before you save
-4. **Notes:** a month calendar with a dot under each day that has notes, then a "December at a glance" card (how many notes, how many days, what came up most), then what you said on the day you tap. "Read by Mina" only shows inside a note
-5. **Visit:** the summary laid out like the paper the doctor will read. An underlined Edit link leaves lines out. **Show Dr. Lee** opens it in big text with **Save as PDF**. **Record** records the visit and writes it down on the phone for you to check
+4. **Notes:** a month calendar with a dot under each day that has notes, then what you said on the day you tap. A day with no notes shows the month at a glance instead (how many notes, how many days, what came up most). "Read by Mina" only shows inside a note
+5. **Visit:** the summary laid out like the paper the doctor will read. An underlined Edit link leaves lines out. **Show Dr. Lee** opens it in big text with **Save as PDF**. **Record** records the visit and writes it down on the phone for you to check. While it records, your questions, notes and past visits stay on screen: tap a question to tick it off once you've asked it, and type your own notes in a box. Below the summary, **Past visits** opens what the doctor said last time
 6. **Family and Settings:** two switches per person. Health numbers from apps are never shared with family
 
 ## What I used from class, and what's new
@@ -822,15 +822,17 @@ The SwiftUI app as it runs now (simulator, Dec 10):
 - Dec 10: check-in polish (a light that rises while you talk, the dot matrix while it writes). I tried a grey 3D star for the writing screen and went back to the dot matrix because I didn't like it
 - Dec 10: mocked up six Home directions and picked the "Today card" one. Added a month overview to Notes
 - Dec 10: mocked up four Visit directions (before/during/after, in the room, a summary to hand the doctor, since your last visit), all with a record button. I like the summary I can hand to Dr. Lee, with an underlined Edit
+- Dec 10: built the recording screen around my own notes. While recording I can see my questions and tick them off, type my own notes, and look back at past visits. Added medication reminders to Home
 
 **Hours:** `[fill in]`
 
 ## Problems
 
 - My Gemini key returned errors for a while, then started working again with the same key. Now Gemini is a backup for writing answers down, and Claude picks the questions
-- Xcode errors along the way: "developer disk image could not be mounted" (my phone's iOS is newer than my Xcode) and "CodeSign failed"
+- Xcode errors along the way: "developer disk image could not be mounted" (my phone's iOS is newer than my Xcode) and "CodeSign failed" (Xcode lost my signing team each time the project was regenerated; it's now saved in `project.yml`)
 - A visit recording stops if the phone locks or you leave the app
-- The newest Notes and Visit screens haven't been tested on my phone yet
+- The newest Visit recording screen and reminders haven't been tested on my phone yet
+- Reminders and past visits are mock data. There's no way to add your own reminders yet
 - The API key sits on my phone. That's fine for me, but not for anyone else testing it
 
 ## Plans and questions
@@ -840,6 +842,7 @@ The SwiftUI app as it runs now (simulator, Dec 10):
 - Is recording the doctor OK if the app asks first and keeps it on the phone?
 - What's the simplest way to keep recording when the screen locks?
 - Which Visit direction works best in the room: a question list to tick off, or a summary I hand to the doctor?
+- Who should set the reminders: the person, their family, or what the doctor said in a recorded visit? And should family see if a pill was checked off, or is that too close to monitoring?
 
 ## AI use
 
