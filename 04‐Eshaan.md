@@ -9,6 +9,19 @@ I plan to look at how the system is set up, and what the code does, and looking 
 ## Enabling Enhanced Security for your app 
 <img width="845" height="214" alt="Screenshot 2026-12-10 at 12 58 15 PM" src="https://github.com/user-attachments/assets/f282b90d-5261-4040-9d44-a82ede627709" />
 
+## Summary 
+  Here is a concise, speakable summary of how SecureJournalStore protects the journal:
+
+  Overall Purpose: This class keeps all journal entries strictly on the local device using two layers of encryption—app-level encryption before saving, and Apple’s hardware-level encryption on the file itself.
+
+  Key Management (getOrCreateSymmetricKey): It generates a 256-bit AES encryption key and stores it in the device's secure Keychain. It is configured so the key can only be read while the phone is unlocked and never syncs to iCloud or transfers to another device.
+
+  Local-Only Storage (journalFileURL): It saves the file inside the app’s private Application Support directory and explicitly excludes it from iCloud and computer backups so the data never leaves the device.
+
+  Saving & Encrypting (save): It converts the journal entries into JSON, scrambles them using AES-GCM authenticated encryption so any tampering can be detected, and writes the file atomically with complete file protection enabled.
+
+  Loading & Decrypting (load): When the app unlocks, it reads the encrypted file, verifies its integrity using the Keychain key, decrypts it back into readable journal entries, and returns an empty list if no file exists yet.
+
 ### Step 1
 
 1. Open your project in Xcode and select your app target.
