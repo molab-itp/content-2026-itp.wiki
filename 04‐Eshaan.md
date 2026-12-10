@@ -1,32 +1,181 @@
 # Week 13
 
-Finals Workshop: Working on Recapping Swift and gaining an understanding of the Apple ecosystem. Picking which part next to study about Swift. 
+Finals Workshop: Working on Recapping Swift and gaining an understanding of the Apple ecosystem. Picking which part next to study about Swift.
 
-# Week 12
+I have chosen an already existing repository to study and work on for the final. I have forked and kept a local version of this repository. [Find repo here](https://github.com/Sushant-Hande/journal-app-ios)
 
+I plan to look at how the system is set up, and what the code does, and looking at enhancing security features on XCode documentation. 
 
+## Enabling Enhanced Security for your app 
+<img width="845" height="214" alt="Screenshot 2026-12-10 at 12 58 15 PM" src="https://github.com/user-attachments/assets/f282b90d-5261-4040-9d44-a82ede627709" />
 
+###Step 1
 
-# Week 11 
+1. Open your project in Xcode and select your app target.
 
+2. Go to the Signing & Capabilities tab.
 
+3. Click + Capability and add Data Protection.
 
+4. Ensure the entitlement defaults to Complete Protection 
 
-# Week 10 
+<img width="821" height="707" alt="Screenshot 2026-12-10 at 1 09 12 PM" src="https://github.com/user-attachments/assets/4762a7f8-18a7-49d3-99cb-a03af7d12ba4" />
 
+<img width="676" height="378" alt="Screenshot 2026-12-10 at 1 09 33 PM" src="https://github.com/user-attachments/assets/2e2668c2-a411-41bb-99eb-6cddf9652f95" />
 
+##What is an entitlement?
+
+An entitlement is a right or privilege that grants particular capabilities to an executable. 
+
+## Next Steps 
+
+1. Local Encryption and Security Store Manager 
+2. Biometric Lock and SwiftUI Integration -- Not required, but mentioned by Gemini 
+
+Let's just add one feature of Local Encryption and Security Store Manager. 
+
+## The added code explanation line by line:
+
+1. Class Declaration & Identifier
+final class SecureJournalStore {: Defines a reference type that cannot be subclassed (final), which improves compiler optimization and prevents subclasses from altering security behavior.
+
+private let keyTag = "com.yourapp.journal.encryptionkey": Defines a unique label used to look up and store the encryption key inside the iOS Keychain. private ensures external code cannot read or modify this identifier.
+
+2. Keychain Management (getOrCreateSymmetricKey)
+private func getOrCreateSymmetricKey() throws -> SymmetricKey {: Declares a helper method that retrieves an existing CryptoKit encryption key or creates a new one, throwing an error if Keychain access fails.
+
+let query: [String: Any] = [: Builds a search dictionary for the Keychain C-based API (Security framework):
+
+kSecClass as String: kSecClassGenericPassword,: Specifies that we are looking for a generic secret/password item (standard for raw cryptographic keys).
+
+kSecAttrAccount as String: keyTag,: Filters the search to the specific item matching our keyTag.
+
+kSecReturnData as String: true: Tells the Keychain to return the actual raw bytes of the stored secret, not just its metadata.
+
+var item: CFTypeRef?: Declares an optional Core Foundation pointer that the Keychain API will populate if it finds a matching item.
+
+let status = SecItemCopyMatching(query as CFDictionary, &item): Queries the system Keychain and passes the memory address of item (&item) to receive the result, returning an OSStatus integer code.
+
+if status == errSecSuccess, let keyData = item as? Data {: Checks if the lookup succeeded (errSecSuccess) and safely casts the returned object into raw Data.
+
+return SymmetricKey(data: keyData): Wraps those raw bytes into a CryptoKit SymmetricKey object and returns it immediately.
+
+let newKey = SymmetricKey(size: .bits256): Runs only if no key existed yet (e.g., on first app launch). Generates a cryptographically secure random 256-bit AES key.
+
+let keyData = newKey.withUnsafeBytes { Data($0) }: Reads the raw memory bytes of newKey and copies them into a standard Swift Data buffer so the Keychain API can save them.
+
+let addQuery: [String: Any] = [: Builds the dictionary used to insert the new key into the Keychain:
+
+kSecClass as String: kSecClassGenericPassword,: Stores it as a generic password item.
+
+kSecAttrAccount as String: keyTag,: Tags it with our unique identifier for future lookups.
+
+kSecValueData as String: keyData,: Provides the raw 256-bit key bytes to store.
+
+kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly: Sets two strict security rules: the key can only be read while the device is unlocked, and it will never sync to iCloud Keychain or transfer to another device via backups.
+
+let addStatus = SecItemAdd(addQuery as CFDictionary, nil): Writes the new key entry into the hardware-backed Keychain.
+
+guard addStatus == errSecSuccess else {: Verifies that saving the key succeeded.
+
+throw NSError(domain: NSOSStatusErrorDomain, code: Int(addStatus)): Throws a standard Apple error containing the exact OSStatus failure code if the Keychain write failed.
+
+return newKey: Returns the newly generated SymmetricKey so the caller can encrypt data right away.
+
+3. Local File Location (journalFileURL)
+private func journalFileURL() throws -> URL {: Returns the exact file path where the encrypted journal file lives on disk.
+
+let supportDir = try FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true): Locates the app's private Application Support directory (hidden from the user-facing Files app) and creates it automatically (create: true) if it doesn't exist yet.
+
+var fileURL = supportDir.appendingPathComponent("entries.encrypted"): Appends the filename entries.encrypted to that directory path. Declared as var so its file attributes can be modified on the next lines.
+
+var resourceValues = URLResourceValues(): Creates a metadata container for file-system flags.
+
+resourceValues.isExcludedFromBackup = true: Sets the flag telling iOS/macOS to exclude this file from iCloud backups and Finder/iTunes device backups, keeping the data strictly on this physical device.
+
+try? fileURL.setResourceValues(resourceValues): Applies the exclusion flag to the file URL (try? safely ignores errors if the file hasn't been written to disk yet).
+
+return fileURL: Returns the configured local file path.
+
+4. Encrypting & Saving (save)
+func save(entries: [JournalEntry]) throws {: Accepts an array of JournalEntry structs and writes them securely to disk.
+
+let key = try getOrCreateSymmetricKey(): Fetches the 256-bit symmetric key from the Keychain.
+
+let plainData = try JSONEncoder().encode(entries): Converts the Swift array of JournalEntry objects into raw UTF-8 JSON bytes.
+
+let sealedBox = try AES.GCM.seal(plainData, using: key): Encrypts the JSON bytes using AES-GCM (Authenticated Encryption), which both scrambles the text and generates a cryptographic authentication tag to detect tampering.
+
+guard let combinedData = sealedBox.combined else { return }: Packs the random nonce (number used once), the encrypted ciphertext, and the authentication tag into a single Data blob ready for storage.
+
+let fileURL = try journalFileURL(): Gets the destination file path in Application Support.
+
+try combinedData.write(to: fileURL, options: [.atomic, .completeFileProtection]): Writes the encrypted blob to disk with two safeguards:
+
+.atomic: Writes to a temporary file first and swaps it into place, preventing file corruption if the app crashes mid-save.
+
+.completeFileProtection: Instructs iOS to apply hardware-level file encryption (NSFileProtectionComplete), making the file unreadable at the OS level whenever the screen is locked.
+
+5. Reading & Decrypting (load)
+func load() throws -> [JournalEntry] {: Reads the encrypted file from disk and returns the decrypted array of journal entries.
+
+let fileURL = try journalFileURL(): Gets the path to entries.encrypted.
+
+guard FileManager.default.fileExists(atPath: fileURL.path) else { return [] }: Checks whether a journal file has been saved yet; if not (such as on a brand-new install), returns an empty array instead of throwing a "file not found" error.
+
+let key = try getOrCreateSymmetricKey(): Retrieves the same 256-bit symmetric key from the Keychain.
+
+let encryptedData = try Data(contentsOf: fileURL): Reads the raw encrypted bytes from disk into memory.
+
+let sealedBox = try AES.GCM.SealedBox(combined: encryptedData): Unpacks the combined blob back into its three components: nonce, ciphertext, and authentication tag.
+
+let decryptedData = try AES.GCM.open(sealedBox, using: key): Verifies the authentication tag (ensuring the file wasn't corrupted or altered) and decrypts the ciphertext back into plain JSON Data.
+
+return try JSONDecoder().decode([JournalEntry].self, from: decryptedData): Parses the decrypted JSON bytes back into an array of [JournalEntry] structs for your SwiftUI views to display.
 
 
 # Week 9
 
+## Protecting local app data using containers on macOS
 
+App Sandbox provides protection to system resources and user data by limiting your app’s access to resources requested through entitlements.
+
+### Protecting user data with App Sandbox
+
+Certain activities are forbidden by the operating system when an app runs in a sandbox. Identify whether your app performs these, and remove them or find alternative ways to provide the same functionality. The restricted activities are:
+
+Use of [Authorization Services](https://developer.apple.com/documentation/security/authorization-services) API.
+
+Use of accessibility APIs in assistive apps.
+
+Sending Apple Events to arbitrary apps.
+
+Sending [userInfo](https://developer.apple.com/documentation/foundation/nsnotification/userinfo) dictionaries in distributed notifications to other tasks.
+
+Loading kernel extensions.
+
+Simulating user input in Open and Save dialogs.
+
+Accessing or modifying preferences in other apps.
+
+Configuring network settings.
+
+Terminating other running apps.
 
 
 # Week 8
 
 Memory Problems!! How to manage Xcode on a laptop with limited memory along with so many other needs. 
 
+The problem was tackled and handles in steps.
 
+1. I tried to just get rid of the extra stuff on my laptop initially. 
+2. I tried to look at what is taking up all this memory, and I found that there is something called System Data. 
+3. For a MAC of my size and model, the System Data should be something around 40-50GB. I had about 145GB. 
+4. As you can see here, I still have a lot of System Data bloating. A lot of is cache memory that supports Apps. 
+<img width="494" height="151" alt="Screenshot 2026-12-10 at 12 56 31 PM" src="https://github.com/user-attachments/assets/eab43351-025c-4c94-9d78-7d07e633fc02" />
+5. https://www.youtube.com/watch?v=sEqzI4-a68k This youtube video was finally the solution. 
+6. I used both the methods and I was able to free up 45GB worth of system Data and brought back XCode. 
 
 # Week 7
 
