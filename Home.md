@@ -67,6 +67,7 @@ Welcome to the content-2026-itp wiki!
 - Christy — [Week10: Pocket Color Walk — Final Project Proposal](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week10)
 - Alua -- [week 10 update] (https://github.com/molab-itp/content-2026-itp/wiki/01%E2%80%90Alua)
 - Luoming - [Week 10](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%2010)
+- Ran - [Week 10](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/week10)
 
 ## Week 09 Homework
 
