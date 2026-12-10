@@ -778,7 +778,7 @@ Per the course AI policy: the concept, the user and the thesis research are mine
 
 # Weeks 11 to 14 · Final project: KinScribe
 
-**Homework:** [Final/KinScribe](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Final/KinScribe) · [README with build steps](https://github.com/jackienamdesign/molab-2026-itp-jackie/blob/main/Final/KinScribe/README.md)
+**Homework:** [KinScribe app](https://github.com/jackienamdesign/kinscribe-thesis/tree/claude/project-thread-1pyryq/app/ios) (private thesis repo: the professor is welcome to ask me for access) · [Final in my class repo](https://github.com/jackienamdesign/molab-2026-itp-jackie#final-weeks-11-to-14)
 
 <img src="https://raw.githubusercontent.com/jackienamdesign/molab-2026-itp-jackie/main/Final/screens/home.png" width="240"> <img src="https://raw.githubusercontent.com/jackienamdesign/molab-2026-itp-jackie/main/Final/screens/visit.png" width="240">
 

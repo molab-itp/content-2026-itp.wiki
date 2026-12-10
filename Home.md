@@ -7,7 +7,7 @@ Welcome to the content-2026-itp wiki!
 **Week 13 Homework Links**
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week13)
-- Jackie -- [weeks 11 to 14 KinScribe final project](https://github.com/molab-itp/content-2026-itp/wiki/07‐Jackie#weeks-11-to-14--final-project-kinscribe) · [Final/KinScribe](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Final/KinScribe)
+- Jackie -- [weeks 11 to 14 KinScribe final project](https://github.com/molab-itp/content-2026-itp/wiki/07‐Jackie#weeks-11-to-14--final-project-kinscribe) · [repo (private)](https://github.com/jackienamdesign/kinscribe-thesis/tree/claude/project-thread-1pyryq/app/ios)
 
 ## Week 12 Homework
 
