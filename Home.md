@@ -12,6 +12,7 @@ Welcome to the content-2026-itp wiki!
 - Kia -- [week 13 DishPeek AI final documentation](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-13) · [repo](https://github.com/Kiaaa-Bai/DishPeek) · [TestFlight](https://testflight.apple.com/join/wZptD4RY)
 - Olivia Qiu - [Final Project Repo](https://github.com/OliviaQiu779/molab-olivia-live-activity) / [Final Project Website](https://culet-web-nu.vercel.app/)
 - Luoming - [Final Project Week11-14](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Final)
+- Zhaoquan -- [Final Project Repo](https://github.com/zz11022-create/molab-Queena-ObjectOchestra) / [Final Project documentation](https://knickknack-queena.vercel.app/documentation.html)
 
 ## Week 12 Homework
 
