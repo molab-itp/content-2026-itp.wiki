@@ -58,4 +58,6 @@ Week 12 homework:
 [link to my repo](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/final)
 
 Week 13 homework:
+I finished the period tracking app. I made it very simple, but I quite like it and will be using it in the future. I have the documentation and process details in my blog. Some feature I would like to add for the future is first connect it to firebase (because currently I just store the data in an array), and also add a button to add notes for each month.
 [Final Project - Period Tracker App](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/final/MoLab-final/MoLab-final.xcodeproj), [Documentation(click on final blog)](https://aluablogitp.cargo.site/molab-1)
+
