@@ -2,11 +2,11 @@ Welcome to the content-2026-itp wiki!
 
 ## Week 13 Homework
 
-- [details](https://github.com/molab-itp/content-2026-ima/blob/main/weeks/13_proposal.md#homework-week13)
+- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/13_proposal.md#homework-week13)
 
 **Week 13 Homework Links**
 
-- nickname -- [Title of homework](Link to your homework repo molab-2026-ima-nickname/week13)
+- nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week13)
 
 ## Week 12 Homework
 
