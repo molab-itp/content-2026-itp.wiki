@@ -403,9 +403,13 @@ Homework: [Week 12](https://github.com/molab-itp/content-2026-itp/blob/main/week
 
 ## Links
 
-**Derby for iPhone code:** [creative-tools / ai-companion/phone](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone) on branch `claude/vibrant-pasteur-hbap0m`.
+**Derby for iPhone code (final version):** [creative-tools / ai-companion/phone](https://github.com/cvd9683-gif/creative-tools/tree/claude/derby-phone-mac/ai-companion/phone) on branch `claude/derby-phone-mac`.
+
+**Copy in this repo:** [`Week13/DerbyPhone`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week13/DerbyPhone)
 
 **This week's write-up:** [`README.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week13/README.md)
+
+**Design process and layouts:** [`PROCESS.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week13/PROCESS.md), including [the three layouts compared](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week13/PROCESS.md#8--see-the-layouts-before-choosing) and [the mix of 2 and 3](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week13/PROCESS.md#9--a-mix-of-2-and-3). Pictures: [`process/`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week13/process)
 
 ## AI prompt log — course planning
 
