@@ -58,6 +58,14 @@ Week 12 homework:
 [link to my repo](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/final)
 
 Week 13 homework:
-I finished the period tracking app. I made it very simple, but I quite like it and will be using it in the future. I have the documentation and process details in my blog. Some feature I would like to add for the future is first connect it to firebase (because currently I just store the data in an array), and also add a button to add notes for each month.
+I finished the period tracking app. 
+
+I made it very simple, but I quite like it and will be using it in the future. I have the documentation and process details in my blog. Some feature I would like to add for the future is first connect it to firebase (because currently I just store the data in an array), and also add a button to add notes for each month.
 [Final Project - Period Tracker App](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/final/MoLab-final/MoLab-final.xcodeproj), [Documentation(click on final blog)](https://aluablogitp.cargo.site/molab-1)
+
+Why did I make a period tracker app?
+First, all of the apps that are currently available have too many features. I wanted a simple app to log days.
+Second, the data from period tracking apps is being sold to the government. Under Trump, the federal government [tracked the cycles of undocumented teen girls](https://www.msnbc.com/rachel-maddow/watch/trump-admin-tracked-individual-migrant-girls-pregnancies-1459294787849) to prevent them from accessing abortions. Here are some more sources:
+https://www.context.news/digital-rights/how-period-tracking-apps-threaten-digital-privacy-rights
+https://www.vice.com/en/article/your-period-tracking-app-data-is-being-sold-and-used-against-you/
 
