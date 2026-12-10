@@ -13,6 +13,7 @@ Welcome to the content-2026-itp wiki!
 - Olivia Qiu - [Final Project Repo](https://github.com/OliviaQiu779/molab-olivia-live-activity) / [Final Project Website](https://culet-web-nu.vercel.app/)
 - Luoming - [Final Project Week11-14](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Final)
 - Zhaoquan -- [Final Project Repo](https://github.com/zz11022-create/molab-Queena-ObjectOchestra) / [Final Project documentation](https://knickknack-queena.vercel.app/documentation.html)
+- Eshaan -[Final Project Repo](https://github.com/eshlovescode/journal-app-ios) / [Final Documentation](https://github.com/molab-itp/content-2026-itp/wiki/04%E2%80%90Eshaan)
 
 ## Week 12 Homework
 
