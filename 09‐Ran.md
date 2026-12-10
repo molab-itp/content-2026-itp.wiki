@@ -275,3 +275,9 @@ Week 9
 Homework:
 
 <img height="628" alt="Screenshot" src="https://github.com/user-attachments/assets/73e4bd2c-68ac-45d6-b5f3-4206abf2c9a9" />
+
+Week 10
+[Final Project Proposal](https://github.com/Ran2116/molab-2026-itp-ran/blob/main/week10/final_proposal_README.md)
+
+Week 11-14
+Work on the final project [link](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/final_prototype_collage)
