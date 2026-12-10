@@ -42,96 +42,97 @@ final class SecureJournalStore {: Defines a reference type that cannot be subcla
 private let keyTag = "com.yourapp.journal.encryptionkey": Defines a unique label used to look up and store the encryption key inside the iOS Keychain. private ensures external code cannot read or modify this identifier.
 
 2. Keychain Management (getOrCreateSymmetricKey)
-private func getOrCreateSymmetricKey() throws -> SymmetricKey {: Declares a helper method that retrieves an existing CryptoKit encryption key or creates a new one, throwing an error if Keychain access fails.
+  private func getOrCreateSymmetricKey() throws -> SymmetricKey {: Declares a helper method that retrieves an existing CryptoKit encryption key or creates a new one, throwing an error if Keychain access fails.
 
-let query: [String: Any] = [: Builds a search dictionary for the Keychain C-based API (Security framework):
+  let query: [String: Any] = [: Builds a search dictionary for the Keychain C-based API (Security framework):
 
-kSecClass as String: kSecClassGenericPassword,: Specifies that we are looking for a generic secret/password item (standard for raw cryptographic keys).
+   kSecClass as String: kSecClassGenericPassword,: Specifies that we are looking for a generic secret/password item (standard for raw cryptographic keys).
 
-kSecAttrAccount as String: keyTag,: Filters the search to the specific item matching our keyTag.
+   kSecAttrAccount as String: keyTag,: Filters the search to the specific item matching our keyTag.
 
-kSecReturnData as String: true: Tells the Keychain to return the actual raw bytes of the stored secret, not just its metadata.
+   kSecReturnData as String: true: Tells the Keychain to return the actual raw bytes of the stored secret, not just its metadata.
 
-var item: CFTypeRef?: Declares an optional Core Foundation pointer that the Keychain API will populate if it finds a matching item.
+   var item: CFTypeRef?: Declares an optional Core Foundation pointer that the Keychain API will populate if it finds a matching item.
 
-let status = SecItemCopyMatching(query as CFDictionary, &item): Queries the system Keychain and passes the memory address of item (&item) to receive the result, returning an OSStatus integer code.
+   let status = SecItemCopyMatching(query as CFDictionary, &item): Queries the system Keychain and passes the memory address of item (&item) to receive the result, returning an OSStatus integer code.
 
-if status == errSecSuccess, let keyData = item as? Data {: Checks if the lookup succeeded (errSecSuccess) and safely casts the returned object into raw Data.
+   if status == errSecSuccess, let keyData = item as? Data {: Checks if the lookup succeeded (errSecSuccess) and safely casts the returned object into raw Data.
 
-return SymmetricKey(data: keyData): Wraps those raw bytes into a CryptoKit SymmetricKey object and returns it immediately.
+   return SymmetricKey(data: keyData): Wraps those raw bytes into a CryptoKit SymmetricKey object and returns it immediately.
 
-let newKey = SymmetricKey(size: .bits256): Runs only if no key existed yet (e.g., on first app launch). Generates a cryptographically secure random 256-bit AES key.
+   let newKey = SymmetricKey(size: .bits256): Runs only if no key existed yet (e.g., on first app launch). Generates a cryptographically secure random 256-bit AES key.
 
-let keyData = newKey.withUnsafeBytes { Data($0) }: Reads the raw memory bytes of newKey and copies them into a standard Swift Data buffer so the Keychain API can save them.
+   let keyData = newKey.withUnsafeBytes { Data($0) }: Reads the raw memory bytes of newKey and copies them into a standard Swift Data buffer so the Keychain API can save them.
 
-let addQuery: [String: Any] = [: Builds the dictionary used to insert the new key into the Keychain:
+   let addQuery: [String: Any] = [: Builds the dictionary used to insert the new key into the Keychain:
 
-kSecClass as String: kSecClassGenericPassword,: Stores it as a generic password item.
+   kSecClass as String: kSecClassGenericPassword,: Stores it as a generic password item.
 
-kSecAttrAccount as String: keyTag,: Tags it with our unique identifier for future lookups.
+   kSecAttrAccount as String: keyTag,: Tags it with our unique identifier for future lookups.
 
-kSecValueData as String: keyData,: Provides the raw 256-bit key bytes to store.
+   kSecValueData as String: keyData,: Provides the raw 256-bit key bytes to store.
 
-kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly: Sets two strict security rules: the key can only be read while the device is unlocked, and it will never sync to iCloud Keychain or transfer to another device via backups.
+   kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly: Sets two strict security rules: the key can only be read while the device is unlocked, and it will never sync to iCloud Keychain or transfer to another device via backups.
 
-let addStatus = SecItemAdd(addQuery as CFDictionary, nil): Writes the new key entry into the hardware-backed Keychain.
+   let addStatus = SecItemAdd(addQuery as CFDictionary, nil): Writes the new key entry into the hardware-backed Keychain.
 
-guard addStatus == errSecSuccess else {: Verifies that saving the key succeeded.
+   guard addStatus == errSecSuccess else {: Verifies that saving the key succeeded.
 
-throw NSError(domain: NSOSStatusErrorDomain, code: Int(addStatus)): Throws a standard Apple error containing the exact OSStatus failure code if the Keychain write failed.
+   throw NSError(domain: NSOSStatusErrorDomain, code: Int(addStatus)): Throws a standard Apple error containing the exact OSStatus failure code if the Keychain write failed.
 
-return newKey: Returns the newly generated SymmetricKey so the caller can encrypt data right away.
+   return newKey: Returns the newly generated SymmetricKey so the caller can encrypt data right away.
 
 3. Local File Location (journalFileURL)
-private func journalFileURL() throws -> URL {: Returns the exact file path where the encrypted journal file lives on disk.
+  
+   private func journalFileURL() throws -> URL {: Returns the exact file path where the encrypted journal file lives on disk.
 
-let supportDir = try FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true): Locates the app's private Application Support directory (hidden from the user-facing Files app) and creates it automatically (create: true) if it doesn't exist yet.
+   let supportDir = try FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true):    Locates the app's private Application Support directory (hidden from the user-facing Files app) and creates it automatically (create: true) if it doesn't exist yet.
 
-var fileURL = supportDir.appendingPathComponent("entries.encrypted"): Appends the filename entries.encrypted to that directory path. Declared as var so its file attributes can be modified on the next lines.
+   var fileURL = supportDir.appendingPathComponent("entries.encrypted"): Appends the filename entries.encrypted to that directory path. Declared as var so its file attributes can be modified on the next lines.
 
-var resourceValues = URLResourceValues(): Creates a metadata container for file-system flags.
+   var resourceValues = URLResourceValues(): Creates a metadata container for file-system flags.
 
-resourceValues.isExcludedFromBackup = true: Sets the flag telling iOS/macOS to exclude this file from iCloud backups and Finder/iTunes device backups, keeping the data strictly on this physical device.
+   resourceValues.isExcludedFromBackup = true: Sets the flag telling iOS/macOS to exclude this file from iCloud backups and Finder/iTunes device backups, keeping the data strictly on this physical device.
 
-try? fileURL.setResourceValues(resourceValues): Applies the exclusion flag to the file URL (try? safely ignores errors if the file hasn't been written to disk yet).
+   try? fileURL.setResourceValues(resourceValues): Applies the exclusion flag to the file URL (try? safely ignores errors if the file hasn't been written to disk yet).
 
-return fileURL: Returns the configured local file path.
+   return fileURL: Returns the configured local file path.
 
 4. Encrypting & Saving (save)
-func save(entries: [JournalEntry]) throws {: Accepts an array of JournalEntry structs and writes them securely to disk.
+   func save(entries: [JournalEntry]) throws {: Accepts an array of JournalEntry structs and writes them securely to disk.
 
-let key = try getOrCreateSymmetricKey(): Fetches the 256-bit symmetric key from the Keychain.
+   let key = try getOrCreateSymmetricKey(): Fetches the 256-bit symmetric key from the Keychain.
 
-let plainData = try JSONEncoder().encode(entries): Converts the Swift array of JournalEntry objects into raw UTF-8 JSON bytes.
+   let plainData = try JSONEncoder().encode(entries): Converts the Swift array of JournalEntry objects into raw UTF-8 JSON bytes.
 
-let sealedBox = try AES.GCM.seal(plainData, using: key): Encrypts the JSON bytes using AES-GCM (Authenticated Encryption), which both scrambles the text and generates a cryptographic authentication tag to detect tampering.
+   let sealedBox = try AES.GCM.seal(plainData, using: key): Encrypts the JSON bytes using AES-GCM (Authenticated Encryption), which both scrambles the text and generates a cryptographic authentication tag to detect tampering.
 
-guard let combinedData = sealedBox.combined else { return }: Packs the random nonce (number used once), the encrypted ciphertext, and the authentication tag into a single Data blob ready for storage.
+   guard let combinedData = sealedBox.combined else { return }: Packs the random nonce (number used once), the encrypted ciphertext, and the authentication tag into a single Data blob ready for storage.
 
-let fileURL = try journalFileURL(): Gets the destination file path in Application Support.
+   let fileURL = try journalFileURL(): Gets the destination file path in Application Support.
 
-try combinedData.write(to: fileURL, options: [.atomic, .completeFileProtection]): Writes the encrypted blob to disk with two safeguards:
+   try combinedData.write(to: fileURL, options: [.atomic, .completeFileProtection]): Writes the encrypted blob to disk with two safeguards:
 
-.atomic: Writes to a temporary file first and swaps it into place, preventing file corruption if the app crashes mid-save.
+   .atomic: Writes to a temporary file first and swaps it into place, preventing file corruption if the app crashes mid-save.
 
-.completeFileProtection: Instructs iOS to apply hardware-level file encryption (NSFileProtectionComplete), making the file unreadable at the OS level whenever the screen is locked.
+   .completeFileProtection: Instructs iOS to apply hardware-level file encryption (NSFileProtectionComplete), making the file unreadable at the OS level whenever the screen is locked.
 
 5. Reading & Decrypting (load)
-func load() throws -> [JournalEntry] {: Reads the encrypted file from disk and returns the decrypted array of journal entries.
+  func load() throws -> [JournalEntry] {: Reads the encrypted file from disk and returns the decrypted array of journal entries.
 
-let fileURL = try journalFileURL(): Gets the path to entries.encrypted.
+  let fileURL = try journalFileURL(): Gets the path to entries.encrypted.
 
-guard FileManager.default.fileExists(atPath: fileURL.path) else { return [] }: Checks whether a journal file has been saved yet; if not (such as on a brand-new install), returns an empty array instead of throwing a "file not found" error.
+  guard FileManager.default.fileExists(atPath: fileURL.path) else { return [] }: Checks whether a journal file has been saved yet; if not (such as on a brand-new install), returns an empty array instead of throwing a "file not found" error.
 
-let key = try getOrCreateSymmetricKey(): Retrieves the same 256-bit symmetric key from the Keychain.
+  let key = try getOrCreateSymmetricKey(): Retrieves the same 256-bit symmetric key from the Keychain.
 
-let encryptedData = try Data(contentsOf: fileURL): Reads the raw encrypted bytes from disk into memory.
+  let encryptedData = try Data(contentsOf: fileURL): Reads the raw encrypted bytes from disk into memory.
 
-let sealedBox = try AES.GCM.SealedBox(combined: encryptedData): Unpacks the combined blob back into its three components: nonce, ciphertext, and authentication tag.
+  let sealedBox = try AES.GCM.SealedBox(combined: encryptedData): Unpacks the combined blob back into its three components: nonce, ciphertext, and authentication tag.
 
-let decryptedData = try AES.GCM.open(sealedBox, using: key): Verifies the authentication tag (ensuring the file wasn't corrupted or altered) and decrypts the ciphertext back into plain JSON Data.
+  let decryptedData = try AES.GCM.open(sealedBox, using: key): Verifies the authentication tag (ensuring the file wasn't corrupted or altered) and decrypts the ciphertext back into plain JSON Data.
 
-return try JSONDecoder().decode([JournalEntry].self, from: decryptedData): Parses the decrypted JSON bytes back into an array of [JournalEntry] structs for your SwiftUI views to display.
+  return try JSONDecoder().decode([JournalEntry].self, from: decryptedData): Parses the decrypted JSON bytes back into an array of [JournalEntry] structs for your SwiftUI views to display.
 
 
 # Week 9
