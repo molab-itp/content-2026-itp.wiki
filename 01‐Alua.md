@@ -68,8 +68,8 @@ First, all of the apps that are currently available have too many features. I wa
 Second, the data from period tracking apps is being sold to the government. Under Trump, the federal government [tracked the cycles of undocumented teen girls](https://www.msnbc.com/rachel-maddow/watch/trump-admin-tracked-individual-migrant-girls-pregnancies-1459294787849) to prevent them from accessing abortions. 
 
 Here are some more sources:
-https://www.context.news/digital-rights/how-period-tracking-apps-threaten-digital-privacy-rights
-https://www.vice.com/en/article/your-period-tracking-app-data-is-being-sold-and-used-against-you/
+* https://www.context.news/digital-rights/how-period-tracking-apps-threaten-digital-privacy-rights
+* https://www.vice.com/en/article/your-period-tracking-app-data-is-being-sold-and-used-against-you/
 
 So I wanted to make an app that could be open source and people could install locally to track their periods!
 
