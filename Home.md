@@ -11,7 +11,7 @@ Welcome to the content-2026-itp wiki!
 - Alua -- [Final Project - Period Tracker App](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/final/MoLab-final/MoLab-final.xcodeproj), [Documentation(click on final blog)](https://aluablogitp.cargo.site/molab-1)
 - Kia -- [week 13 DishPeek AI final documentation](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-13) · [repo](https://github.com/Kiaaa-Bai/DishPeek) · [TestFlight](https://testflight.apple.com/join/wZptD4RY)
 - Olivia Qiu - [Final Project Repo](https://github.com/OliviaQiu779/molab-olivia-live-activity) / [Final Project Website](https://culet-web-nu.vercel.app/)
-- Luoming - [Final Project Week1-14](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Final)
+- Luoming - [Final Project Week11-14](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Final)
 
 ## Week 12 Homework
 
@@ -29,6 +29,7 @@ Welcome to the content-2026-itp wiki!
 - Cathy -- [week 12 Derby for iPhone mockup](https://github.com/molab-itp/content-2026-itp/wiki/05%E2%80%90Cathy-Doss#week-12) · [Week 12 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week12) · [Derby.xcodeproj](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone/Derby.xcodeproj)
 - Coco --[week 12](https://github.com/CocoDai9/Sticker.git)
 - Alua --[week 12](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/final)
+- Luoming - [Week 12](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Final)
 
 ## Week 11 Homework
 
@@ -43,6 +44,7 @@ Welcome to the content-2026-itp wiki!
 - Alua -- [week 11 update](https://github.com/molab-itp/content-2026-itp/wiki/01%E2%80%90Alua)
 - Coco --[week 11](https://github.com/CocoDai9/Sticker.git)
 - Cathy -- [week 11 Derby for iPhone](https://github.com/molab-itp/content-2026-itp/wiki/05%E2%80%90Cathy-Doss#week-11) · [Week 11 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week11) · [Derby phone app](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone)
+- Luoming - [Week 11](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Final)
 
 ## Week 10 Homework
 
@@ -58,6 +60,7 @@ Welcome to the content-2026-itp wiki!
 - Cathy -- [week 10 Date Dice proposal](https://github.com/molab-itp/content-2026-itp/wiki/05%E2%80%90Cathy-Doss#week-10) · [Week 10 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week10)
 - Christy — [Week10: Pocket Color Walk — Final Project Proposal](https://github.com/ChristyLiu557/molab-2026-itp-Christy/tree/main/Week10)
 - Alua -- [week 10 update] (https://github.com/molab-itp/content-2026-itp/wiki/01%E2%80%90Alua)
+- Luoming - [Week 10](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Week%2010)
 
 ## Week 09 Homework
 
