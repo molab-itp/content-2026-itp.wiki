@@ -2,7 +2,7 @@ Welcome to the content-2026-itp wiki!
 
 ## Week 13 Homework
 
-- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/13_proposal.md#homework-week13)
+- [details](https://github.com/molab-itp/content-2026-itp/blob/main/weeks/13_workshop.md#homework-week13)
 
 **Week 13 Homework Links**
 
