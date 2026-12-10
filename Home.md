@@ -8,7 +8,7 @@ Welcome to the content-2026-itp wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week13)
 - Jackie -- [weeks 11 to 14 KinScribe final project](https://github.com/molab-itp/content-2026-itp/wiki/07‐Jackie#weeks-11-to-14--final-project-kinscribe) · [repo (private)](https://github.com/jackienamdesign/kinscribe-thesis/tree/claude/project-thread-1pyryq/app/ios)
-- Alua -- [Final Project - Period Tracker App](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/final/MoLab-final/MoLab-final.xcodeproj), [Documentation](https://aluablogitp.cargo.site/molab-1)
+- Alua -- [Final Project - Period Tracker App](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/final/MoLab-final/MoLab-final.xcodeproj), [Documentation(click on final blog)](https://aluablogitp.cargo.site/molab-1)
 
 ## Week 12 Homework
 
