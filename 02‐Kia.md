@@ -403,3 +403,96 @@ with the whole app), so its log starts there.
 **AI use:** same as Week 09. Claude Code wrote the sign-in code from my
 prompts. I decided that sign-in is required and where it goes, set up the
 Apple developer keys, and tested it on my phone.
+
+## Week 13
+
+### DishPeek AI — final project documentation
+
+[DishPeek repo](https://github.com/Kiaaa-Bai/DishPeek) (public) ·
+[TestFlight beta](https://testflight.apple.com/join/wZptD4RY)
+
+**Test it on your phone:**
+- Needs an iPhone on iOS 27. Install TestFlight from the App Store, open the
+  TestFlight link above, and install DishPeek AI.
+- Go through the short onboarding (menu language, diet, allergies, spice),
+  sign in with Apple or Google, then point the camera at any menu.
+- Each account can scan 20 menus a day.
+
+**Build it:**
+- Clone the repo, open `DishPeek.xcodeproj` in Xcode 27 and run it on an
+  iPhone Simulator. With no setup, it runs on a built-in sample menu.
+- Checked on 12-10: a fresh clone from GitHub builds and opens on the
+  Simulator with no extra files.
+- Scanning real menus needs your own Firebase project. The README lists the
+  steps (GoogleService-Info.plist, sign-in providers, deploying `backend/`).
+
+**Progress since Week 12:**
+- Long dish names wrap now, so the dish page fits the screen (the Week 12
+  problem).
+- Faster: photos are looked up as soon as the menu is read, 30 dishes at a
+  time, side by side. Dish details are asked 25 dishes at a time. A 92-dish
+  menu is explained in 15 s instead of 25–27 s, and no dish is left out (one
+  big request sometimes came back with only 59 of 92).
+- When Gemini is busy, the server tries again after 1.5 s and 4 s.
+- The redrawn menu is shown the way the model drew it. Warping it onto the
+  photo came out skewed when the model changed the layout.
+- Settings has a Questions section (6 answers, in all 10 languages).
+- TestFlight: build 1.0 (1) was uploaded on 12-04 and passed Apple's Beta App
+  Review. The public link is open.
+
+**Sources:**
+- Course: my first version (Week 06) was remixed from 06-ImageEditDemoJSON;
+  picking a menu photo with `PhotosPicker` comes from 07-Instafilter (Week 07);
+  the multi-user part uses Firebase, from Week 09–10.
+- Apple frameworks: SwiftUI; Vision (`RecognizeTextRequest`) reads the menu
+  lines on the phone; AVFoundation (camera, and `AVSpeechSynthesizer` reads
+  the order aloud); PhotosUI; CoreLocation (which restaurant you're at);
+  AuthenticationServices (Sign in with Apple).
+- Swift packages: Firebase iOS SDK 13.1 (Core, Auth, Functions),
+  GoogleSignIn-iOS 10.1.
+- Backend: Firebase Cloud Functions (TypeScript, Node 22), Firestore and
+  Firebase Authentication; Google's `@google/genai` SDK with Gemini on Vertex
+  AI: `gemini-3.5-flash-lite` reads and explains the menu and plans meals,
+  `gemini-3.1-flash-lite-image` redraws the menu (`gemini-3-pro-image` as the
+  fallback); Google Places API and Gemini with Google Maps grounding (which
+  restaurant, and what it's known for); the Wikipedia API and the Brave Search
+  image API (dish photos).
+- Images: five dish photos from Wikimedia Commons, credited in
+  [credits.txt](https://github.com/Kiaaa-Bai/DishPeek/blob/main/credits.txt);
+  the example menu (수목칼국수) is a photo from a Korean news site (link not
+  recorded).
+- Research and design: interviews with two people about ordering abroad
+  (Week 10); my Figma hi-fi screens (UX Design midterm); Week 07's test menu
+  (Wikimedia Commons, 소설한남에서의 점심식사 03.jpg by 밍돌, CC BY 2.0 KR).
+- Tools: Xcode 27, Figma, Firebase CLI, App Store Connect / TestFlight, and
+  Claude Code (Anthropic), which wrote most of the code from my prompts
+  (see "AI use" in Week 09).
+
+**Lessons learned:**
+- Test on real menus early. On my first real menu, Vision read every dish
+  name but mixed in the ingredient lines and prices. That is why reading the
+  menu moved to Gemini.
+- Talking to people changed the product. Two interviews turned "an AI menu
+  app you can trust" into "understand the menu and choose fast", and gave me
+  the shared order counts and the question to show the server.
+- Anything that costs money per call needs sign-in and limits before other
+  people use it. Keeping the API keys in Cloud Functions was the first step
+  (Week 09); per-account daily limits came right before TestFlight.
+- Words in a prompt have to be exact. "Shellfish" covered both shrimp and
+  squid, so the warnings didn't agree with each other. Splitting crustaceans
+  from molluscs fixed the rule.
+- Account setup takes real time. My Apple Developer account was locked until
+  I fixed a region setting, which held up Sign in with Apple and TestFlight.
+- With AI writing most of the code, my job was deciding, testing, and reading
+  what it wrote. What I still need to grow is changing the code myself.
+
+**Next steps:**
+- Get classmates to test it through TestFlight, and fix what they run into.
+- Re-test the allergen warnings on more menus (like Week 11's clam noodle soup).
+- A public privacy policy and terms page (the Google sign-in screen links to
+  them), then the App Store.
+- App Check, so only the real app can call the server.
+- Put the Google Maps credit back under dishes picked from Maps.
+- Paid features later. That's one reason the app has accounts now.
+
+**AI use:** same as Week 09.
