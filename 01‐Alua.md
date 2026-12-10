@@ -70,6 +70,7 @@ Second, the data from period tracking apps is being sold to the government. Unde
 Here are some more sources:
 * https://www.context.news/digital-rights/how-period-tracking-apps-threaten-digital-privacy-rights
 * https://www.vice.com/en/article/your-period-tracking-app-data-is-being-sold-and-used-against-you/
+* https://reproductiverights.org/news/post-roe-reality-numbers/
 
 So I wanted to make an app that could be open source and people could install locally to track their periods!
 
