@@ -14,6 +14,8 @@ Welcome to the content-2026-itp wiki!
 - Luoming - [Final Project Week11-14](https://github.com/NeptuneYe03/molab-2026-ITP-Luoming/tree/main/Final)
 - Zhaoquan -- [Final Project Repo](https://github.com/zz11022-create/molab-Queena-ObjectOchestra) / [Final Project documentation](https://knickknack-queena.vercel.app/documentation.html)
 - Eshaan -[Final Project Repo](https://github.com/eshlovescode/journal-app-ios) / [Final Documentation](https://github.com/molab-itp/content-2026-itp/wiki/04%E2%80%90Eshaan)
+- Christy Liu -[Final Project Repo](https://github.com/ChristyLiu557/molab-2026-itp-Christy)
+
 
 ## Week 12 Homework
 
