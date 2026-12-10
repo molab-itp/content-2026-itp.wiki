@@ -775,3 +775,64 @@ What I heard: `[fill in]`
 ## AI use
 
 Per the course AI policy: the concept, the user and the thesis research are mine. I used Claude Code as a design thinking partner to pressure test the scope, to set up the repo from the class sample, and to draft this page from my plan. `CLAUDE.md` in the repo lists what's new beyond class material so I can explain each part. I `[placeholder: say what I reviewed and changed]`.
+
+# Weeks 11 to 14 · Final project: KinScribe
+
+**Homework:** [Final/KinScribe](https://github.com/jackienamdesign/molab-2026-itp-jackie/tree/main/Final/KinScribe) · [README with build steps](https://github.com/jackienamdesign/molab-2026-itp-jackie/blob/main/Final/KinScribe/README.md)
+
+<img src="https://raw.githubusercontent.com/jackienamdesign/molab-2026-itp-jackie/main/Final/screens/home.png" width="240"> <img src="https://raw.githubusercontent.com/jackienamdesign/molab-2026-itp-jackie/main/Final/screens/visit.png" width="240">
+
+<img src="https://raw.githubusercontent.com/jackienamdesign/molab-2026-itp-jackie/main/Final/screens/notes.png" width="490">
+
+Mockups of Home, Visit and Notes, with mock data. The SwiftUI screens follow them.
+
+## What changed since my Week 10 proposal
+
+- **Between Visits became KinScribe, the phone app for my thesis.** In Week 10 I called it "the phone side of my thesis." Instead of a separate app, I built it as the thesis app itself. The `between-visits` repo stops at the class sample
+- **Designed first, then built.** I tried three visual styles as HTML prototypes (a soft grey one, an e-ink one and a type-only one), picked the grey one, and then built it natively in SwiftUI
+- **Who it's for got clearer:** an older adult who checks in with a small device at home, with family who want to know how they're doing. Big text, buttons 44 pt or bigger, and strong contrast
+- **The AI only picks, it doesn't write questions.** Follow-ups come from a fixed question bank, so it can't make up questions or give advice
+- **Gemini, then Claude.** I started with Gemini on my phone. My key kept failing, so now the phone writes down each answer with Apple's speech recognition and Claude only reads the text to pick the next question. The audio never leaves the phone
+- **Recording the doctor.** In Week 10 I wrote "no recording of doctors." I changed this: the Visit page now has a Record button, but it asks you to check with the doctor first and the recording stays on the phone. I want feedback on this one
+
+## What the app does
+
+1. **Setup:** three steps. Text size, pair the pebble, then connect family by matching a 4-digit number the family member reads aloud
+2. **Home:** what the pebble heard today comes first. "Pebble not nearby? Check in on your phone" is the backup. Then the next visit
+3. **Check in:** "How are you doing today?" and up to three follow-ups, one at a time in large type. Tap to start and stop each answer. A round dot matrix shows while it thinks. You can edit every answer before you save
+4. **Notes:** a month calendar with a dot under each day that has notes. Tap a day to see what you said that day
+5. **Visit:** the summary laid out like the paper the doctor will read. An underlined Edit link leaves lines out. **Show Dr. Lee** opens it in big text with **Save as PDF**. **Record** records the visit and writes it down on the phone for you to check
+6. **Family and Settings:** two switches per person. Health numbers from apps are never shared with family
+
+## What I used from class, and what's new
+
+- From class: `TabView` (Weeks 03 to 04), remembering things with `UserDefaults` (Week 05), `Codable` JSON for saved notes (Week 06), `AVAudioRecorder` like the `06-Voice-Recorder` sample
+- New to me: one `@Observable` store for the whole app, Apple's `Speech` framework, `URLSession` calls to an AI API with the key in a gitignored file, `ImageRenderer` + `ShareLink` to make and save a PDF, and XcodeGen to generate the Xcode project
+
+## Progress
+
+- Dec 6 to 8: HTML prototypes, three styles, then a design review of the whole flow
+- Dec 9: native SwiftUI build, first on the simulator, then on my iPhone
+- Dec 9 to 10: real check-in with the microphone and AI, then a redesign after using it myself (tap to start and stop, no live transcript, editable answers)
+- Dec 10: new Home, a Notes calendar, and a new Visit page with Record
+
+**Hours:** `[fill in]`
+
+## Problems
+
+- My Gemini key never worked on the phone. I still don't know why, so I switched to Claude
+- Xcode errors along the way: "developer disk image could not be mounted" (my phone's iOS is newer than my Xcode) and "CodeSign failed"
+- A visit recording stops if the phone locks or you leave the app
+- The newest Notes and Visit screens haven't been tested on my phone yet
+- The API key sits on my phone. That's fine for me, but not for anyone else testing it
+
+## Plans and questions
+
+- Test Notes and Visit on my phone, then do a short test with classmates using mock scripts
+- Move the AI calls behind a server (Firebase AI Logic) before anyone else uses it
+- Is recording the doctor OK if the app asks first and keeps it on the phone?
+- What's the simplest way to keep recording when the screen locks?
+
+## AI use
+
+Per the course AI policy: the concept, the audience, the design and every design decision are mine (the screens above went through several rounds of mockups before I picked one). I used Claude Code to write most of the SwiftUI from my designs and to explain errors when the build failed. I built and ran it on my own phone to try each round. `[placeholder: say what I reviewed and changed by hand]`
