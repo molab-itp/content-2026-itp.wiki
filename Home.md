@@ -16,22 +16,14 @@ Welcome to the content-2026-itp wiki!
 
 - nickname -- [Title of homework](Link to your homework repo molab-2026-itp-nickname/week12)
 - Kia -- [week 12 DishPeek AI progress](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-12) · [repo](https://github.com/Kiaaa-Bai/DishPeek)
-
 - Olivia Qiu - [Final Project Repo](https://github.com/OliviaQiu779/molab-olivia-live-activity) / [Final Project Website](https://culet-web-nu.vercel.app/)
-
 - Ran -- [final project prototype](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/final_prototype)
-
 - Iris -[Week 12](https://github.com/Irissss1121/molab-2026-itp-iris/tree/main/week10/MemoryMap)
-
 - Tiffany -- [week 12](<https://github.com/molab-itp/content-2026-itp/wiki/11%E2%80%90Ziyi-(Tiffany)#weeks-1113-final-project-build>) · [Final Project folder](https://github.com/Tiffany2603/molab-2026-itp-Tiffany/tree/main/Final%20Project)
-
-- Eshaan -- [week 12](<https://github.com/eshlovescode/journal-app-ios>)
-
+- Eshaan -- [week 12](https://github.com/eshlovescode/journal-app-ios)
 - Cathy -- [week 12 Derby for iPhone mockup](https://github.com/molab-itp/content-2026-itp/wiki/05%E2%80%90Cathy-Doss#week-12) · [Week 12 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week12) · [Derby.xcodeproj](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone/Derby.xcodeproj)
-
 - Coco --[week 12](https://github.com/CocoDai9/Sticker.git)
 - Alua --[week 12](https://github.com/aluadesigns/molab-2026-itp-alua/tree/main/final)
-
 
 ## Week 11 Homework
 
@@ -45,7 +37,6 @@ Welcome to the content-2026-itp wiki!
 - Kia -- [week 11 DishPeek AI progress](https://github.com/molab-itp/content-2026-itp/wiki/02‐Kia#week-11) · [repo](https://github.com/Kiaaa-Bai/DishPeek)
 - Alua -- [week 11 update](https://github.com/molab-itp/content-2026-itp/wiki/01%E2%80%90Alua)
 - Coco --[week 11](https://github.com/CocoDai9/Sticker.git)
-
 - Cathy -- [week 11 Derby for iPhone](https://github.com/molab-itp/content-2026-itp/wiki/05%E2%80%90Cathy-Doss#week-11) · [Week 11 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week11) · [Derby phone app](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone)
 
 ## Week 10 Homework
