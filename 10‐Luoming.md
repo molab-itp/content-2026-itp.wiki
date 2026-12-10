@@ -343,3 +343,32 @@ The main lesson: in a live, shared app, the hard part is not the screens but kee
 - Set the door lifetime back from 1 minute to a few hours
 - Share with friends through TestFlight
  
+## Working with Claude
+
+Most of Memory House was built in conversation with Claude (Anthropic's AI assistant). I was the designer and product owner: I decided what the app should be, how it should look and feel, and when something was good enough. Claude wrote most of the Swift code, wrote it straight into my Xcode project, ran the builds, and helped me debug on my iPhone and iPad.
+
+### How we worked
+
+1. **Idea → HTML prototype → Xcode.** For bigger changes I first asked for a clickable HTML prototype. I reacted to it, and only once I was happy did we move the change into the real app.
+2. **Design in Figma when code wasn't enough.** When the gift-wrap patterns drawn in code looked clumsy, I asked Claude to draw 10 patterns in Figma first. After I approved them, they were turned into code.
+3. **Test on real devices.** I ran every build on my phone and iPad, then came back with screenshots of what was wrong.
+4. **Debug together.** I described the symptom; Claude read the code, the build logs and the Firestore database to find the cause, explained it, and fixed it.
+
+### How I communicated
+
+- **Friendly and encouraging.** I treated Claude like a teammate. I said what I liked as well as what was wrong, for example "this is drawn really well" about the Figma patterns, or "this is good, build it in Xcode". A clear "yes, this works" told Claude what to keep, so the next round built on it instead of starting over.
+- **Visual and specific.** I sent screenshots with the problem areas circled, plus reference images ("I like the wobbly outlines in image 1", "make it feel like a polaroid, like image 3"). Pointing at a picture worked much better than describing a style in words.
+- **Numbered lists of changes.** After each test round I wrote one message with all my notes as "first… second… third…". That turned each round into a clear checklist.
+- **Honest about what didn't work.** I said directly when something looked off: the snow was too stiff, the patterns too busy, the "+" crooked. When a fix didn't work, I said so, and we looked again.
+- **Symptoms, not guesses.** For bugs I described what I saw on each device, for example "after taking a photo my phone says *Picked 0* but the iPad says *Picked 1*", and left the diagnosis to Claude.
+- **I kept the scope.** I cut features that didn't fit, like lock-screen notifications and a login system, and chose test-friendly values, like a 1-minute countdown instead of hours.
+- **Iterating until it felt right.** The handwriting font went through four rounds (Damion → Just Me Again Down Here → Covered By Your Grace → Nanum Pen Script). I asked Claude for name ideas and then chose "Memory House" myself.
+- **In my own language.** I wrote in Chinese and kept the app itself in English.
+
+### What I learned about working with an AI
+
+- **Friendly, positive feedback works better.** Keeping the conversation friendly made the collaboration smoother and faster. Telling Claude what was working was as useful as telling it what was wrong: it kept the good parts safe while we fixed the rest.
+- **Show, don't tell.** Screenshots and reference images got the right result in far fewer rounds than written descriptions.
+- **Ask why, not only for a fix.** Asking "why does the keyboard pop up during the splash?" taught me how SwiftUI stacks views, not just how to patch it.
+- **Some problems were outside the code.** A full disk, iCloud moving project files to the cloud, and an untrusted developer certificate all looked like code bugs at first.
+- **The AI writes fast, but I still decide.** Claude could produce a lot of code quickly. The parts that make the app *mine*, the concept, the taste, what to cut, still had to come from me.
