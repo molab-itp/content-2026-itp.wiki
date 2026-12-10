@@ -10,7 +10,6 @@ I plan to look at how the system is set up, and what the code does, and looking 
 <img width="845" height="214" alt="Screenshot 2026-12-10 at 12 58 15 PM" src="https://github.com/user-attachments/assets/f282b90d-5261-4040-9d44-a82ede627709" />
 
 ## Summary 
-  Here is a concise, speakable summary of how SecureJournalStore protects the journal:
 
   Overall Purpose: This class keeps all journal entries strictly on the local device using two layers of encryption—app-level encryption before saving, and Apple’s hardware-level encryption on the file itself.
 
