@@ -322,16 +322,16 @@ The main lesson: in a live, shared app, the hard part is not the screens but kee
  
 <table>
 <tr>
-<td><img width="220" alt="IMG_7206" src="https://github.com/user-attachments/assets/a9baa5ca-fcd8-422e-9a95-9e97ffe4cd25" /></td>
-<td><img width="220" alt="IMG_7205" src="https://github.com/user-attachments/assets/900e1b9e-d2af-4979-8da5-30b6d9084d57" /></td>
-<td><img width="220" alt="IMG_7204" src="https://github.com/user-attachments/assets/f8484766-9298-47d8-9fcd-fa895e51c916" /></td>
-<td><img width="220" alt="IMG_7203" src="https://github.com/user-attachments/assets/51cc58f8-edf8-4673-947a-7678d6a66eef" /></td>
-<td><img width="220" alt="IMG_7201" src="https://github.com/user-attachments/assets/22a3b3de-d6f7-4807-b664-0f56d82c7be1" /></td>
-<td><img width="220" alt="IMG_7200" src="https://github.com/user-attachments/assets/cfa79145-b20b-403b-83d4-74a9ee8418f9" /></td>
-<td><img width="220" alt="IMG_7198" src="https://github.com/user-attachments/assets/09dbe598-e66d-45e9-a780-8b941784438c" /></td>
-<td><img width="220" alt="IMG_7197" src="https://github.com/user-attachments/assets/b610c225-4137-4b7b-881d-6e4c892922d1" /></td>
-<td><img width="220" alt="IMG_7196" src="https://github.com/user-attachments/assets/98a0cd2c-ffc9-4295-a0d3-fd6187e22a1f" /></td>
 <td><img width="220" alt="IMG_7195" src="https://github.com/user-attachments/assets/21bd852d-8559-4c47-87a7-3d9a9dbc18e8" /></td>
+<td><img width="220" alt="IMG_7196" src="https://github.com/user-attachments/assets/98a0cd2c-ffc9-4295-a0d3-fd6187e22a1f" /></td>
+<td><img width="220" alt="IMG_7197" src="https://github.com/user-attachments/assets/b610c225-4137-4b7b-881d-6e4c892922d1" /></td>
+<td><img width="220" alt="IMG_7198" src="https://github.com/user-attachments/assets/09dbe598-e66d-45e9-a780-8b941784438c" /></td>
+<td><img width="220" alt="IMG_7200" src="https://github.com/user-attachments/assets/cfa79145-b20b-403b-83d4-74a9ee8418f9" /></td>
+<td><img width="220" alt="IMG_7201" src="https://github.com/user-attachments/assets/22a3b3de-d6f7-4807-b664-0f56d82c7be1" /></td>
+<td><img width="220" alt="IMG_7203" src="https://github.com/user-attachments/assets/51cc58f8-edf8-4673-947a-7678d6a66eef" /></td>
+<td><img width="220" alt="IMG_7204" src="https://github.com/user-attachments/assets/f8484766-9298-47d8-9fcd-fa895e51c916" /></td>
+<td><img width="220" alt="IMG_7205" src="https://github.com/user-attachments/assets/900e1b9e-d2af-4979-8da5-30b6d9084d57" /></td>
+<td><img width="220" alt="IMG_7206" src="https://github.com/user-attachments/assets/a9baa5ca-fcd8-422e-9a95-9e97ffe4cd25" /></td>
 </tr>
 </table>
 
