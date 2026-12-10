@@ -15,6 +15,7 @@ Welcome to the content-2026-itp wiki!
 - Zhaoquan -- [Final Project Repo](https://github.com/zz11022-create/molab-Queena-ObjectOchestra) / [Final Project documentation](https://knickknack-queena.vercel.app/documentation.html)
 - Eshaan -[Final Project Repo](https://github.com/eshlovescode/journal-app-ios) / [Final Documentation](https://github.com/molab-itp/content-2026-itp/wiki/04%E2%80%90Eshaan)
 - Christy Liu -[Final Project Repo](https://github.com/ChristyLiu557/molab-2026-itp-Christy)
+- Cathy -- [week 13 Derby for iPhone](https://github.com/molab-itp/content-2026-itp/wiki/05%E2%80%90Cathy-Doss#week-13) · [Week 13 folder](https://github.com/cvd9683-gif/molab-2026-itp-cathy/tree/main/Week13) · [Derby phone app](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone)
 - Ran -[Final Project Repo](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/final_prototype_collage)
 - Coco - [Final Project Repo](https://github.com/CocoDai9/Sticker)
 

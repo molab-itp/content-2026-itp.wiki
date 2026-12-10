@@ -399,6 +399,14 @@ Homework: [Week 12](https://github.com/molab-itp/content-2026-itp/blob/main/week
 > can we just link the xcode link and how to open it and run it for the demo so i can live show them
 - **Produced:** Removed the HTML web demo. The Week 12 README now links to [`Derby.xcodeproj`](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone/Derby.xcodeproj) and has steps to clone, open, and run it in Xcode.
 
+## Week 13
+
+## Links
+
+**Derby for iPhone code:** [creative-tools / ai-companion/phone](https://github.com/cvd9683-gif/creative-tools/tree/claude/vibrant-pasteur-hbap0m/ai-companion/phone) on branch `claude/vibrant-pasteur-hbap0m`.
+
+**This week's write-up:** [`README.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/Week13/README.md)
+
 ## AI prompt log — course planning
 
 Cathy's own messages in this molab bot chat (verbatim). Tool for all of these: **molab assistant**. The full log, including the Week 07 and Week 08 coding briefs, is in the repo: [`AI-PROMPTS.md`](https://github.com/cvd9683-gif/molab-2026-itp-cathy/blob/main/AI-PROMPTS.md).
