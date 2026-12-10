@@ -16,6 +16,7 @@ Welcome to the content-2026-itp wiki!
 - Eshaan -[Final Project Repo](https://github.com/eshlovescode/journal-app-ios) / [Final Documentation](https://github.com/molab-itp/content-2026-itp/wiki/04%E2%80%90Eshaan)
 - Christy Liu -[Final Project Repo](https://github.com/ChristyLiu557/molab-2026-itp-Christy)
 - Ran -[Final Project Repo](https://github.com/Ran2116/molab-2026-itp-ran/tree/main/final_prototype_collage)
+- Coco - [Final Project Repo](https://github.com/CocoDai9/Sticker)
 
 
 ## Week 12 Homework
