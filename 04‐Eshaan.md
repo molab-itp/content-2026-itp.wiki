@@ -9,7 +9,7 @@ I plan to look at how the system is set up, and what the code does, and looking 
 ## Enabling Enhanced Security for your app 
 <img width="845" height="214" alt="Screenshot 2026-12-10 at 12 58 15 PM" src="https://github.com/user-attachments/assets/f282b90d-5261-4040-9d44-a82ede627709" />
 
-###Step 1
+### Step 1
 
 1. Open your project in Xcode and select your app target.
 
@@ -23,7 +23,7 @@ I plan to look at how the system is set up, and what the code does, and looking 
 
 <img width="676" height="378" alt="Screenshot 2026-12-10 at 1 09 33 PM" src="https://github.com/user-attachments/assets/2e2668c2-a411-41bb-99eb-6cddf9652f95" />
 
-##What is an entitlement?
+## What is an entitlement?
 
 An entitlement is a right or privilege that grants particular capabilities to an executable. 
 
