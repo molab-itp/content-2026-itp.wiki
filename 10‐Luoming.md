@@ -182,18 +182,149 @@ For example, I might save a photo of translucent silicone and a classmate might 
 - [ ] Tick off finished items here
 - [ ] Write down tomorrow's first task
 
-<head></head><h1 data-lfile-container="33a18eb5-9b02-4822-9786-3b26166f84aa" data-lfile-clip="af29c895b32157f706912a1a2f6b9fdf" data-pm-slice="0 0 []" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Memory House</h1><p style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><time data-ts="&quot;2026-12-10&quot;" data-chip="date" class="ldoc-chip" data-atom="date" datetime="2026-12-10">Dec 10, 2026</time><span class="Apple-converted-space"> </span>·<span class="Apple-converted-space"> </span><span data-atom="mention" data-principal="u_w3UwycjYFelOMoBr7DQ9pw" data-mention-id="u_w3UwycjYFelOMoBr7DQ9pw" class="ldoc-mention">@Emily</span></p><h2 style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Overview</h2><p style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Memory House is an iOS app where a group of friends shares one hand-drawn house with 20 wrapped doors. Each door hides a photo that one friend uploaded, and only the<span class="Apple-converted-space"> </span><em>other</em><span class="Apple-converted-space"> </span>friends can tear it open.</p><p style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">The idea comes from Christmas blind boxes and advent calendars: the fun is not knowing what is behind the door. Once a door is torn open, a countdown starts. When it runs out, the photo leaves the house and stays in the shared album, so the house keeps making room for new memories.</p><p style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Built with SwiftUI and Firebase Firestore for the molab course at NYU ITP (2026).</p><h2 style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">How it works</h2><ol style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><li><strong>Open the app.</strong><span class="Apple-converted-space"> </span>A gift box drops in, wiggles, loses its bow and tears in half with confetti. Then you type your name. There is no account or password.</li><li><strong>Build or join a house.</strong><span class="Apple-converted-space"> </span>Building a house gives you a 6-character room code. Friends join by typing that code. A house holds up to 20 doors.</li><li><strong>Add photos.</strong><span class="Apple-converted-space"> </span>Take a photo with the camera or pick several from your library. Photos fill empty doors first come, first served. Extra photos wait in a queue until a door frees up.</li><li><strong>Tear open a friend's door.</strong><span class="Apple-converted-space"> </span>Tap a wrapped door, or shake the phone to tear a random one. Your own photos show as small thumbnails that only you can see.</li><li><strong>React.</strong><span class="Apple-converted-space"> </span>Like the photo, save it to your Photos, or leave a short note. The friend who posted it gets a sticky-note pop-up in the app.</li><li><strong>Let it go.</strong><span class="Apple-converted-space"> </span>A countdown starts at the first tear. When it ends, the photo leaves its door and lives on in Our album, with its notes.</li></ol><h2 style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Key features</h2>
-Feature | What it does
--- | --
-Shared house | One house per friend group, 20 doors, synced live on every phone
-Tear to open | Drag or tap to rip the wrapping in two; only friends' photos can be opened
-Shake to open | Shaking the phone tears a random unopened door, with a burst of haptics
-Countdown | After the first tear the photo stays on its door for a limited time (1 minute in test builds), then leaves
-Photo queue | More photos than free doors? The extras wait and move in when a door empties
-Likes, saves, notes | Like a photo, save it straight to Photos, or stick a note on it
-Reaction pop-ups | A sticky note slides in when a friend likes or comments on your photo
-Albums | Our album keeps every opened photo as a polaroid; My album filters your uploads by All, On the house, Waiting and Gone
-Members | See who is in the house; the owner can remove people; "+" shares the room code
-House settings | Pick the house's wrap colours, turn falling snow on or off, change your name, delete or leave the house
-
-<p style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">The main lesson: in a live, shared app, the hard part is not the screens but keeping every phone's view of the data consistent.</p><h2 style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Next steps</h2><ul style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-size: medium; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><li>Invite links that open the app and join the house directly, instead of copying a code</li><li>Lock down the Firestore security rules (the database is in open test mode now)</li><li>Move images to Firebase Storage so large photos don't hit document size limits</li><li>Set the door lifetime back from 1 minute to a few hours</li><li>Share with friends through TestFlight</li></ul>
+# Memory House
+ 
+## Overview
+ 
+Memory House is an iOS app where a group of friends shares one hand-drawn house with 20 wrapped doors. Each door hides a photo that one friend uploaded, and only the *other* friends can tear it open.
+ 
+The idea comes from Christmas blind boxes and advent calendars: the fun is not knowing what is behind the door. Once a door is torn open, a countdown starts. When it runs out, the photo leaves the house and stays in the shared album, so the house keeps making room for new memories.
+ 
+Built with SwiftUI and Firebase Firestore for the molab course at NYU ITP (2026).
+ 
+## How it works
+ 
+1. **Open the app.** A gift box drops in, wiggles, loses its bow and tears in half with confetti. Then you type your name. There is no account or password.
+2. **Build or join a house.** Building a house gives you a 6-character room code. Friends join by typing that code. A house holds up to 20 doors.
+3. **Add photos.** Take a photo with the camera or pick several from your library. Photos fill empty doors first come, first served. Extra photos wait in a queue until a door frees up.
+4. **Tear open a friend's door.** Tap a wrapped door, or shake the phone to tear a random one. Your own photos show as small thumbnails that only you can see.
+5. **React.** Like the photo, save it to your Photos, or leave a short note. The friend who posted it gets a sticky-note pop-up in the app.
+6. **Let it go.** A countdown starts at the first tear. When it ends, the photo leaves its door and lives on in Our album, with its notes.
+ 
+## Key features
+ 
+| Feature | What it does |
+| --- | --- |
+| Shared house | One house per friend group, 20 doors, synced live on every phone |
+| Tear to open | Drag or tap to rip the wrapping in two; only friends' photos can be opened |
+| Shake to open | Shaking the phone tears a random unopened door, with a burst of haptics |
+| Countdown | After the first tear the photo stays on its door for a limited time (1 minute in test builds), then leaves |
+| Photo queue | More photos than free doors? The extras wait and move in when a door empties |
+| Likes, saves, notes | Like a photo, save it straight to Photos, or stick a note on it |
+| Reaction pop-ups | A sticky note slides in when a friend likes or comments on your photo |
+| Albums | Our album keeps every opened photo as a polaroid; My album filters your uploads by All, On the house, Waiting and Gone |
+| Members | See who is in the house; the owner can remove people; "+" shares the room code |
+| House settings | Pick the house's wrap colours, turn falling snow on or off, change your name, delete or leave the house |
+ 
+## iPhone capabilities used
+ 
+The app leans on the phone's hardware so that opening a memory feels physical, not just a tap on a screen.
+ 
+| Capability | Where it shows up | API |
+| --- | --- | --- |
+| Camera | "Take a photo" when adding to the house | `UIImagePickerController` |
+| Photo library (read) | Pick several photos at once | `PhotosPicker` (PhotosUI) |
+| Photo library (write) | Download saves straight to Photos | `UIImageWriteToSavedPhotosAlbum` |
+| Motion sensor | Shake to tear a random door | `UIWindow.motionEnded` (shake gesture) |
+| Haptics | Tearing, shaking, the splash wiggle | `UIImpactFeedbackGenerator` |
+| Pasteboard and share sheet | "+" copies the room code and opens sharing | `UIPasteboard`, `ShareLink` |
+| Network (live sync) | Doors, likes and notes update on every phone at once | Firebase Firestore snapshot listeners |
+| Device storage | Remembers your name, device ID and which reactions you've seen | `UserDefaults`, `@AppStorage` |
+| Accessibility | The splash animation is skipped when Reduce Motion is on | `accessibilityReduceMotion` |
+ 
+The app asks for camera and photo-saving permission with its own explanations, set in the project's Info.plist keys.
+ 
+## How it is built
+ 
+Memory House is a SwiftUI app (iOS 17+) with a single shared store that talks to Firebase Firestore. There is no custom server: every phone reads and writes the same database and listens for changes.
+ 
+```mermaid
+flowchart LR
+    subgraph A["Your iPhone"]
+        A1["SwiftUI screens<br/>House, doors, albums"]
+        A2["RoomStore<br/>Live data, transactions"]
+        A3["Phone hardware<br/>Camera, photo library, shake, haptics"]
+        A1 <--> A2
+        A3 --> A2
+    end
+    subgraph F["Firebase Firestore"]
+        F1["rooms<br/>Name, members, 20 doors"]
+        F2["photos<br/>Image, likes, notes"]
+        F3["Transactions<br/>Place, remove, retire a photo in a door"]
+    end
+    subgraph B["Friend's iPhone"]
+        B2["RoomStore<br/>Same live listeners"]
+        B1["SwiftUI screens<br/>Doors redraw live"]
+        B3["Reaction pop-up<br/>New likes and notes on your photos"]
+        B2 --> B1
+        B2 --> B3
+    end
+    A2 <--> F
+    F <--> B2
+```
+ 
+When you tear a door or leave a note, your RoomStore writes to Firestore; your friend's RoomStore hears the change and redraws their house.
+ 
+### Code structure
+ 
+| File | What lives there |
+| --- | --- |
+| `MemoryHousesApp.swift` | App entry; registers fonts, starts Firebase, shows the splash, then the name page or home |
+| `Models.swift` | `Room`, `Photo`, `Reaction`, `DoorState`, wrap colours and the countdown setting |
+| `RoomStore.swift` | The `@Observable` store: live listeners, uploads, opening, likes, notes, expiry, members |
+| `Profile.swift` | Your name and device ID, stored on the phone |
+| `Screens.swift` | Name page, home with swipeable houses, the build/join page |
+| `HouseViews.swift` | The hand-drawn house, snowfall, wrap patterns, doors, the photo card |
+| `Sheets.swift` | Custom panels: albums, members, settings, upload confirm, camera |
+| `Splash.swift` | The gift-box opening animation |
+| `Theme.swift`, `Helpers.swift` | Fonts, colours, buttons, tear shapes, door layout, image cache and resizing |
+ 
+### Data model
+ 
+Each house is one Firestore document, `rooms/{code}`. It holds the house name, the owner, the members, the chosen wrap colours and a list of 20 door slots; an empty string means an empty door. Each photo is a document in that house's `photos` collection with the uploader, the image, likes, saves, notes, the door it sits in, when it was first opened and whether it has gone.
+ 
+### Key methods
+ 
+- **Live sync.** `RoomStore` attaches Firestore snapshot listeners to the user's houses and photos. Any change on one phone redraws the doors on every other phone within a second or two.
+- **Fair door placement.** Placing, removing and retiring a photo each run inside a Firestore **transaction**. Two friends uploading at the same moment can't land in the same door.
+- **Optimistic house creation.** A new house shows up at once and is kept as "pending" until the server confirms it, so the screen doesn't jump back.
+- **Countdown and expiry.** The first tear writes `openedAt`. A timer checks every second; once `openedAt` plus the lifetime has passed, a transaction clears the door and marks the photo `gone`. It stays in Our album.
+- **Reactions inbox.** The store compares likes and notes on your photos against the ones you've already seen (saved per user on the phone) and pops up anything new.
+- **Photos as data.** Images are resized and compressed on the phone, then stored inside the photo document; an in-memory cache avoids decoding them again.
+- **Identity without login.** A random device ID plus the name you type. It is simple, and it is enough for a class project with friends.
+ 
+## Visual design
+ 
+The look is flat, bright colour blocks with wobbly hand-drawn edges, like a paper craft, not a system app.
+ 
+- **Everything is drawn in code.** The house, roof, chimney, puffy snow, wreath and falling snow are SwiftUI `Canvas` drawings. Each line is nudged by a seeded random generator, so it looks hand-drawn but is the same every time.
+- **10 gift-wrap patterns.** Designed first in Figma as fine, small-scale patterns, then redrawn in code. Each door picks a pattern and one of the house's colours, and no two neighbours match.
+- **Tearing.** The wrapping splits along a jagged line into two halves that fly apart.
+- **Polaroids and tape.** Opened photos become polaroids with a soft shadow on two edges. Notes sit on torn-edge tape in the top-right corner, up to 4 lines, with a "more" link.
+- **Custom type.** All handwriting uses Nanum Pen Script, bundled with the app and registered at launch. Labels and buttons use a heavy, wide sans-serif.
+- **No system UI.** Pop-ups, switches, menus and confirmations are custom panels instead of iOS sheets and alerts, so nothing breaks the hand-made feel.
+- **Buttons that change state.** Pills are fully rounded. A yellow button with red text fills with green from the right and the text turns white when you tap it.
+- **Splash and icon.** A powder-blue gift box with a red ribbon is both the app icon and the opening animation.
+ 
+## Challenges and what I learned
+ 
+| Problem | Cause | Fix |
+| --- | --- | --- |
+| "Build a house" did nothing, then bounced back | The live listener replaced the list before the server had the new house | Keep new houses as pending until the server confirms them |
+| Top bar hidden under the status bar | Measuring safe-area insets inside a view that ignores them returned zero | Measure the safe area once with `onGeometryChange` on an invisible layer |
+| Doors spilled outside the house | The house drawing stretched the grid's frame | Draw the house as the grid's background instead |
+| Camera showed "Picked 0" | Two pieces of state raced each other | One enum for pending photos: a camera shot or a library pick |
+| Notes seemed to vanish | The pop-up was hidden under a full-screen album, and your own card didn't show notes | Album became an overlay; notes and a badge show on your own doors |
+| Keyboard popped up over the splash | The name page sat under the animation and focused its text field | Show the name page only after the splash ends |
+| Dozens of "Cannot find in scope" errors | iCloud moved project files to the cloud to save disk space | Keep the project out of iCloud-optimised folders |
+ 
+The main lesson: in a live, shared app, the hard part is not the screens but keeping every phone's view of the data consistent.
+ 
+## Next steps
+ 
+- Invite links that open the app and join the house directly, instead of copying a code
+- Lock down the Firestore security rules (the database is in open test mode now)
+- Move images to Firebase Storage so large photos don't hit document size limits
+- Set the door lifetime back from 1 minute to a few hours
+- Share with friends through TestFlight
+ 
